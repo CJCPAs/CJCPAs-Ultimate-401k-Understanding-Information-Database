@@ -53,7 +53,7 @@ Cybersecurity is a critical concern for 401(k) plans, which hold trillions of do
 
 ### April 2021 Guidance
 
-DOL issued guidance covering three areas:
+DOL's EBSA issued guidance covering three areas. In September 2024 it updated the guidance ([Compliance Assistance Release 2024-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases)) to confirm that it applies to **all** ERISA plans, including health and welfare plans. Cybersecurity is also a [national enforcement project for EBSA's fiscal year 2026](https://www.forvismazars.us/forsights/2026/05/erisa-cybersecurity-what-plan-fiduciaries-should-know). The guidance describes what DOL expects of prudent fiduciaries; it is not a regulation or a safe harbor:
 
 #### 1. Tips for Hiring Service Providers
 
@@ -154,7 +154,9 @@ Include in service agreements:
 | SOC 1 Type II | Controls relevant to financial reporting |
 | SOC 2 Type II | Security, availability, confidentiality |
 
-### Minimum Security Standards
+### Suggested Baseline Controls
+
+*Drawn from DOL's best practices and common industry practice; not a legal minimum.*
 
 - Multi-factor authentication
 - Data encryption (at rest and in transit)
@@ -174,9 +176,9 @@ Include in service agreements:
 |---------|---------|
 | Strong passwords | Complex, unique |
 | Multi-factor authentication | Additional verification |
-| Security questions | Identity verification |
+| Security questions | Weak on their own; answers are often easy to find. Do not rely on them alone |
 | Biometrics | Fingerprint, facial recognition |
-| One-time codes | SMS, email, app-based |
+| One-time codes | App-based is stronger than SMS or email, which can be intercepted |
 
 ### Distribution Safeguards
 
@@ -194,7 +196,7 @@ Recommended safeguards:
 1. Require verbal confirmation
 2. Hold period before first distribution
 3. Limit initial test distribution amount
-4. Out-of-band verification (call, not email)
+4. Out-of-band verification (call a number already on file, not one supplied with the request)
 5. Documentation requirements
 
 ### Participant Communications
@@ -229,7 +231,7 @@ Educate participants on:
 | Internal notification | Immediately |
 | Service provider notification | Per contract |
 | Affected participants | As required by law |
-| Regulators | As required |
+| Regulators | As required (state breach laws vary; get counsel promptly) |
 | Law enforcement | As appropriate |
 
 ### Documentation
@@ -294,7 +296,7 @@ Consider coverage for:
 
 ### Cybersecurity in Plan Audits
 
-Auditors may evaluate:
+A financial statement audit is not a cybersecurity audit and gives no assurance on data security. Within that limit, auditors may consider:
 - Provider SOC reports
 - Security policies
 - Access controls
@@ -322,4 +324,4 @@ Auditors may evaluate:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

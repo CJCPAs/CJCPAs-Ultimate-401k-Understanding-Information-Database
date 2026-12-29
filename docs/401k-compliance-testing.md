@@ -2,7 +2,7 @@
 
 ## Overview
 
-401(k) plans must undergo annual nondiscrimination testing to ensure that the plan benefits all employees fairly, not just highly compensated employees. This comprehensive guide covers all required compliance tests.
+Most 401(k) plans must undergo annual nondiscrimination testing to ensure that the plan benefits all employees fairly, not just highly compensated employees. This comprehensive guide covers all required compliance tests.
 
 ## Table of Contents
 
@@ -40,19 +40,29 @@ Testing ensures that:
 ### HCE Definition
 
 An employee is an HCE if:
-- **5% owner** at any time during current or prior year, OR
-- **Compensation** exceeds $155,000 (2024) in prior year
+- **5% owner** (owns *more than* 5%) at any time during current or prior year, OR
+- **Compensation** in the prior (lookback) year was *more than* the threshold for that lookback year:
+
+| Testing Year | Lookback Pay Year | Compensation More Than |
+|--------------|-------------------|------------------------|
+| 2024 | 2023 | $150,000 |
+| 2025 | 2024 | $155,000 |
+| 2026 | 2025 | $160,000 |
+| 2027 | 2026 | $160,000 |
+| 2028 | 2027 | $170,000 |
+
+Source: [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions); 2027 amount from [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf). The indexed amount for a year is applied to pay earned **in that year** to set HCE status for the **following** year.
 
 **Top-Paid Group Election:**
 - Can limit HCEs to top 20% by compensation
-- Must be consistent year-to-year
+- Optional; must be provided for in the plan and applied consistently
 
 ### Key Employee Definition
 
 For top-heavy testing only:
-- Officers with compensation > $220,000 (2024)
-- 5% owners
-- 1% owners with compensation > $150,000
+- Officers with compensation more than $220,000 (2024), $230,000 (2025), $235,000 (2026) or $245,000 (2027)
+- More-than-5% owners
+- More-than-1% owners with compensation > $150,000
 
 ---
 
@@ -67,10 +77,12 @@ The Actual Deferral Percentage test compares average deferral rates:
 
 ### Calculating ADP
 
-For each participant:
+For each **eligible** employee (including those who defer 0%):
 ```
 ADP = Employee Deferrals / Plan Compensation
 ```
+
+Leave out catch-up contributions.
 
 Then calculate average ADP for HCEs and NHCEs.
 
@@ -85,6 +97,10 @@ Then calculate average ADP for HCEs and NHCEs.
 ### Example ADP Test
 
 ```
+(Simplified: assumes everyone in a group has the same pay and deferral rate.
+The real test averages each person's individual percentage. It is not
+total deferrals divided by total pay.)
+
 NHCE Group (90 employees):
 Total compensation: $4,500,000
 Total deferrals: $180,000
@@ -142,12 +158,7 @@ Same structure as ADP:
 
 ### ADP/ACP Aggregate Limit Test
 
-If plan satisfies both individually, must also satisfy:
-```
-(HCE ADP + HCE ACP) ≤ (NHCE ADP + NHCE ACP) × 2 + 2
-
-AND either ADP or ACP must be within 2× NHCE
-```
+**No longer applies.** This combined "multiple use" test was [repealed by EGTRRA](https://www.federalregister.gov/documents/2004/12/29/04-28011/retirement-plans-cash-or-deferred-arrangements-under-section-401k-and-matching-contributions-or) for plan years beginning after December 31, 2001. A plan that passes the ADP and ACP tests separately has passed. Ignore older checklists that still include it.
 
 ---
 
@@ -164,14 +175,17 @@ Plan is top-heavy if:
 Key Employee Account Balances > 60% of Total Account Balances
 ```
 
-As of determination date (last day of prior plan year).
+As of the determination date (last day of the prior plan year; for a new plan, the last day of the first plan year).
 
 ### Key Employee Accounts
 
 Include:
-- Current key employees
-- Former key employees (within 5 years)
-- Beneficiaries of key employees
+- Current key employees and their beneficiaries
+- Distributions in the 1-year period ending on the determination date (5 years for in-service distributions)
+
+Leave out of the ratio entirely:
+- Former key employees (people who are no longer key)
+- Anyone who performed no services during the 1-year period ending on the determination date
 
 ### Top-Heavy Consequences
 
@@ -179,31 +193,30 @@ If plan is top-heavy:
 
 | Requirement | Description |
 |-------------|-------------|
-| Minimum contribution | 3% of compensation for NHCEs |
-| Accelerated vesting | 3-year cliff or 6-year graded |
-| Limit on includible compensation | $345,000 (2024) |
+| Minimum contribution | Generally 3% of compensation for **non-key** employees still employed at year-end |
+| Vesting | 3-year cliff or 6-year graded, which is now the general minimum for all defined contribution plans |
+
+The 401(a)(17) compensation cap applies to every plan, top-heavy or not. A non-key employee's own deferrals do not count toward the 3%.
 
 ### Top-Heavy Minimum Contribution
 
 ```
-Minimum = 3% × Compensation (or HCE rate if lower)
+Minimum = 3% × Compensation
+(or the highest key employee rate, counting their deferrals, if lower)
 ```
 
 **Example:**
 ```
-Highest HCE contribution rate: 4%
-Required NHCE minimum: 3%
+Highest key employee contribution rate: 4%
+Required non-key minimum: 3%
 
-If highest HCE contribution rate: 2%
-Required NHCE minimum: 2%
+If highest key employee contribution rate: 2%
+Required non-key minimum: 2%
 ```
 
 ### Safe Harbor Exemption
 
-Plans using safe harbor contributions:
-- Generally exempt from top-heavy minimum
-- Safe harbor contribution satisfies requirement
-- ADP/ACP safe harbor provides exemption
+A safe harbor plan is exempt from top-heavy testing only if it receives **nothing but** elective deferrals and safe harbor contributions ([IRS](https://www.irs.gov/retirement-plans/is-my-401k-top-heavy)). Adding a discretionary profit sharing contribution can lose the exemption. A 3% safe harbor nonelective contribution can count toward the top-heavy minimum.
 
 ---
 
@@ -217,12 +230,12 @@ Ensures plan benefits sufficient percentage of employees.
 
 Most common test:
 ```
-Benefiting NHCEs / Eligible NHCEs
+Benefiting NHCEs / All nonexcludable NHCEs
 ÷
-Benefiting HCEs / Eligible HCEs
+Benefiting HCEs / All nonexcludable HCEs
 ```
 
-Must equal at least 70%.
+Must equal at least 70%. For the 401(k) part of a plan, an employee who is *eligible* to defer counts as benefiting even if they defer nothing.
 
 ### Example Coverage Test
 
@@ -243,7 +256,7 @@ RESULT: PASS (80% > 70%)
 ### Average Benefit Test
 
 Alternative test if ratio percentage fails:
-1. Plan must be nondiscriminatory as to contributions
+1. Plan must cover a nondiscriminatory classification of employees
 2. Average benefit percentage for NHCEs must be at least 70% of HCEs
 
 ### Excludable Employees
@@ -252,7 +265,7 @@ Can exclude from testing:
 - Employees not meeting age/service
 - Union employees (with certain exceptions)
 - Nonresident aliens with no US income
-- Employees in separate line of business
+- Employees of a qualified separate line of business (if IRC 414(r) is met)
 
 ---
 
@@ -299,7 +312,7 @@ Must be available to NHCEs on nondiscriminatory basis:
 Maximum additions per participant:
 ```
 Lesser of:
-- $69,000 (2024), or
+- $69,000 (2024), $70,000 (2025), $72,000 (2026), $75,000 (2027), or
 - 100% of compensation
 ```
 
@@ -320,9 +333,9 @@ If employee participates in multiple plans of same employer:
 
 ### Correction of 415 Excess
 
-If exceeded:
-- Return employee contributions first
-- Then reduce employer contributions
+If exceeded, correct under EPCRS ([Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf)):
+- Generally return unmatched, then matched, employee contributions first (with earnings)
+- Then forfeit employer contributions
 - Cannot roll over excess
 
 ---
@@ -337,13 +350,14 @@ Distribute excess contributions to HCEs:
 
 | Deadline | Consequence |
 |----------|-------------|
-| 2.5 months | No excise tax |
-| 12 months | 10% excise tax |
-| After 12 months | Plan disqualification risk |
+| Within 2.5 months (6 months for some plans with an eligible automatic contribution arrangement) | No excise tax |
+| After that, within 12 months | 10% excise tax on the employer (Form 5330) |
+| After 12 months | Plan disqualification risk; correct under EPCRS |
 
 **Calculation:**
-- Level excess among HCEs starting with highest ADP
-- Include gap period earnings
+- Compute the total excess by leveling down the highest HCE *percentages* until the test passes
+- Refund that total starting with the HCEs who deferred the highest *dollar amounts*
+- Include earnings through the end of the plan year. For plan years beginning after 2007, earnings for the "gap period" between year-end and the refund are not required when the refund is made within the 12-month period; follow the plan document
 
 #### QNEC Contributions
 
@@ -351,6 +365,7 @@ Make additional contributions to NHCEs:
 - Must be fully vested
 - Subject to distribution restrictions
 - Increases NHCE ADP
+- Helps only if the plan uses current-year testing; under prior-year testing the deadline has usually passed
 
 #### QMAC Contributions
 
@@ -362,7 +377,7 @@ Make additional matching to NHCEs:
 #### Recharacterization
 
 Recharacterize HCE deferrals as after-tax:
-- Rare option
+- Rare option; must be done within 2.5 months after plan year-end
 - Complex rules
 - Must be permitted by plan
 
@@ -378,7 +393,7 @@ If minimum contribution not made:
 Options:
 - Expand coverage
 - Make QNEC to excluded NHCEs
-- Amend plan retroactively (limited)
+- Amend plan retroactively by the 15th day of the 10th month after plan year-end (October 15 for calendar-year plans), 26 CFR 1.401(a)(4)-11(g)
 - Correct under EPCRS
 
 ---
@@ -387,7 +402,7 @@ Options:
 
 ### Safe Harbor 401(k) Plans
 
-Exempt from ADP/ACP testing:
+Exempt from ADP testing, and from ACP testing of matching contributions if match limits are met. Employee after-tax contributions must still be ACP tested:
 
 | Type | Required Contribution |
 |------|----------------------|
@@ -399,15 +414,13 @@ Exempt from ADP/ACP testing:
 ### Safe Harbor Requirements
 
 1. **100% immediate vesting** (2-year cliff for QACA)
-2. **Annual notice** to participants
+2. **Annual notice** to participants 30-90 days before the plan year for match-based safe harbors. The SECURE Act removed the notice requirement for nonelective (3%) safe harbors for plan years beginning after 2019
 3. **Cannot be reduced mid-year** (generally)
 4. **No last-day requirement**
 
 ### Top-Heavy Exemption
 
-Safe harbor plans are generally exempt from:
-- Top-heavy minimum contribution
-- If safe harbor meets or exceeds 3%
+Applies only when the plan's sole contributions are elective deferrals and safe harbor contributions. See [Top-Heavy Test](#top-heavy-test).
 
 ---
 
@@ -418,8 +431,9 @@ Safe harbor plans are generally exempt from:
 | Activity | Deadline |
 |----------|----------|
 | Plan year end | December 31 |
-| ADP/ACP correction deadline (no tax) | March 15 |
-| ADP/ACP correction deadline (10% tax) | December 31 next year |
+| ADP/ACP refunds without excise tax | March 15 following year |
+| ADP/ACP refunds with 10% excise tax; QNEC/QMAC | December 31 following year |
+| Retroactive coverage amendment | October 15 following year |
 | Top-heavy determination | Prior year end |
 | Top-heavy minimum | Following year end |
 
@@ -464,4 +478,4 @@ Safe harbor plans are generally exempt from:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

@@ -4,10 +4,10 @@
 
 ### Professional Standards Reference
 
-This communication template complies with:
+This template is an original draft based on the standards below. It is not AICPA text; compare it with the current standards before use:
 - AU-C Section 260, *The Auditor's Communication With Those Charged With Governance*
 - AU-C Section 265, *Communicating Internal Control Related Matters Identified in an Audit*
-- SAS No. 136, *Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA*
+- SAS No. 136 (AU-C Section 703), *Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA*
 
 ---
 
@@ -44,8 +44,8 @@ Re: Communication with Those Charged with Governance
 
 Dear Plan Committee Members:
 
-We have completed our limited scope audit of the financial statements of
-the [PLAN NAME] (the "Plan") for the year ended December 31, [YEAR], and
+We have completed our ERISA Section 103(a)(3)(C) audit of the financial
+statements of the [PLAN NAME] (the "Plan") for the year ended December 31, [YEAR], and
 have issued our report thereon dated [REPORT DATE]. Professional standards
 require that we communicate certain matters to those charged with
 governance of the Plan. This letter provides those required communications.
@@ -56,15 +56,27 @@ OUR RESPONSIBILITY UNDER GENERALLY ACCEPTED AUDITING STANDARDS
 As communicated in our engagement letter dated [DATE], our responsibility,
 as described by professional standards, is to plan and perform our audit
 to obtain reasonable assurance about whether the financial statements are
-free of material misstatement, whether caused by error or fraud. Because
-of the limited scope election under 29 CFR 2520.103-8, we did not perform
-auditing procedures on the certified investment information. Accordingly,
-we were unable to express an opinion on the financial statements as a whole.
+free of material misstatement, whether caused by error or fraud. As
+permitted by ERISA Section 103(a)(3)(C), management elected to have our
+audit not extend to investment information certified by a qualified
+institution, except for the limited procedures described in our report.
+Our report therefore gives a two-part opinion: on the amounts and
+disclosures other than the certified investment information, and on whether
+the certified investment information in the statements agrees to, or is
+derived from, the certification.
 
 Our responsibility does not include establishing or maintaining internal
 controls or assuring compliance with the plan document, ERISA, or the
 Internal Revenue Code. However, we communicate internal control matters
 and other findings that come to our attention during the audit.
+
+PLANNED SCOPE, TIMING, AND SIGNIFICANT RISKS
+--------------------------------------------
+
+We communicated the planned scope and timing of the audit, including the
+significant risks we identified, on [DATE]. The significant risks were:
+- [e.g., management override of controls]
+- [other significant risks]
 
 SIGNIFICANT AUDIT MATTERS
 -------------------------
@@ -110,15 +122,15 @@ relates to:
   values, or other appropriate valuation methodologies for the types
   of investments held.
 
-- [For stable value funds:] Contract value of fully benefit-responsive
-  investment contracts - The Plan holds investments in stable value
-  funds that are reported at contract value. Fair value of these
-  investments was $[AMOUNT] compared to contract value of $[AMOUNT].
+- [For fully benefit-responsive contracts held directly by the Plan:]
+  Contract value - These contracts are reported at contract value of
+  $[AMOUNT].
 
 - [For employer securities - closely held:] Fair value of employer
   securities - The Plan holds [NUMBER] shares of employer stock valued
   at $[AMOUNT] based on an independent appraisal dated [DATE].
 
+[For estimates that are not certified investment information:]
 We evaluated the key factors and assumptions used to develop these
 estimates and determined that they are reasonable in relation to the
 financial statements taken as a whole.
@@ -140,6 +152,20 @@ in performing and completing our audit.
 We encountered the following difficulties during our audit:
 - [Describe difficulties, such as delays in receiving information,
   unavailability of personnel, etc.]
+
+[Also include, if applicable:]
+- Significant unusual transactions
+- Difficult or contentious matters on which we consulted outside the
+  engagement team
+- Circumstances that affected the form and content of our report
+
+REPORTABLE FINDINGS
+-------------------
+
+[AU-C 703 requires reportable findings to be communicated in writing on a
+timely basis. They can include identified or suspected noncompliance with
+laws or regulations, and other significant findings about the Plan's
+operations. List each finding, or state that none were identified.]
 ```
 
 ---
@@ -161,8 +187,10 @@ effectiveness of the Plan's internal control. Accordingly, we do not
 express an opinion on the effectiveness of the Plan's internal control.
 
 We did not identify any deficiencies in internal control that we consider
-to be significant deficiencies or material weaknesses.
+to be material weaknesses.
 ```
+
+**Do not state in writing that no *significant deficiencies* were identified.** AU-C 265 prohibits that written statement because of the risk it will be misread. A statement that no *material weaknesses* were identified is allowed.
 
 ### When Deficiencies Identified
 
@@ -230,25 +258,30 @@ time frame required by Department of Labor regulations.
 
 Criteria: DOL regulations require that participant contributions be
 remitted to the trust as soon as they can reasonably be segregated
-from the employer's general assets, but no later than the 15th business
-day of the month following the month in which the contributions were
-withheld. For smaller plans, the DOL has established a 7-business day
-safe harbor.
+from the employer's general assets. The 15th business day of the month
+following the month of withholding is an outer limit, not a safe harbor.
+For plans with fewer than 100 participants at the beginning of the plan
+year, deposit within 7 business days is a safe harbor (29 CFR
+2510.3-102).
 
 Cause: [Describe cause - e.g., payroll processing delays, manual
 processes, lack of monitoring, etc.]
 
 Effect: Late remittance of participant contributions constitutes a
-prohibited transaction under ERISA Section 406(a)(1)(D) and IRC
-Section 4975(c)(1)(D), requiring correction under DOL regulations.
+prohibited transaction under ERISA Section 406 and IRC Section 4975.
+The late amounts and lost earnings must be corrected, late contributions
+are reported on Form 5500 Schedule H, line 4a, and the employer may owe an
+excise tax reported on Form 5330.
 Total late contributions identified: $[AMOUNT]. Lost earnings
 calculated: $[AMOUNT].
 
 Recommendation: We recommend that the Plan implement procedures to
 ensure participant contributions are remitted within [1-3] business
 days of payroll. Additionally, we recommend the Plan Sponsor correct
-the late contributions through the DOL's Voluntary Fiduciary Correction
-Program.
+the late contributions, considering the DOL's Voluntary Fiduciary
+Correction Program or, if its conditions are met (including lost earnings
+of $1,000 or less and deposit within 180 days), its Self-Correction
+Component.
 
 Management Response: [Include management's response and corrective
 action plan]
@@ -436,6 +469,8 @@ Sincerely,
 | All findings accurately described | ☐ |
 | Management responses obtained (if including) | ☐ |
 | Internal control classification correct (MW vs SD) | ☐ |
+| Written control communication issued within 60 days after report release (AU-C 265) | ☐ |
+| Reportable findings communicated in writing (AU-C 703) | ☐ |
 | Uncorrected misstatements listed (if any) | ☐ |
 | All required communications included | ☐ |
 | Partner review completed | ☐ |
@@ -451,4 +486,4 @@ Sincerely,
 
 ---
 
-*Template Version: 2024*
+*Template Version: December 2026*

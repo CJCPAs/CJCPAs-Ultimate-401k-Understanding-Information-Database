@@ -2,7 +2,7 @@
 
 ## Overview
 
-Terminating a 401(k) plan is a complex process that requires careful planning, regulatory compliance, and proper execution. Whether due to business closure, acquisition, or strategic decision, plan sponsors must follow specific procedures to properly terminate a plan while protecting participant benefits. This comprehensive guide covers all aspects of 401(k) plan termination.
+Terminating a 401(k) plan is a complex process that requires careful planning, regulatory compliance, and proper execution. Whether due to business closure, acquisition, or strategic decision, plan sponsors must follow specific procedures to properly terminate a plan while protecting participant benefits. This guide covers the main aspects of 401(k) plan termination.
 
 ## Table of Contents
 
@@ -33,18 +33,18 @@ Plan termination is the permanent discontinuation of a plan:
 
 | Term | Definition |
 |------|------------|
-| Termination date | Date plan officially terminates |
+| Termination date | Date set by the plan sponsor's resolution, when contributions stop. If assets are not distributed as soon as administratively feasible (generally within 12 months), the IRS may treat the plan as never terminated |
 | Distribution date | Date final distributions made |
 | Winding up period | Time between termination and final distribution |
 | Full vesting | 100% vesting required upon termination |
-| Successor plan | New plan established after termination |
+| Successor (alternative) plan | Another defined contribution plan of the employer that exists between the termination date and 12 months after all assets are distributed |
 
 ### Legal Requirements
 
 | Requirement | Source |
 |-------------|--------|
 | Full vesting | IRC 411(d)(3) |
-| Distribution | IRC 401(a)(14) |
+| Distribution | IRC 401(k)(10), 401(a)(14); Rev. Rul. 89-87 |
 | Nondiscrimination | IRC 401(a)(4) |
 | Reporting | ERISA 103, IRC 6058 |
 | Fiduciary duties | ERISA 404 |
@@ -101,19 +101,23 @@ Upon plan termination:
 | Requirement | Description |
 |-------------|-------------|
 | 100% vesting | All participants become fully vested |
+| Who | All affected employees with a balance, including former employees who have not yet been cashed out or forfeited under the plan's terms |
 | All contributions | Applies to all employer contributions |
 | Immediate | Effective on termination date |
-| Forfeitures | No forfeitures after termination |
+| Forfeitures | No new forfeitures after termination; allocate or use any remaining forfeiture account before final distribution |
 
 ### Successor Plan Limitations
 
-If successor plan established:
+If the employer has another defined contribution plan, elective deferrals generally **cannot be distributed** because of the termination. The plan must be merged, or kept until participants have another distribution event.
 
 | Rule | Requirement |
 |------|-------------|
-| 12-month rule | Cannot establish new defined contribution plan within 12 months |
-| Same employer | Applies to controlled group |
-| Exceptions | Certain exceptions apply |
+| Test period | Any time from the termination date through **12 months after all assets are distributed** (not 12 months after the termination date) |
+| Who is tested | The employer and its controlled group, so an acquirer's existing plan counts |
+| Not counted | ESOPs, SEPs, SIMPLE IRAs, 403(b) plans and 457 plans |
+| Small-overlap exception | Another plan is ignored if fewer than 2% of the employees eligible under the terminated plan are eligible under it during the surrounding 24-month period |
+
+An employer may start a new plan during this period, but doing so can make the earlier deferral distributions improper. In a stock acquisition, the target's plan usually must be terminated **before** closing (see [Mergers](401k-mergers.md#decide-before-closing-terminate-or-merge)). Sources: Treas. Reg. 1.401(k)-1(d)(4); [IRS plan termination FAQs](https://www.irs.gov/Retirement-Plans/Retirement-Plans-FAQs-regarding-Plan-Terminations).
 
 ### Partial Termination
 
@@ -121,7 +125,7 @@ May occur without formal termination:
 
 | Trigger | Description |
 |---------|-------------|
-| Large layoff | Significant workforce reduction |
+| Large layoff | Significant workforce reduction. Employer-initiated turnover of 20% or more creates a rebuttable presumption (Rev. Rul. 2007-43) |
 | Location closure | Closing of plant/office |
 | Eligibility change | Excluding employee group |
 
@@ -230,9 +234,14 @@ Phase 5: Final Steps (Months 12-18)
 
 | Filing | Deadline |
 |--------|----------|
-| Final Form 5500 | 7 months after plan year end |
+| Final Form 5500 | Last day of the 7th month after the final plan year ends. The final plan year ends when **all assets are distributed**, so it is often a short year |
+| Form 5558, if needed | By the original Form 5500 due date (2½-month extension) |
+| Form 1099-R, Form 945 | For the calendar year of the distributions and withholding |
+| Form 8955-SSA | If separated participants with deferred vested benefits must be reported or removed |
 | Check "final return" box | On final 5500 |
 | Attach required schedules | All applicable schedules |
+
+Form 5500 is still required for each year until assets reach zero, even after the termination date.
 
 ---
 
@@ -264,20 +273,24 @@ Receives Distribution Package:
 Participant Makes Election
         ↓
 If No Election:
-- Small balance (<$5,000): Auto-rollover to IRA
-- Larger balance: Hold pending election
+- Over $1,000 up to plan limit (max $7,000): Auto-rollover to IRA
+- $1,000 or less: May be paid in cash if plan allows
+- Larger balance: Cannot be held indefinitely in a
+  terminated plan; see note below
         ↓
 Process Distribution
         ↓
 Issue 1099-R
 ```
 
+**Larger balances with no election:** If the terminating plan offers no annuity option and the employer has no other defined contribution plan, the balance can generally be distributed without consent (Treas. Reg. 1.411(a)-11(e)). DOL's safe harbor for terminated plans ([29 CFR 2550.404a-3](https://www.law.cornell.edu/cfr/text/29/2550.404a-3)) generally calls for a rollover to an IRA. If the employer has another defined contribution plan, the balance may be transferred there. The PBGC program is another route. Confirm the plan terms first. The $7,000 cash-out limit is optional; the plan may still say $5,000.
+
 ### Mandatory Tax Withholding
 
 | Distribution Type | Withholding |
 |-------------------|-------------|
 | Direct rollover | No withholding |
-| Cash distribution | 20% federal mandatory |
+| Cash distribution (eligible for rollover) | 20% federal mandatory (not if total is under $200) |
 | Periodic payments | Based on W-4P |
 
 ### 402(f) Notice Requirements
@@ -299,7 +312,8 @@ DISTRIBUTION TIMELINE
 Day 1: Send distribution package
 Day 30: First reminder notice
 Day 45: Second reminder notice
-Day 60: Election deadline
+Day 60: Election deadline (notice must be given 30-180 days before
+        payment unless the participant waives the 30 days)
 Day 75: Process distributions with elections
 Day 90: Automatic rollovers for small balances
 Day 120: Follow-up on missing participants
@@ -322,7 +336,7 @@ Ongoing: Continue locating missing participants
 
 ### When Required
 
-Determination letter is optional but recommended:
+Determination letter is optional. Whether it is worth the cost depends on the plan:
 
 | Situation | Recommendation |
 |-----------|----------------|
@@ -342,13 +356,13 @@ Determination Letter Process:
    - User fee
 
 2. Submit to IRS
-   - Mail to appropriate address
+   - File electronically through Pay.gov
    - Include all required documents
 
 3. IRS Review
    - IRS reviews plan documents
    - May request additional information
-   - Processing time: 6-12 months
+   - Processing time varies; check the IRS website
 
 4. Determination Issued
    - Favorable determination letter
@@ -421,7 +435,7 @@ Participant is missing when:
 
 ### Search Requirements
 
-DOL guidance requires reasonable search:
+ERISA requires a prudent search. DOL's January 2021 best practices list examples; they are not a checklist that guarantees compliance. Steps that are commonly used:
 
 | Step | Description |
 |------|-------------|
@@ -436,11 +450,12 @@ DOL guidance requires reasonable search:
 
 | Option | Description |
 |--------|-------------|
-| Automatic IRA rollover | For balances $1,000-$5,000 |
-| State escheatment | Unclaimed property |
-| Bank account | Federally insured account |
-| PBGC program | For terminating plans |
-| Hold in plan | If plan not fully terminated |
+| Automatic IRA rollover | The usual default for a terminated plan, any balance ([29 CFR 2550.404a-3](https://www.law.cornell.edu/cfr/text/29/2550.404a-3)) |
+| PBGC program | For terminating plans; DOL will not pursue fiduciaries who use it in good faith after a diligent search ([FAB 2021-01](https://dol.gov/sites/dolgov/files/ebsa/pdf_files/2021-01.pdf)) |
+| State unclaimed property fund | Limited. Mainly balances of $1,000 or less ([FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) conditions), and voluntary, not required |
+| Bank account | Federally insured account in the person's name; limited, mainly balances of $1,000 or less |
+
+"Hold in plan" is not a long-term option: the plan is not terminated until all assets are out.
 
 ### PBGC Missing Participants Program
 
@@ -448,7 +463,7 @@ For terminating defined contribution plans:
 
 | Feature | Description |
 |---------|-------------|
-| Eligibility | Terminating DC plans |
+| Eligibility | Terminating DC plans (voluntary) |
 | Transfer | Transfer benefits to PBGC |
 | Search | PBGC locates participants |
 | Payment | PBGC pays when found |
@@ -495,14 +510,14 @@ Resolution: Transfer to PBGC program
 ```
 FINAL FORM 5500 CHECKLIST
 
-☐ Check "Final Return/Report" box (Part I, Line 3)
+☐ Check "the final return/report" box (Part I, Line B)
 ☐ Report final participant count
 ☐ Report final asset values
 ☐ Report all distributions
 ☐ Attach Schedule H or I (financial)
 ☐ Attach Schedule R (retirement plan info)
-☐ Attach audit report (if large plan)
-☐ File within 7 months of plan year end
+☐ Attach audit report (if large plan; test short final year too)
+☐ File by the last day of the 7th month after final distribution
 ☐ Maintain records for 6 years
 ```
 
@@ -510,7 +525,7 @@ FINAL FORM 5500 CHECKLIST
 
 | Filing | Requirement |
 |--------|-------------|
-| Unclaimed property | If esccheating benefits |
+| Unclaimed property | If voluntarily transferring eligible balances to a state fund |
 | State tax | If state requires filing |
 | Business closure | If applicable |
 
@@ -637,4 +652,4 @@ Final Phase:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

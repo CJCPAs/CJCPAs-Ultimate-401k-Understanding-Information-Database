@@ -2,7 +2,9 @@
 
 ## Complete Templates and Examples
 
-This document provides comprehensive sample financial statements for traditional limited scope 401(k) plan audits, including the auditor's report, financial statements, notes to financial statements, and supplemental schedules.
+This document provides sample financial statements for ERISA Section 103(a)(3)(C) audits of 401(k) plans (the audits formerly called "limited scope"), including the auditor's report, financial statements, notes to financial statements, and supplemental schedules.
+
+> **Use with care.** ABC Company and all amounts are fictional. The dates and dollar limits are for plan year 2024; update them for the year you are reporting on (for example, the elective deferral limit is $23,500 for 2025, $24,500 for 2026 and $25,500 for 2027: [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf), [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf)). The report below is an original paraphrase that follows the AU-C section 703 structure. It is **not** AICPA text; auditors must use the illustrative reports in the current professional standards.
 
 ---
 
@@ -19,7 +21,9 @@ This document provides comprehensive sample financial statements for traditional
 
 ## Limited Scope Auditor's Report
 
-### Independent Auditor's Report (SAS 136 Format)
+### Independent Auditor's Report (SAS 136 / AU-C 703 Structure)
+
+Before SAS No. 136 (periods ending on or after December 15, 2021), a limited scope report ended in a disclaimer of opinion. It no longer does. The report now opens with the scope and nature of the ERISA Section 103(a)(3)(C) audit and gives a **two-part opinion**. See [SAS No. 136](https://assets.ctfassets.net/rb9cdnjh59cm/1uD7q1OARjFGBZL6lP1ehd/091ff523a28fe26766cd47a8c7903497/sas-136.pdf).
 
 ```
                     INDEPENDENT AUDITOR'S REPORT
@@ -27,92 +31,138 @@ This document provides comprehensive sample financial statements for traditional
 To the Plan Administrator and Plan Participants
 ABC Company 401(k) Retirement Savings Plan
 
-Scope and Nature of the ERISA-Permitted Limited Scope Audit
+Scope and Nature of the ERISA Section 103(a)(3)(C) Audit
 
-We have performed a limited scope audit of the financial statements of
-the ABC Company 401(k) Retirement Savings Plan (the "Plan"), which
-comprise the statements of net assets available for benefits as of
-December 31, 2024 and 2023, and the related statements of changes in
+We performed audits of the financial statements of the ABC Company
+401(k) Retirement Savings Plan (the "Plan"), an employee benefit plan
+subject to the Employee Retirement Income Security Act of 1974
+("ERISA"), as permitted by ERISA Section 103(a)(3)(C). The financial
+statements are the statements of net assets available for benefits as
+of December 31, 2024 and 2023, the related statements of changes in
 net assets available for benefits for the years then ended, and the
-related notes to the financial statements.
+related notes.
 
-An ERISA-permitted limited scope audit of such financial statements
-comprises performing procedures to obtain audit evidence about the
-amounts and disclosures in the financial statements in accordance with
-auditing standards generally accepted in the United States of America
-(GAAS). The procedures selected depend on the auditor's judgment,
-including the assessment of the risks of material misstatement of the
-financial statements, whether due to fraud or error. In making those
-risk assessments, the auditor considers internal control relevant to
-the Plan's preparation and fair presentation of the financial
-statements in order to design audit procedures that are appropriate
-in the circumstances.
+Management determined that the election is permissible in the
+circumstances and elected to have the audits performed under ERISA
+Section 103(a)(3)(C) and 29 CFR 2520.103-8. Under that election, our
+audits did not need to extend to statements or information about
+assets held for investment of the Plan that were prepared and
+certified by a bank or similar institution, or an insurance carrier,
+that is regulated, supervised, and subject to periodic examination by
+a state or federal agency, in accordance with 29 CFR 2520.103-5.
 
-As permitted by 29 CFR 2520.103-8 of the Department of Labor's Rules
-and Regulations for Reporting and Disclosure under the Employee
-Retirement Income Security Act of 1974, the plan administrator
-instructed us not to perform, and we did not perform, any auditing
-procedures with respect to the information summarized in Note 4,
-which was certified by XYZ Bank, N.A., the custodian of the Plan,
-except for comparing such information with the related financial
-statements and supplemental schedules. We have been informed by
-the plan administrator that the custodian is a bank regulated and
-supervised by a federal agency and that the certification required
-by 29 CFR 2520.103-8 has been received.
+Management obtained a certification from XYZ Bank, N.A., the trustee
+and custodian of the Plan, as of December 31, 2024 and 2023 and for
+the years then ended, stating that the certified investment
+information described in Note 4 is complete and accurate.
 
-The form and content of the information included in the financial
-statements and supplemental schedules, other than that derived from
-the certified investment information, have been audited by us in
-accordance with GAAS and, in our opinion, are presented in compliance
-with the Department of Labor's Rules and Regulations for Reporting
-and Disclosure under the Employee Retirement Income Security Act
-of 1974.
+Opinion
 
-Responsibilities of Plan Management and Those Charged with
-Governance for the Financial Statements
+In our opinion, based on our audits and on the procedures described
+in the Auditor's Responsibilities section of this report:
 
-Plan management is responsible for the preparation and fair
-presentation of these financial statements in accordance with
-accounting principles generally accepted in the United States
-of America; this includes the design, implementation, and maintenance
-of internal control relevant to the preparation and fair presentation
-of financial statements that are free from material misstatement,
-whether due to fraud or error.
+  - the amounts and disclosures in the accompanying financial
+    statements, other than those that agree to or are derived from
+    the certified investment information, are presented fairly, in all
+    material respects, in accordance with accounting principles
+    generally accepted in the United States of America ("GAAP"); and
 
-Plan management is also responsible for maintaining a current plan
-instrument, administering the Plan, and determining that the Plan's
-transactions that are presented and disclosed in the financial
-statements are in conformity with the Plan's provisions.
+  - the information in the accompanying financial statements about
+    assets held by, and certified to by, a qualified institution
+    agrees to, or is derived from, in all material respects, the
+    information prepared and certified by an institution that
+    management determined meets the requirements of ERISA Section
+    103(a)(3)(C).
 
-Disclaimer of Opinion on the Financial Statements
+Basis for Opinion
 
-Because of the significance of the matter described in the Scope and
-Nature of the ERISA-Permitted Limited Scope Audit section of our
-report, we have not obtained sufficient appropriate audit evidence
-to provide a basis for an audit opinion. Accordingly, we do not
-express an opinion on these financial statements.
+We conducted our audits in accordance with auditing standards
+generally accepted in the United States of America ("GAAS"). Our
+responsibilities under those standards are described further in the
+Auditor's Responsibilities section. We are required to be independent
+of the Plan and to meet our other ethical responsibilities relevant to
+our audits. We believe the audit evidence we obtained is sufficient
+and appropriate to provide a basis for our ERISA Section 103(a)(3)(C)
+audit opinion.
 
-Report on Supplemental Schedules
+Responsibilities of Management for the Financial Statements
+
+Management is responsible for the preparation and fair presentation of
+the financial statements in accordance with GAAP, and for the design,
+implementation, and maintenance of internal control relevant to
+statements that are free from material misstatement, whether due to
+fraud or error.
+
+Management's election of an ERISA Section 103(a)(3)(C) audit does not
+affect its responsibility for the financial statements.
+
+Management is required to evaluate whether conditions or events raise
+substantial doubt about the Plan's ability to continue as a going
+concern for the period required by GAAP.
+
+Management is also responsible for maintaining a current plan
+instrument, including all plan amendments; for administering the Plan;
+and for determining that the Plan's transactions presented and
+disclosed in the financial statements conform with the Plan's
+provisions, including maintaining sufficient participant records to
+determine the benefits due or that may become due.
+
+Auditor's Responsibilities for the Audit of the Financial Statements
+
+Except as described in the Scope and Nature section, our objectives
+are to obtain reasonable assurance about whether the financial
+statements as a whole are free from material misstatement, whether due
+to fraud or error, and to issue a report that includes our opinion.
+[Complete this section with the AU-C 703 required elements: meaning of
+reasonable assurance and materiality; professional judgment and
+skepticism; identifying and responding to assessed risks; the
+understanding of internal control, without an opinion on its
+effectiveness; evaluating accounting policies, estimates, and overall
+presentation; the going concern conclusion; and required
+communications with those charged with governance.]
+
+Our audits did not extend to the certified investment information,
+except for obtaining and reading the certification, comparing the
+certified information with the related information in the financial
+statements, and reading the disclosures about it to assess whether
+they are in accordance with the presentation and disclosure
+requirements of GAAP. Accordingly, an ERISA Section 103(a)(3)(C) audit
+does not have the objective of expressing an opinion on the financial
+statements as a whole as presented in accordance with GAAP.
+
+Other Matter - Supplemental Schedules Required by ERISA
 
 The supplemental schedules of assets (held at end of year) as of
-December 31, 2024 and delinquent participant contributions for the
-year ended December 31, 2024 (supplemental schedules) are required
-by the Department of Labor's Rules and Regulations for Reporting
-and Disclosure under the Employee Retirement Income Security Act
-of 1974 and are presented for the purpose of additional analysis.
-The supplemental schedules are the responsibility of plan management.
-The supplemental schedules were derived from and relate directly
-to the underlying accounting and other records used to prepare the
-financial statements. The supplemental schedules have been subjected
-to the auditing procedures applied in our limited scope audit of the
-financial statements. In our opinion, the supplemental schedules are
-fairly stated, in all material respects, in relation to the financial
-statements as a whole.
+December 31, 2024 and of delinquent participant contributions for the
+year then ended are presented for additional analysis and are not a
+required part of the financial statements. They are supplementary
+information required by the Department of Labor's Rules and Regulations
+for Reporting and Disclosure under ERISA. They are the responsibility
+of management and were derived from and relate directly to the records
+used to prepare the financial statements. Other than the information
+that agrees to or is derived from the certified investment
+information, the schedules were subjected to the auditing procedures
+applied in our audits and to additional procedures required by GAAS.
+
+In our opinion:
+
+  - the form and content of the supplemental schedules, other than the
+    information that agrees to or is derived from the certified
+    investment information, are presented, in all material respects,
+    in conformity with the Department of Labor's Rules and Regulations
+    for Reporting and Disclosure under ERISA; and
+
+  - the information in the supplemental schedules about assets held
+    by, and certified to by, a qualified institution agrees to, or is
+    derived from, in all material respects, the information prepared
+    and certified by an institution that management determined meets
+    the requirements of ERISA Section 103(a)(3)(C).
 
 
 [Audit Firm Name]
 [City, State]
-[Date - No earlier than date management representation letter signed]
+[Date - no earlier than the date sufficient appropriate audit evidence was
+ obtained; the management representation letter carries the same date]
 ```
 
 ---
@@ -120,6 +170,8 @@ statements as a whole.
 ## Statement of Net Assets Available for Benefits
 
 ### Comparative Presentation (Required)
+
+ERISA Section 103(b)(3) calls for the statement of assets and liabilities in comparative form with the end of the prior plan year.
 
 ```
                 ABC COMPANY 401(K) RETIREMENT SAVINGS PLAN
@@ -164,12 +216,14 @@ NET ASSETS AVAILABLE FOR BENEFITS           $ 76,359,200   $ 68,748,477
         See accompanying notes to financial statements.
 ```
 
-### Single Year Presentation (Alternative)
+### Additional Line Items (Current-Year Column Only)
+
+This version shows captions for plans that hold individual securities. Only the current-year column is shown to save space; an ERISA filing still needs the prior year-end column. Its amounts are independent of the statement above.
 
 ```
                 ABC COMPANY 401(K) RETIREMENT SAVINGS PLAN
-           STATEMENT OF NET ASSETS AVAILABLE FOR BENEFITS
-                        December 31, 2024
+           STATEMENTS OF NET ASSETS AVAILABLE FOR BENEFITS
+         December 31, 2024 [add December 31, 2023 comparative column]
 
                                                           2024
                                                       ------------
@@ -236,7 +290,7 @@ Investment income:
   Net appreciation in fair value
     of investments                          $  4,567,890   $  5,678,901
   Interest income                                234,567        212,345
-  Dividend income                              1,234,567      1,123,456
+  Dividend income                              1,233,567      1,123,456
                                             ------------   ------------
     Net investment income                      6,036,024      7,014,702
                                             ------------   ------------
@@ -335,6 +389,8 @@ NET ASSETS AVAILABLE FOR BENEFITS:
 ---
 
 ## Notes to Financial Statements
+
+**Drafting note:** the sample matching formula (100% of the first 3% plus 50% of the next 2%) is the same as the basic safe harbor match, but this fictional plan applies graded vesting, so it is **not** a safe harbor plan and must pass ADP/ACP testing. A traditional safe harbor match must be 100% vested immediately.
 
 ### Complete Notes Template
 
@@ -520,39 +576,24 @@ The Plan is subject to routine audits by taxing jurisdictions; however,
 there are currently no audits for any tax periods in progress.
 
 
-NOTE 4 - INVESTMENTS
+NOTE 4 - INVESTMENTS AND CERTIFIED INFORMATION
 
-The Plan's investments are held by XYZ Bank, N.A., the Plan's
-custodian. Pursuant to the limited scope audit requirements of
-29 CFR 2520.103-8, the Plan administrator has elected to limit
-the scope of the annual audit, and the auditor's procedures with
-respect to the following information certified by the custodian
-were limited to comparing this information with the related
-financial statements.
-
-The following presents investments that represent 5% or more of
-the Plan's net assets as of December 31:
+The Plan's investments are held by XYZ Bank, N.A., the Plan's trustee
+and custodian. The Plan administrator elected an audit under ERISA
+Section 103(a)(3)(C), as permitted by 29 CFR 2520.103-8, and obtained
+a certification from XYZ Bank, N.A. that the following information
+included in the financial statements and supplemental schedules is
+complete and accurate:
 
                                             2024           2023
                                         ------------   ------------
-ABC Large Cap Growth Fund               $  8,456,789   $  7,234,567
-ABC S&P 500 Index Fund                    12,345,678     11,234,567
-ABC Target Date 2035 Fund                  6,789,012      5,678,901
-XYZ Stable Value Fund                      8,765,432      8,234,567
-ABC Company Common Stock                   3,456,789      3,123,456
+Investments, at fair value              $ 73,724,634   $ 66,381,824
+Net appreciation in fair value
+  of investments                           4,567,890      5,678,901
+Interest and dividends                     1,468,134      1,335,801
 
-During 2024, the Plan's investments (including gains and losses
-on investments bought and sold, as well as held during the year)
-appreciated in value as follows:
-
-                                              2024
-                                          ------------
-Mutual funds                              $  3,456,789
-Common collective trusts                       789,012
-Employer securities                            322,089
-                                          ------------
-Net appreciation in fair value            $  4,567,890
-                                          ============
+Net appreciation includes gains and losses on investments bought and
+sold, as well as held, during the year.
 
 
 NOTE 5 - FAIR VALUE MEASUREMENTS
@@ -679,14 +720,16 @@ December 31:
                                         ------------   ------------
 Net assets available for benefits
   per the financial statements          $ 76,359,200   $ 68,748,477
-Less: Adjustment from fair value
-  to contract value for fully
-  benefit-responsive investment
-  contracts                                 (123,456)       (98,765)
+Less: Amounts allocated to withdrawing
+  participants                               (45,678)       (42,345)
                                         ------------   ------------
 Net assets available for benefits
-  per the Form 5500                     $ 76,235,744   $ 68,649,712
+  per the Form 5500                     $ 76,313,522   $ 68,706,132
                                         ============   ============
+
+Amounts allocated to withdrawing participants are recorded on the Form
+5500 for benefit claims that were processed and approved for payment
+before year-end but not yet paid.
 
 The following is a reconciliation of benefits paid to participants
 per the financial statements to the Form 5500 for the year ended
@@ -719,7 +762,7 @@ require disclosure.
 - Significant changes in participation
 
 
-NOTE 10 - EXEMPT PROHIBITED TRANSACTIONS
+NOTE 10 - NONEXEMPT PROHIBITED TRANSACTIONS
 
 [Include if late deposits occurred:]
 
@@ -728,9 +771,14 @@ participant contributions were not deposited to the trust within
 the time frame specified by DOL regulations. The Plan corrected
 these prohibited transactions under the Department of Labor's
 Voluntary Fiduciary Correction Program and contributed lost
-earnings of $2,345 to affected participant accounts during 2024.
+earnings of $430 to affected participant accounts during 2024.
 See Schedule of Delinquent Participant Contributions.
 ```
+
+**Drafting notes:**
+- ASU 2015-12 removed the requirements to list individual investments of 5% or more of net assets and to break out net appreciation by general type of investment, so Note 4 does not show them.
+- Under ASU 2015-12, investment contracts held **directly** by a plan that are fully benefit-responsive are reported at contract value only. An interest in a stable value collective trust, as here, is measured at fair value (NAV). The old "fair value to contract value" reconciling item no longer arises from these fact patterns.
+- Master trusts, self-directed brokerage windows and directly held insurance contracts may need more disclosure. See [Footnote Disclosures](401k-footnote-disclosures.md).
 
 ---
 
@@ -753,16 +801,16 @@ RECONCILIATION OF INVESTMENTS PER FINANCIAL STATEMENTS TO FORM 5500
                                     Statements      Form 5500    Difference
                                     -----------    -----------   ----------
 Investments at fair value           $73,724,634    $73,724,634   $        -
-Adjustment to contract value
-  (stable value)                              -       (123,456)    (123,456)
+Notes receivable from
+  participants                                -      2,345,678    2,345,678
                                     -----------    -----------   ----------
-Total investments                   $73,724,634    $73,601,178   $ (123,456)
+Total investments                   $73,724,634    $76,070,312   $2,345,678
                                     ===========    ===========   ==========
 
 Explanation of Difference:
-The stable value fund is reported at fair value in the financial
-statements ($8,765,432) and at contract value ($8,641,976) on
-Form 5500, a difference of $123,456.
+GAAP presents participant loans as notes receivable ($2,345,678), not
+as investments. Form 5500 Schedule H reports them with investments.
+Total net assets are not affected.
 ```
 
 ### Benefits Paid Reconciliation Template
@@ -773,27 +821,32 @@ RECONCILIATION OF BENEFITS PAID PER FINANCIAL STATEMENTS TO FORM 5500
                                                     Amount
                                                 -----------
 Benefits paid per financial statements          $ 4,234,567
-Add: Deemed distributions (loan defaults)            56,789
-Add: Amounts payable at year-end                     45,678
-Less: Amounts payable at prior year-end             (42,345)
+Add: Allocated to withdrawing participants,
+  current year-end                                   45,678
+Less: Allocated to withdrawing participants,
+  prior year-end                                    (42,345)
                                                 -----------
-Benefits paid per Form 5500                     $ 4,294,689
+Benefits paid per Form 5500                     $ 4,237,900
                                                 ===========
+
+If there were deemed distributions of participant loans, the Form 5500
+reports them on their own Schedule H line, so they are a separate
+reconciling item.
 ```
 
 ### Participant Count Reconciliation
 
 ```
-RECONCILIATION OF PARTICIPANT COUNTS
+RECONCILIATION OF PARTICIPANT COUNTS (YEAR-END)
 
-                                        Financial
-                                        Statements    Form 5500
+                                        Recordkeeper
+                                        Records       Form 5500
                                         ----------    ---------
 Active participants with account
   balances                                   456          456
 Retired/separated with balances               89           89
 Deceased with balances                         3            3
-Beneficiaries receiving benefits               2            2
+Beneficiaries with balances                    2            2
                                         ----------    ---------
 Total participants with balances             550          550
                                         ==========    =========
@@ -801,9 +854,11 @@ Total participants with balances             550          550
 Participants eligible but not
   participating                               34           34
                                         ----------    ---------
-Total eligible participants                  584          584
+Total including eligible employees           584          584
                                         ==========    =========
 ```
+
+For the audit threshold, plan years beginning on or after January 1, 2023 count participants with account balances at the **beginning** of the year (Form 5500 line 6g(1)); a new plan uses the year-end count in its first year. See [Audit Requirements](401k-audit-requirements.md).
 
 ---
 
@@ -816,13 +871,13 @@ Total eligible participants                  584          584
 | Plan description | ☐ | Note 1 |
 | Significant accounting policies | ☐ | Note 2 |
 | Tax status | ☐ | Note 3 |
-| Investments | ☐ | Note 4 |
+| Investments and certified information (103(a)(3)(C) audits) | ☐ | Note 4 |
 | Fair value measurements | ☐ | Note 5 |
 | Related party/party-in-interest transactions | ☐ | Note 6 |
 | Risks and uncertainties | ☐ | Note 7 |
 | Form 5500 reconciliation (if different) | ☐ | Note 8 |
 | Subsequent events | ☐ | Note 9 |
-| Prohibited transactions (if any) | ☐ | Note 10 |
+| Nonexempt prohibited transactions (if any) | ☐ | Note 10 |
 
 ### Additional Disclosures (If Applicable)
 
@@ -830,7 +885,6 @@ Total eligible participants                  584          584
 |------------|-------------|-----------|
 | Plan merger or spinoff | ☐ | ☐ |
 | Plan termination | ☐ | ☐ |
-| Federal financial assistance | ☐ | ☐ |
 | Concentrations of credit risk | ☐ | ☐ |
 | Derivatives and hedging | ☐ | ☐ |
 | Master trust information | ☐ | ☐ |
@@ -848,4 +902,4 @@ Total eligible participants                  584          584
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

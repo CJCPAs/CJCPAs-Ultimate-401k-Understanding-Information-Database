@@ -1,6 +1,6 @@
 # 401(k) Plan External Resources & Official Links
 
-A curated collection of official resources, regulatory guidance, and professional standards for 401(k) plan audits. All links verified as of November 2025.
+A curated collection of official resources, regulatory guidance, and professional standards for 401(k) plan audits. Content was updated in December 2026. Not every link was re-opened in that update, and agencies move pages often; if a link fails, search the agency's site for the title.
 
 ---
 
@@ -31,8 +31,8 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Resource | URL | Description |
 |----------|-----|-------------|
 | **Reporting & Disclosure Guide** | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/reporting-and-disclosure-guide-for-employee-benefit-plans.pdf | Comprehensive reporting requirements |
-| **Audit Quality Study** | https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/employee-benefit-plan-auditing | DOL findings on EBP audit quality |
-| **Deficient Filer Enforcement** | https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/enforcement/oe-manual | DOL enforcement procedures |
+| **Audit Quality Study (Nov 2023)** | https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/assessing-the-quality-of-employee-benefit-plan-audits-report.pdf | DOL findings on EBP audit quality: 30% of audits reviewed had major deficiencies |
+| **EBSA Enforcement Manual** | https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/enforcement/oe-manual | DOL enforcement procedures |
 
 ### Fiduciary & Compliance
 
@@ -47,8 +47,9 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Resource | URL | Description |
 |----------|-----|-------------|
 | **Voluntary Fiduciary Correction Program (VFCP)** | https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/vfcp | Late contribution corrections |
-| **VFCP Online Calculator** | https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/vfcp/online-calculator | Calculate lost earnings |
-| **Delinquent Filer Voluntary Compliance (DFVC)** | https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/dfvcp | Late Form 5500 filing |
+| **VFCP Fact Sheet** | https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/vfcp | Amended program, including the Self-Correction Component effective March 17, 2025 |
+| **VFCP Online Calculator** | https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/vfcp/calculator | Calculate lost earnings |
+| **Delinquent Filer Voluntary Compliance (DFVCP)** | https://www.askebsa.dol.gov/dfvcepay/ | Late Form 5500 filing |
 
 ### Prohibited Transactions
 
@@ -61,10 +62,15 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 | Guidance | Date | Topic |
 |----------|------|-------|
-| CAR 2022-01 | March 2022 | Cryptocurrency in 401(k) plans |
-| FAB 2022-01 | April 2022 | Missing participants |
-| Final Rule | Nov 2022 | Prudence & Loyalty (ESG) |
-| FAB 2024-01 | 2024 | PEP guidance updates |
+| FAB 2021-01 | January 2021 | Missing participants: terminating plans may use the PBGC program |
+| Final Rule | Nov 2022 | Prudence & Loyalty (ESG); still in force. [Replacement proposed](https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder) Nov 24, 2026 |
+| [IB 2022-01](https://www.law.cornell.edu/cfr/text/29/2509.2022-01) | Sept 2022 | Independence of employee benefit plan accountants |
+| [CAR 2024-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases) | Sept 2024 | Cybersecurity guidance applies to all ERISA plans |
+| [FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) | January 2025 | Missing participants: small balances to state unclaimed property funds |
+| CAR 2025-01 | May 2025 | Rescinds the 2022 cryptocurrency release (CAR 2022-01) |
+| [Notice of vacatur](https://www.federalregister.gov/documents/2026/03/20/2026-05492/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur) | March 2026 | 2024 Retirement Security (fiduciary) Rule removed; 1975 five-part test applies |
+| [FAB 2026-02](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2026-02) | May 2026 | Paper benefit statement enforcement policy |
+| [Final Rule](https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25049.pdf) | Dec 2026 | Selecting designated investment alternatives; effective Feb 16, 2027 |
 
 ---
 
@@ -83,7 +89,8 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Resource | URL | Description |
 |----------|-----|-------------|
 | **Cost-of-Living Adjustments (COLA)** | https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions | Annual limit updates |
-| **2025 COLA Notice** | https://www.irs.gov/newsroom/401k-limit-increases-to-23500-for-2025 | 2025 specific limits |
+| **2027 Limits (Notice 2026-66)** | https://www.irs.gov/pub/irs-drop/n-26-66.pdf | 2027 specific limits |
+| **2026 Limits (Notice 2025-67)** | https://www.irs.gov/pub/irs-drop/n-25-67.pdf | 2026 specific limits |
 | **Retirement Plan Limits Chart** | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits | Limit comparison |
 
 ### Correction Programs
@@ -91,9 +98,10 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Resource | URL | Description |
 |----------|-----|-------------|
 | **EPCRS Overview** | https://www.irs.gov/retirement-plans/epcrs-overview | Employee Plans Compliance Resolution System |
-| **Revenue Procedure 2021-30** | https://www.irs.gov/pub/irs-drop/rp-21-30.pdf | EPCRS guidance (consolidated) |
+| **Revenue Procedure 2026-34** | https://www.irs.gov/pub/irs-drop/rp-26-34.pdf | Current EPCRS guidance, effective October 22, 2026 (replaced Rev. Proc. 2021-30) |
 | **Self-Correction (SCP)** | https://www.irs.gov/retirement-plans/self-correction-program | Self-correction guidance |
 | **Voluntary Correction (VCP)** | https://www.irs.gov/retirement-plans/voluntary-correction-program | VCP submission guidance |
+| **VCP User Fees** | https://www.irs.gov/retirement-plans/voluntary-correction-program-vcp-fees | Current fee schedule |
 | **Fix-It Guides** | https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide | Common errors and fixes |
 
 ### Nondiscrimination Testing
@@ -109,9 +117,9 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Form/Publication | Description |
 |------------------|-------------|
 | **Form 5500 Series** | Annual return/report |
-| **Form 5558** | Extension for Form 5500 |
+| **Form 5558** | Extension for Form 5500 and Form 8955-SSA |
 | **Form 5330** | Excise taxes on retirement plans |
-| **Form 8955-SSA** | Deferred vested benefit statement |
+| **Form 8955-SSA** | Reports separated participants with deferred vested benefits |
 | **Publication 560** | Retirement Plans for Small Business |
 | **Publication 575** | Pension and Annuity Income |
 
@@ -121,7 +129,11 @@ A curated collection of official resources, regulatory guidance, and professiona
 |----------|-----|-------------|
 | **SECURE 2.0 Overview** | https://www.irs.gov/retirement-plans/secure-20 | IRS SECURE 2.0 page |
 | **Notice 2024-02** | https://www.irs.gov/pub/irs-drop/n-24-02.pdf | SECURE 2.0 Q&A guidance |
-| **Notice 2024-73** | https://www.irs.gov/pub/irs-drop/n-24-73.pdf | Catch-up contribution guidance |
+| **Roth Catch-Up Final Regulations (T.D. 10033)** | https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm | Catch-up contributions, including mandatory Roth for high earners |
+| **Automatic Enrollment Final Regulations (T.D. 10061)** | https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a | IRC 414A mandate for newer plans |
+| **Notice 2024-55** | https://www.irs.gov/pub/irs-drop/n-24-55.pdf | Emergency expense and domestic abuse distributions |
+| **Notice 2024-63** | https://www.irs.gov/pub/irs-drop/n-24-63.pdf | Student loan matching |
+| **Notice 2024-73** | https://www.irs.gov/pub/irs-drop/n-24-73.pdf | Long-term part-time employees (mainly 403(b) plans; also timing of final 401(k) rules) |
 
 ---
 
@@ -131,36 +143,34 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 | Resource | URL | Description |
 |----------|-----|-------------|
-| **EBP Audit Quality Center** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality | AICPA EBP center |
-| **EBP Audit Guide** | https://www.aicpa.org/cpe-learning/publication/audit-and-accounting-guide-employee-benefit-plans | Official audit guide (purchase) |
-| **Practice Aids** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality/resources/practiceaids | Free practice aids |
+| **EBP topic page and Audit Quality Center** | https://www.aicpa-cima.com/topic/employee-benefit-plans | AICPA EBP hub |
+| **EBP Audit Guide (2026)** | https://www.aicpa-cima.com/cpe-learning/publication/employee-benefit-plans-audit-and-accounting-guide-20 | Official audit guide (purchase) |
+| **SAS 136 / AU-C 703 Resource Center** | https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center | ERISA plan reporting standard |
 
 ### Audit Standards
 
 | Standard | Description |
 |----------|-------------|
-| **SAS 136** | Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA |
+| **SAS 136 (AU-C 703)** | Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA |
 | **AU-C 210** | Terms of Engagement |
 | **AU-C 240** | Consideration of Fraud |
-| **AU-C 315** | Understanding the Entity and Its Environment |
+| **AU-C 315** | Understanding the Entity and Its Environment and Assessing Risks (revised by SAS 145) |
+| **AU-C 510** | Opening Balances (initial and reaudit engagements) |
 | **AU-C 580** | Written Representations |
-| **AU-C 700** | Forming an Opinion |
+| **AU-C 700** | Forming an Opinion (AU-C 703 applies instead for ERISA plans) |
 
 ### AICPA Tools
 
 | Resource | URL | Description |
 |----------|-----|-------------|
-| **EBP Audit Alert** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality/newsandpublications | Annual audit alerts |
-| **Illustrative Financial Statements** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality/resources/illustrativefinancialstatements | Sample F/S |
-| **Auditor's Reports** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality/resources/auditorsreports | Report templates |
-| **Disclosure Checklists** | https://www.aicpa.org/interestareas/employeebenefitplanauditquality/resources/disclosurechecklists | F/S disclosure checklists |
+| **Special Audit Considerations (Jan 2026)** | https://www.aicpa-cima.com/resources/download/ebp-audit-special-considerations | Current-year audit considerations |
+| **Illustrative statements, reports and checklists** | https://www.aicpa-cima.com/topic/employee-benefit-plans | Start here; some items are for members or purchase |
 
 ### CPE & Training
 
 | Resource | URL | Description |
 |----------|-----|-------------|
-| **EBP Conference** | https://www.aicpa.org/conferences/employee-benefit-plans-conference | Annual AICPA EBP conference |
-| **EBP Certificate** | https://www.aicpa.org/cpe-learning/certificate/employee-benefit-plan-auditing-certificate | EBP audit certificate program |
+| **EBP conferences and certificates** | https://www.aicpa-cima.com/topic/employee-benefit-plans | See the CPE listings on the EBP topic page |
 
 ---
 
@@ -198,11 +208,13 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 | State | Resource |
 |-------|----------|
-| California | https://www.dir.ca.gov/dlse/California_Secure_Choice.html |
-| Illinois | https://www.illinoistreasurer.gov/Individuals/Secure_Choice |
+| All states (tracker) | https://cri.georgetown.edu/states/ |
+| California | CalSavers: https://www.calsavers.com |
+| Minnesota | https://securechoice.mn.gov/employers/program-details |
+| New Jersey | https://nj.gov/treasury/securechoiceprogram/employers/index.shtml |
 | Oregon | https://www.oregonsaves.com |
 
-*Many states now have mandatory retirement programs for employers without plans.*
+*Many states now require employers without a retirement plan to join a state program. Employers with a 401(k) are generally exempt but may have to certify the exemption. See [State-Specific Considerations](401k-state-specific-considerations.md).*
 
 ---
 
@@ -212,13 +224,16 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 | Citation | Topic |
 |----------|-------|
-| ERISA §103(a)(3)(C) | Limited scope audit election |
+| ERISA §103(a)(3)(C) | Election to exclude certified investment information from the audit (formerly "limited scope") |
 | ERISA §404 | Fiduciary duties |
 | ERISA §406 | Prohibited transactions |
 | ERISA §408 | Exemptions from prohibited transactions |
 | ERISA §412 | Fidelity bonding |
 | 29 CFR 2520.103-1 | Annual report contents |
-| 29 CFR 2520.103-8 | Limited scope audit certification |
+| 29 CFR 2520.103-5 | Content of the certification |
+| 29 CFR 2520.103-8 | Limitation on scope of accountant's examination |
+| 29 CFR 2520.104-46 | Small plan audit waiver conditions |
+| 29 CFR 2510.3-102 | When participant contributions become plan assets (deposit timing) |
 | 29 CFR 2550.404a-5 | Participant fee disclosure |
 
 ### IRC Citations
@@ -243,41 +258,53 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 ## Annual Limits Quick Reference
 
-### 2025 Plan Year Limits
+### Limits by Year, 2024-2027
 
-| Limit | 2024 | 2025 | Change |
-|-------|------|------|--------|
-| **Elective Deferral (402(g))** | $23,000 | $23,500 | +$500 |
-| **Catch-Up (50+)** | $7,500 | $7,500 | No change |
-| **Enhanced Catch-Up (60-63)** | N/A | $11,250 | NEW |
-| **Annual Addition (415)** | $69,000 | $70,000 | +$1,000 |
-| **Compensation (401(a)(17))** | $345,000 | $350,000 | +$5,000 |
-| **HCE Threshold** | $155,000 | $160,000 | +$5,000 |
-| **Key Employee (Officer)** | $220,000 | $230,000 | +$10,000 |
-| **SIMPLE Deferral** | $16,000 | $16,500 | +$500 |
-| **SIMPLE Catch-Up** | $3,500 | $3,500 | No change |
-| **Social Security Wage Base** | $168,600 | $176,100 | +$7,500 |
+**All limits on one page:** [Limits Quick Reference (2024-2027)](401k-limits-quick-reference.md), with worked examples and penalty amounts.
 
-### Maximum Total Contributions (2025)
+| Limit | 2024 | 2025 | 2026 | 2027 |
+|-------|------|------|------|------|
+| **Elective Deferral (402(g))** | $23,000 | $23,500 | $24,500 | $25,500 |
+| **Catch-Up (50+)** | $7,500 | $7,500 | $8,000 | $8,500 |
+| **Enhanced Catch-Up (60-63)** | N/A | $11,250 | $11,250 | $11,750 |
+| **Annual Addition (415)** | $69,000 | $70,000 | $72,000 | $75,000 |
+| **Compensation (401(a)(17))** | $345,000 | $350,000 | $360,000 | $375,000 |
+| **HCE Threshold** (pay in this year sets next year's status) | $155,000 | $160,000 | $160,000 | $170,000 |
+| **Key Employee (Officer)** | $220,000 | $230,000 | $235,000 | $245,000 |
+| **Roth Catch-Up Wage Threshold** (prior-year FICA wages) | N/A | N/A | $150,000 | $155,000 |
+| **SIMPLE Deferral** | $16,000 | $16,500 | $17,000 | $17,500 |
+| **SIMPLE Catch-Up (50+)** | $3,500 | $3,500 | $4,000 | $4,000 |
+| **Social Security Wage Base** | $168,600 | $176,100 | $184,500 | $192,300 |
 
-| Age Group | Deferral | Catch-Up | Total Employee | Max Annual Addition |
-|-----------|----------|----------|----------------|---------------------|
-| Under 50 | $23,500 | $0 | $23,500 | $70,000 |
-| 50-59 | $23,500 | $7,500 | $31,000 | $70,000 |
-| **60-63** | $23,500 | **$11,250** | **$34,750** | $70,000 |
-| 64+ | $23,500 | $7,500 | $31,000 | $70,000 |
+Sources: [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf) (2027), [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf) (2026), [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions) (earlier). The 2027 wage base is from a [secondary source](https://www.lexology.com/library/detail.aspx?g=8b90a8c2-4116-4ec8-8b0d-3ca116ae86b5); confirm at SSA.gov.
 
-### Key Filing Deadlines (2025 Plan Year)
+### Maximum Total Contributions (2026 and 2027)
+
+Catch-up is on top of the annual addition limit. Age is measured on December 31.
+
+| Year | Age Group | Deferral | Catch-Up | Total Employee | Annual Addition Limit | Annual Addition + Catch-Up |
+|------|-----------|----------|----------|----------------|-----------------------|----------------------------|
+| 2026 | Under 50 | $24,500 | $0 | $24,500 | $72,000 | $72,000 |
+| 2026 | 50-59, 64+ | $24,500 | $8,000 | $32,500 | $72,000 | $80,000 |
+| 2026 | **60-63** (if plan allows) | $24,500 | $11,250 | $35,750 | $72,000 | $83,250 |
+| 2027 | Under 50 | $25,500 | $0 | $25,500 | $75,000 | $75,000 |
+| 2027 | 50-59, 64+ | $25,500 | $8,500 | $34,000 | $75,000 | $83,500 |
+| 2027 | **60-63** (if plan allows) | $25,500 | $11,750 | $37,250 | $75,000 | $86,750 |
+
+### Key Filing Deadlines (2026 Calendar Plan Year)
 
 | Deadline | Description |
 |----------|-------------|
-| **March 15, 2026** | ADP/ACP corrective distributions (no excise tax) |
-| **April 15, 2026** | Employer contribution deadline (calendar year, tax deadline) |
-| **July 31, 2026** | Form 5500 due (calendar year plan) |
-| **July 31, 2026** | Form 5558 extension request due |
-| **September 30, 2026** | SAR distribution deadline |
-| **October 15, 2026** | Extended Form 5500 deadline |
-| **December 31, 2026** | QNEC/QMAC correction deadline |
+| **December 31, 2026** | Deadline to adopt discretionary SECURE/SECURE 2.0 amendments already in operation (most non-union, non-governmental plans; [Notice 2024-2](https://www.irs.gov/pub/irs-drop/n-24-02.pdf)). Confirm with your document provider |
+| **March 15, 2027** | ADP/ACP corrective distributions (no excise tax) |
+| **March 15 / April 15, 2027** | Employer contribution deduction deadline without extension (S corporations and partnerships / C corporations and sole proprietors) |
+| **April 15, 2027** | Return of 2026 excess deferrals (402(g)) |
+| **August 2, 2027** | Form 5500 due, or Form 5558 extension request due (July 31 is a Saturday) |
+| **September 30, 2027** | SAR distribution deadline (2 months after the extended due date if Form 5500 was extended) |
+| **October 15, 2027** | Extended Form 5500 deadline |
+| **December 31, 2027** | QNEC/QMAC correction deadline for 2026 testing |
+
+For the 2025 plan year, the remaining date is December 31, 2026 (QNEC/QMAC, and late refunds with 10% excise tax). The Form 5500 dates (July 31 and October 15, 2026) have passed; late filers should look at the DFVCP.
 
 ---
 
@@ -286,14 +313,14 @@ A curated collection of official resources, regulatory guidance, and professiona
 ### Daily Use Resources
 
 1. **DOL EFAST2** - https://www.efast.dol.gov
-2. **IRS COLA Limits** - https://www.irs.gov/retirement-plans/cola-increases
-3. **VFCP Calculator** - https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/vfcp/online-calculator
-4. **AICPA EBP Center** - https://www.aicpa.org/interestareas/employeebenefitplanauditquality
+2. **IRS COLA Limits** - https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions
+3. **VFCP Calculator** - https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/correction-programs/vfcp/calculator
+4. **AICPA EBP Center** - https://www.aicpa-cima.com/topic/employee-benefit-plans
 
 ### Audit Season Essentials
 
 1. **Form 5500 Instructions** - Download annually from EFAST2
-2. **AICPA Audit Alert** - Annual guidance on current issues
+2. **AICPA EBP audit considerations** - Annual guidance on current issues
 3. **IRS Fix-It Guides** - https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide
 4. **DOL Audit Quality Reports** - Understand common deficiencies
 
@@ -304,7 +331,8 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | November 2025 | Initial release |
+| 1.1 | December 2026 | Limits through 2027, new DOL/IRS guidance, corrected guidance descriptions and links |
 
 ---
 
-*Links verified as of November 2025. Regulatory websites are updated frequently; verify current guidance before relying on specific provisions.*
+*Last Updated: December 2026. Regulatory websites are updated frequently; verify current guidance before relying on specific provisions.*

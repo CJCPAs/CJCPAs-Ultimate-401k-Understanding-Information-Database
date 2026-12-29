@@ -38,6 +38,7 @@ To receive protection from liability for participant investment decisions, plans
    - Fee and expense information
    - Historical performance
    - Risk characteristics
+   - Notice that the plan is intended to be an ERISA 404(c) plan and that fiduciaries may be relieved of liability for losses
 
 3. **Allow Reasonable Transfer Frequency** (Participant-Directed Accounts Only)
 
@@ -63,7 +64,18 @@ Plan fiduciaries must:
 - Consider fees and expenses
 - Document selection rationale
 - Monitor investments periodically
-- Remove or replace underperforming options
+- Remove or replace options that are no longer prudent
+
+Section 404(c) does not relieve fiduciaries of these selection and monitoring duties.
+
+### Recent DOL Developments (as of December 2026)
+
+| Topic | Status |
+|-------|--------|
+| Selecting designated investment alternatives | A final rule gives fiduciaries an **optional** safe harbor built on six factors: performance, fees, liquidity, valuation, benchmarking, and complexity. It is asset-neutral and is effective February 16, 2027 ([91 FR 81280](https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25049.pdf)) |
+| Who is an investment advice fiduciary | The 2024 "Retirement Security Rule" was vacated by the courts in March 2026. The 1975 five-part test applies again ([91 FR 13503](https://www.federalregister.gov/documents/2026/03/20/2026-05492/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur)) |
+| Cryptocurrency | The DOL's 2022 "extreme care" release was rescinded on May 28, 2025. The DOL is now neutral, and ordinary prudence applies ([DOL releases](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases)) |
+| ESG factors and proxy voting | The 2022 rule is still in force. A proposal published November 24, 2026 would change it; comments are due January 25, 2027 ([proposed rule](https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder)) |
 
 ---
 
@@ -90,7 +102,7 @@ Plan fiduciaries must:
 | Money Market | Short-term securities | Very Low |
 | Short-Term Bond | Bonds maturing in 1-3 years | Low |
 | Intermediate Bond | Bonds maturing in 3-10 years | Low-Moderate |
-| Long-Term Bond | Bonds maturing 10+ years | Moderate |
+| Long-Term Bond | Bonds maturing 10+ years | Moderate-High (prices fall sharply when interest rates rise) |
 | High Yield Bond | Below investment grade | Moderate-High |
 | TIPS | Inflation-protected treasuries | Low |
 | International Bond | Non-U.S. bonds | Moderate |
@@ -122,7 +134,9 @@ Target date funds (TDFs) automatically adjust asset allocation as the target ret
 
 - **Young Investors**: Heavy stock allocation for growth
 - **Approaching Retirement**: Gradually shifts to bonds
-- **In Retirement**: Conservative allocation for income
+- **In Retirement**: More conservative allocation, but still invested in the market
+
+A target date fund is not guaranteed. It can lose money at any time, including at and after the target date.
 
 ### Glide Path Example
 
@@ -203,7 +217,7 @@ Index funds passively track a market index, attempting to match (not beat) its p
 
 | Index | Description |
 |-------|-------------|
-| S&P 500 | 500 largest U.S. companies |
+| S&P 500 | About 500 large U.S. companies |
 | Total Stock Market | Entire U.S. stock market |
 | Russell 2000 | Small cap stocks |
 | MSCI EAFE | Developed international |
@@ -214,7 +228,7 @@ Index funds passively track a market index, attempting to match (not beat) its p
 
 ✅ Low expense ratios (often 0.03-0.15%)
 ✅ Broad diversification
-✅ Tax efficient
+✅ Tax efficient (matters in taxable accounts, not inside a 401(k))
 ✅ Transparent holdings
 ✅ Consistent strategy
 ✅ Often outperform active funds over time
@@ -231,7 +245,7 @@ Index funds passively track a market index, attempting to match (not beat) its p
 - Core building blocks for most menus
 - Low-cost option for cost-conscious plans
 - Basis for many target date funds
-- Satisfies diversification requirements
+- Broad index funds help a menu meet diversification requirements
 
 ---
 
@@ -265,7 +279,7 @@ Professional managers attempt to outperform a benchmark through security selecti
 ❌ Higher expense ratios (typically 0.50-1.50%)
 ❌ Inconsistent performance
 ❌ Manager risk
-❌ Tax inefficiency from trading
+❌ Tax inefficiency from trading (matters in taxable accounts, not inside a 401(k))
 ❌ Most underperform indexes long-term
 
 ### Selection Criteria
@@ -289,15 +303,16 @@ Offering employer stock creates unique issues:
 
 #### ERISA Requirements
 - Must be valued at fair market value
-- Cannot be purchased above market
+- Cannot be purchased for more than adequate consideration
 - Diversification requirements apply
 
 #### Diversification Requirements
 
-Participants must have opportunity to diversify out of employer stock:
-- After 3 years of service
-- Must be able to move to at least 3 other options
-- Applies to both employee and employer contributions
+If the employer stock is publicly traded, participants must be able to diversify out of it (IRC § 401(a)(35), ERISA § 204(j)):
+- **Employee contributions** (deferrals, after-tax, rollovers) invested in employer stock: at any time, with no service requirement
+- **Employer contributions** (match, profit sharing) invested in employer stock: after 3 years of service
+- Must be able to move to at least 3 other diversified options, with opportunities at least quarterly
+- Certain stand-alone ESOPs without 401(k) or matching money are excepted and follow different rules (IRC § 401(a)(28))
 
 #### Enron Lessons
 
@@ -345,7 +360,7 @@ A brokerage window allows participants to invest in options beyond the core menu
 ### ERISA Considerations
 
 Plan fiduciaries:
-- Not responsible for participant choices within window
+- Are generally not expected to vet each investment a participant picks inside the window, but remain bound by ERISA's duties of prudence and loyalty to participants who use it (DOL Field Assistance Bulletin 2012-02R, Q&A 39; see this [Haynes Boone summary](https://haynesboone.com/news/blogs/new-dol-guidance-regarding-fee-disclosures-and-brokerage-windows))
 - Must prudently select brokerage provider
 - Should provide adequate education
 - May limit percentage allocated to window
@@ -380,7 +395,7 @@ Plan fiduciaries:
 
 ### Description
 
-Stable value funds provide capital preservation with returns typically higher than money market funds through insurance contracts (wrapper contracts) that protect against market fluctuations.
+Stable value funds seek capital preservation, with returns typically higher than money market funds through insurance contracts (wrapper contracts) that protect against market fluctuations.
 
 ### Structure
 
@@ -395,18 +410,21 @@ Stable Value Fund
 ### How Wrappers Work
 
 Insurance contracts:
-- Guarantee book value regardless of market
-- Protect against interest rate fluctuations
-- Smooth returns over time
-- Maintain stable $1.00 share price
+- Let participants transact at book (contract) value for ordinary withdrawals and transfers, even when market value is lower
+- Smooth returns over time through the crediting rate
+- Depend on the issuer's ability to pay and on the contract terms. The protection may not apply to employer-initiated events such as layoffs, plan mergers, or plan termination
+
+Stable value funds are not FDIC insured.
 
 ### Returns vs Other Safe Options
 
-| Option | Typical Yield | Risk |
+| Option | How Yield Behaves | Risk |
 |--------|--------------|------|
-| Stable Value | 2.5-4.5% | Very Low |
-| Money Market | 0.5-2.0% | Negligible |
-| Short-Term Bond | 2.0-3.5% | Low |
+| Stable Value | Crediting rate resets gradually, so it lags market rates up and down | Very Low |
+| Money Market | Follows short-term rates closely; can exceed stable value when short-term rates are high | Very Low |
+| Short-Term Bond | Moves with short-term bond yields; the price can fall | Low |
+
+Yields change with interest rates. Use the plan's current fee and performance disclosure rather than a rule of thumb.
 
 ### Restrictions
 
@@ -419,7 +437,7 @@ Common stable value restrictions:
 ### QDIA Considerations
 
 Stable value funds:
-- Only QDIA-eligible for initial 120 days
+- Generally QDIA-eligible only for the first 120 days after a participant's first elective contribution
 - Must move to other QDIA after that period
 - Appropriate for capital preservation portion
 
@@ -438,12 +456,12 @@ A Qualified Default Investment Alternative is where contributions go when partic
    - Most commonly used QDIA
 
 2. **Target Risk Funds (Balanced)**
-   - Must be consistent with target date for participant
-   - Qualified managed accounts
+   - Mix of stocks and bonds at a risk level appropriate for the plan's participants **as a whole**
+   - Not required to reflect each participant's age
 
 3. **Managed Accounts**
    - Professional allocation based on participant info
-   - Must be consistent with target date option
+   - Allocation based on the participant's age, target retirement date, or life expectancy
 
 4. **Capital Preservation** (Limited)
    - Only for first 120 days
@@ -453,11 +471,12 @@ A Qualified Default Investment Alternative is where contributions go when partic
 
 To qualify for QDIA protection:
 1. Participant had opportunity to direct investments
-2. QDIA notice provided 30+ days before
-3. Annual notice provided thereafter
+2. QDIA notice provided at least 30 days before eligibility or the first default investment (or on or before eligibility if the plan allows a permissible withdrawal of default deferrals)
+3. Annual notice provided at least 30 days before each later plan year
 4. Investment is among specified QDIA types
-5. No financial penalties for transfer out
-6. Professionally managed or target date/risk
+5. Participants can transfer out at least quarterly, with no transfer or redemption fees or restrictions during the first 90 days
+6. Managed by an investment manager, trustee, qualifying plan fiduciary, or registered investment company
+7. Participants receive the investment materials provided to the plan
 
 ### Notice Requirements
 
@@ -471,7 +490,7 @@ QDIA notice must explain:
 ### Fiduciary Protection
 
 With compliant QDIA:
-- Plan sponsor not liable for investment losses
+- Fiduciaries are relieved of liability for losses that result from defaulting participants into the QDIA
 - Participant treated as exercising control
 - Still must prudently select and monitor QDIA
 
@@ -563,12 +582,14 @@ The Investment Policy Statement (IPS) documents:
 ```
 $100,000 invested for 30 years at 7% return
 
-0.25% expense ratio: $661,437
-0.50% expense ratio: $602,070
-1.00% expense ratio: $500,507
+0.25% expense ratio (6.75% net): $709,637
+0.50% expense ratio (6.50% net): $661,437
+1.00% expense ratio (6.00% net): $574,349
 
-Difference between lowest and highest: $160,930
+Difference between lowest and highest: $135,288
 ```
+
+Hypothetical: a constant 7% return before fees, annual compounding, fees subtracted from the return, no further contributions. Actual returns vary.
 
 ### Fee Benchmarking
 
@@ -590,14 +611,15 @@ Some funds pay revenue sharing to recordkeepers:
 
 #### 404a-5 (Participant)
 Quarterly statements must show:
-- Dollar amount of fees charged
-- Investment expenses
-- Administrative fees
+- Dollar amount of administrative and individual fees actually charged to the account, with a description
+- If applicable, a statement that some administrative expenses were paid from the operating expenses of plan investments (for example, through revenue sharing)
+
+Investment expense ratios appear in the annual chart, not as dollars in the quarterly statement.
 
 Annual disclosure must show:
 - Investment performance
-- Fee and expense information
-- Comparison charts
+- Fee and expense information, including expense ratios and the dollar cost per $1,000 invested
+- Benchmark returns, in a comparative chart
 
 ---
 
@@ -608,7 +630,7 @@ Annual disclosure must show:
 Fiduciaries must:
 1. **Act Prudently**: Expert standard of care
 2. **Diversify**: Offer range of options
-3. **Follow Plan Documents**: Adhere to IPS
+3. **Follow Plan Documents**: Including the IPS, to the extent consistent with ERISA
 4. **Act in Best Interest**: Participants come first
 5. **Monitor Expenses**: Ensure reasonableness
 
@@ -635,8 +657,8 @@ Maintain records of:
 | Type | Responsibility Level |
 |------|---------------------|
 | 3(21) Advisor | Shares fiduciary responsibility |
-| 3(38) Manager | Assumes fiduciary responsibility for investments |
-| Consultant | Provides advice but no fiduciary status |
+| 3(38) Manager | Assumes fiduciary responsibility for investment decisions; the sponsor must still prudently select and monitor the manager |
+| Consultant | May or may not be a fiduciary. Status depends on what the consultant actually does under the 1975 five-part test, not on the title; get it in writing |
 
 ---
 
@@ -660,7 +682,7 @@ Maintain records of:
 4. **Watch fees**: Lower fees mean more returns
 5. **Review periodically**: Rebalance as needed
 6. **Don't panic sell**: Stay invested for long term
-7. **Maximize employer match**: Free money
+7. **Try to get the full employer match**: It is part of your pay, though vesting rules may apply
 
 ---
 
@@ -683,4 +705,4 @@ Maintain records of:
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

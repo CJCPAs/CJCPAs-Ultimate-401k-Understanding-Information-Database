@@ -54,13 +54,14 @@ PLAN YEAR ENDS (Dec 31)
 │   • Issue audit report
 │
 ├─► FORM 5500 FILING (Jul)
-│   • Standard deadline: July 31
+│   • Standard deadline: July 31 (Aug 2, 2027 for the
+│     2026 plan year, as July 31, 2027 is a Saturday)
 │   │
 │   └─► EXTENDED DEADLINE (Oct 15)
 │       • If extension filed by July 31
 │
 └─► PARTICIPANT COMMUNICATIONS
-    • SAR by September 30
+    • SAR by September 30 (Dec 15 if Form 5500 extended)
 ```
 
 ---
@@ -73,15 +74,17 @@ PLAN YEAR ENDS (Dec 31)
 |----------|------|-------------|---------------------|
 | Year-end valuations | Dec 31 | Investment valuations | N/A |
 | Certification | Jan-Mar | Obtain from custodian | Delays audit |
-| ADP/ACP corrections | Mar 15 | QNEC correction deadline | Failed testing |
-| ADP/ACP refunds | Mar 15 | Refund HCE excess | 10% excise tax |
-| Employer contribution | Apr 15 (ext: Oct 15) | Tax deduction deadline | Lost deduction |
+| ADP/ACP refunds | Mar 15 | Refund HCE excess without excise tax (Jun 30 for certain eligible automatic contribution arrangements) | 10% excise tax on employer (Form 5330) |
+| ADP/ACP final correction | Dec 31 of following year | Last day for refunds or a QNEC (12 months after plan year-end) | Plan qualification failure; EPCRS needed |
+| Employer contribution | Employer's tax return due date, with extensions (C corporation: Apr 15 / Oct 15; S corporation or partnership: Mar 15 / Sep 15) | Tax deduction deadline | Deduction moves to a later year |
 | Audit completion | Jun-Jul | Issue audit report | Late filing |
-| Form 5500 | Jul 31 | Annual report filing | $250/day penalty |
+| Form 5500 | Jul 31 | Annual report filing | DOL up to $2,739/day, no cap; plus IRS $250/day, max $150,000 |
 | Extension (Form 5558) | Jul 31 | Request 2.5 month extension | Cannot extend |
-| SAR distribution | Sep 30 | To participants | $110/day/participant |
-| Extended Form 5500 | Oct 15 | If extension filed | $250/day penalty |
+| SAR distribution | Sep 30 | To participants (Dec 15 if Form 5500 extended) | Fiduciary breach exposure; up to $110/day if a participant's written request is not answered within 30 days |
+| Extended Form 5500 | Oct 15 | If extension filed | Same DOL and IRS penalties |
 | 404a-5 disclosures | Annual | Participant fee disclosure | DOL penalties |
+
+Penalty sources: DOL [current amounts](https://www.govinfo.gov/content/pkg/FR-2026-05-27/pdf/2026-10456.pdf) (no 2026 increase was made); IRS [Notice 2014-35](https://www.irs.gov/pub/irs-drop/n-14-35.pdf). [DFVCP](https://www.askebsa.dol.gov/dfvcepay/) can greatly reduce them for late filers who act before DOL does.
 
 ### Non-Calendar Year Plan Adjustment
 
@@ -95,7 +98,7 @@ For plans with fiscal year-ends other than December 31:
 | Form 5500 due | 7 months after year-end |
 | Extension deadline | 7 months after year-end |
 | Extended deadline | 9.5 months after year-end |
-| SAR due | 9 months after year-end |
+| SAR due | 9 months after year-end (or 2 months after an extended Form 5500 due date) |
 
 ---
 
@@ -155,7 +158,7 @@ For plans with fiscal year-ends other than December 31:
 |------|------|-------------|--------|
 | 1 | Finalize ADP/ACP testing | TPA | ☐ |
 | 1-2 | Complete excess refunds (if needed) | TPA/Recordkeeper | ☐ |
-| 2 | **MAR 15: ADP/ACP correction deadline** | TPA | ☐ |
+| 2 | **MAR 15: ADP/ACP refund deadline to avoid 10% excise tax** | TPA | ☐ |
 | 2-3 | Respond to auditor questions | Benefits | ☐ |
 | 3-4 | Provide additional documentation | Benefits | ☐ |
 | 4 | Review draft schedules | Benefits | ☐ |
@@ -177,7 +180,8 @@ For plans with fiscal year-ends other than December 31:
 
 | Week | Task | Responsible | Status |
 |------|------|-------------|--------|
-| 1-2 | **APR 15: Employer contribution deadline** | Finance | ☐ |
+| 1-2 | **APR 15: C corporation contribution deadline if tax return not extended** (Mar 15 for S corporations and partnerships) | Finance | ☐ |
+| 2 | **APR 15: Refund prior-year excess deferrals (402(g))** | TPA/Recordkeeper | ☐ |
 | 2-3 | Respond to auditor inquiries | Benefits | ☐ |
 | 3-4 | Review preliminary findings | Benefits | ☐ |
 | 4 | Begin preparing management response | Benefits | ☐ |
@@ -222,16 +226,17 @@ For plans with fiscal year-ends other than December 31:
 |------|------|-------------|--------|
 | 1 | Final review of financial statements | Benefits | ☐ |
 | 1-2 | Address any open items | Benefits | ☐ |
+| 1-2 | Give auditor a substantially complete draft Form 5500 (needed before the report is dated) | TPA | ☐ |
 | 2 | Sign management representation letter | Plan Admin | ☐ |
 | 3 | Receive final audit report | Benefits | ☐ |
-| 3-4 | Begin Form 5500 preparation | TPA | ☐ |
+| 3-4 | Finalize Form 5500 preparation | TPA | ☐ |
 
 #### Auditor Tasks
 
 | Week | Task | Responsible | Status |
 |------|------|-------------|--------|
 | 1 | Partner review | Partner | ☐ |
-| 1-2 | Final revisions | Senior | ☐ |
+| 1-2 | Final revisions; read draft Form 5500 | Senior | ☐ |
 | 2 | Obtain management representations | Senior | ☐ |
 | 2-3 | **ISSUE AUDIT REPORT** | Partner | ☐ |
 | 3-4 | Communicate with governance | Partner | ☐ |
@@ -252,7 +257,7 @@ For plans with fiscal year-ends other than December 31:
 
 | Week | Task | Responsible | Status |
 |------|------|-------------|--------|
-| 1-2 | Review Form 5500 | Senior | ☐ |
+| 1-2 | Confirm final Form 5500 agrees with the draft read before the report date | Senior | ☐ |
 | 2-3 | Complete IQPA information | Senior | ☐ |
 | 4 | Verify filing (if applicable) | Senior | ☐ |
 
@@ -263,7 +268,7 @@ For plans with fiscal year-ends other than December 31:
 | Week | Task | Responsible | Status |
 |------|------|-------------|--------|
 | Aug | Continue Form 5500 preparation | TPA | ☐ |
-| Sep | **SEP 30: SAR DISTRIBUTION DEADLINE** | Benefits | ☐ |
+| Sep | **SEP 30: SAR DISTRIBUTION DEADLINE** (Dec 15 if Form 5500 extended) | Benefits | ☐ |
 | Sep | Review for any corrections | Benefits | ☐ |
 
 ### OCTOBER (Month 10 - Extended Deadline)
@@ -365,23 +370,23 @@ Legend: █ = Active task period
 
 | Plan Size | Form | Audit Required? | Standard Deadline | Extended Deadline |
 |-----------|------|-----------------|-------------------|-------------------|
-| 100+ participants | 5500 | Yes (large plan) | 7 months | 9.5 months |
-| <100 participants | 5500-SF | No (small plan) | 7 months | 9.5 months |
-| One participant | 5500-EZ | No | 7 months | 9.5 months |
+| 100+ participants with balances | 5500 | Yes (large plan; plans that filed small last year can stay small up to 120) | 7 months | 9.5 months |
+| <100 participants with balances | 5500-SF, or 5500 if not SF-eligible | Usually no, if the [small-plan waiver conditions](401k-audit-requirements.md#small-plan-audit-waiver-conditions) are met | 7 months | 9.5 months |
+| One participant (owner/spouse only; filing required once assets exceed $250,000 or in the final year) | 5500-EZ | No | 7 months | 9.5 months |
 
 ### Calendar Year Filing Dates
 
 | Item | Standard | Extended |
 |------|----------|----------|
-| Form 5500 due | July 31 | October 15 |
-| Form 5558 extension due | July 31 | N/A |
+| Form 5500 due | July 31 (2026 plan year: August 2, 2027) | October 15 |
+| Form 5558 extension due | July 31 (2026 plan year: August 2, 2027) | N/A |
 | SAR distribution | September 30 | December 15 (if extended) |
 
 ### Electronic Filing Requirements
 
 All Form 5500 filings must be filed electronically through EFAST2:
 - Website: https://www.efast.dol.gov
-- Requires EFAST2 credentials
+- Sign-in is through Login.gov; the EFAST2 User ID and PIN are still used to [sign the filing](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/efast2-credentials)
 - Audit report attached as PDF
 - Financial statements attached as PDF
 
@@ -393,12 +398,12 @@ All Form 5500 filings must be filed electronically through EFAST2:
 
 | Task | Dependency | Impact if Delayed |
 |------|------------|-------------------|
-| Obtain certification | Audit cannot complete | Filing deadline missed |
-| Complete ADP/ACP testing | March 15 deadline | Excise tax, plan disqualification |
+| Obtain certification | 103(a)(3)(C) audit cannot complete | Must convert to full scope, or filing deadline missed |
+| Complete ADP/ACP testing | March 15 deadline | 10% excise tax; qualification failure if still uncorrected 12 months after year-end |
 | Issue audit report | Form 5500 filing | Penalties |
-| File Form 5500 | July 31 deadline | $250/day penalty |
+| File Form 5500 | July 31 deadline | DOL up to $2,739/day (no cap) plus IRS $250/day (max $150,000) |
 | File extension | July 31 deadline | Cannot extend |
-| Distribute SAR | September 30 | $110/day/participant |
+| Distribute SAR | September 30 | Fiduciary breach exposure; up to $110/day for unanswered participant requests |
 
 ### Critical Path Diagram
 
@@ -467,7 +472,7 @@ END
 | Filing deadline | Original Form 5500 due date |
 | Extension period | 2.5 months |
 | Automatic? | Yes, if properly filed |
-| E-filing | Through EFAST2 |
+| How to file | Electronically through EFAST2, or [on paper with the IRS](https://www.irs.gov/retirement-plans/form-5558-reminders). Do not attach it to the Form 5500; keep a copy |
 
 ### Extension Checklist
 
@@ -476,13 +481,18 @@ END
 | 1 | Determine extension is needed | ☐ |
 | 2 | Prepare Form 5558 | ☐ |
 | 3 | File by original deadline (July 31 for calendar year) | ☐ |
-| 4 | Confirm receipt from EFAST2 | ☐ |
+| 4 | Confirm receipt from EFAST2 (or keep proof of mailing) | ☐ |
 | 5 | Note extended deadline (October 15) | ☐ |
 | 6 | Communicate to all parties | ☐ |
 
 ### Corporate Tax Extension Linkage
 
-If the plan sponsor files for a corporate tax extension (Form 7004), the Form 5500 deadline is automatically extended to the extended corporate tax due date, but not later than 9.5 months after plan year-end.
+A plan can use the sponsor's federal income tax extension (e.g., Form 7004) instead of Form 5558, but only if all of these are met (see the Form 5500 instructions):
+- The plan year and the employer's tax year are the same
+- The tax extension was granted to a date later than the normal Form 5500 due date
+- A copy of the extension is kept with the plan's records
+
+The Form 5500 is then due on the extended tax return due date. For a calendar-year S corporation or partnership that is September 15, not October 15. Filing Form 5558 is the safer choice when in doubt.
 
 ---
 
@@ -492,23 +502,23 @@ If the plan sponsor files for a corporate tax extension (Form 7004), the Form 55
 
 ```
 ABC COMPANY 401(K) RETIREMENT SAVINGS PLAN
-AUDIT TIMELINE - PLAN YEAR ENDING DECEMBER 31, 2024
+AUDIT TIMELINE - PLAN YEAR ENDING DECEMBER 31, 2026
 
 Milestone                          Target Date    Actual Date    Status
 ---------------------------------- -------------- -------------- --------
-Engagement letter signed           Jan 15, 2025                  ☐
-PBC request sent                   Jan 20, 2025                  ☐
-Certification requested            Jan 10, 2025                  ☐
-Certification received             Feb 15, 2025                  ☐
-PBC items received                 Feb 28, 2025                  ☐
-Fieldwork begins                   Mar 10, 2025                  ☐
-Fieldwork complete                 Apr 15, 2025                  ☐
-Draft financials to client         May 1, 2025                   ☐
-Client comments received           May 15, 2025                  ☐
-Management rep letter signed       Jun 1, 2025                   ☐
-Audit report issued                Jun 15, 2025                  ☐
-Form 5500 filed                    Jul 31, 2025                  ☐
-SAR distributed                    Sep 30, 2025                  ☐
+Engagement letter signed           Jan 15, 2027                  ☐
+PBC request sent                   Jan 20, 2027                  ☐
+Certification requested            Jan 11, 2027                  ☐
+Certification received             Feb 16, 2027                  ☐
+PBC items received                 Feb 26, 2027                  ☐
+Fieldwork begins                   Mar 10, 2027                  ☐
+Fieldwork complete                 Apr 15, 2027                  ☐
+Draft financials to client         Apr 30, 2027                  ☐
+Client comments received           May 14, 2027                  ☐
+Management rep letter signed       Jun 1, 2027                   ☐
+Audit report issued                Jun 15, 2027                  ☐
+Form 5500 filed                    Aug 2, 2027                   ☐
+SAR distributed                    Sep 30, 2027                  ☐
 ```
 
 ### Weekly Status Tracking Template
@@ -537,7 +547,7 @@ Item                              Owner           Due Date
 
 
 TIMELINE STATUS:
-Original deadline: July 31, 2025
+Original deadline: August 2, 2027
 Current projection: _______________
 Extension needed: ☐ Yes  ☐ No
 ```
@@ -553,4 +563,4 @@ Extension needed: ☐ Yes  ☐ No
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

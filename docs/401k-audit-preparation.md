@@ -64,6 +64,7 @@ Proper preparation is essential for a smooth and efficient 401(k) audit. This gu
 | Provide final data | Year-end statements and reports |
 | Review draft reports | Financial statements and findings |
 | Prepare management responses | Address observations |
+| Provide draft Form 5500 | Auditor reads it before dating the report |
 | Sign representations | Management representation letter |
 | Review final report | Before Form 5500 filing |
 
@@ -81,7 +82,7 @@ These documents should be gathered once and updated only when changed:
 | All plan amendments | Changes to plan |
 | Trust agreement | Asset holding |
 | Summary Plan Description | Participant summary |
-| IRS determination letter | Qualification status |
+| IRS determination or opinion letter | Qualification status |
 | Investment policy statement | Investment guidelines |
 | Service agreements | Provider contracts |
 | Fidelity bond | Coverage verification |
@@ -135,7 +136,7 @@ These documents should be gathered once and updated only when changed:
 | SOC 1 Report - TPA | Administrative controls |
 | Fee schedule | Fee verification |
 | 408(b)(2) disclosures | Service provider compensation |
-| Investment certifications | Limited scope certification |
+| Investment certifications | Support for electing an ERISA section 103(a)(3)(C) ("limited scope") audit |
 
 ---
 
@@ -314,7 +315,7 @@ Throughout the year:
 
 1. Plan document and all amendments
 2. Trust agreement
-3. IRS determination letter
+3. IRS determination letter (or opinion letter for a pre-approved plan)
 4. Summary Plan Description
 5. Investment policy statement
 6. Fidelity bond certificate
@@ -342,7 +343,7 @@ Throughout the year:
 2. Year-end trust statement
 3. Trade confirmations (sample)
 4. Dividend/interest reports
-5. Limited scope certification
+5. ERISA section 103(a)(3)(C) certification (one from each institution that held assets during the year)
 6. SOC 1 Report
 
 ### From Employer/Payroll
@@ -361,7 +362,8 @@ Throughout the year:
 - [Audit Process](401k-audit-process.md)
 - [Audit Findings](401k-audit-findings.md)
 - [Form 5500](401k-form-5500.md)
+- [Choosing an Auditor](401k-choosing-an-auditor.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

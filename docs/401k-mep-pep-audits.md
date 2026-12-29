@@ -1,6 +1,6 @@
 # Multiple Employer Plans (MEPs) and Pooled Employer Plans (PEPs) Audit Guide
 
-A comprehensive guide to understanding and auditing Multiple Employer Plans (MEPs) and Pooled Employer Plans (PEPs), including the unique audit considerations, regulatory requirements, and practical procedures for these increasingly popular plan structures.
+A guide to understanding and auditing Multiple Employer Plans (MEPs) and Pooled Employer Plans (PEPs), including the unique audit considerations, regulatory requirements, and practical procedures for these increasingly popular plan structures.
 
 ---
 
@@ -34,8 +34,8 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 
 | Feature | Traditional MEP | Association MEP | PEP |
 |---------|----------------|-----------------|-----|
-| Common nexus required | Yes | Yes (same industry/geography) | No |
-| One bad apple rule | Applies | Applies | Does not apply |
+| Common nexus required | Yes, for single-plan treatment under ERISA | Yes (same industry/geography) | No |
+| One bad apple (unified plan) rule | Relief available under IRC 413(e) if conditions met | Relief available under IRC 413(e) if conditions met | Relief available under IRC 413(e) if conditions met |
 | Pooled Plan Provider | Not required | Not required | Required |
 | Available since | Pre-SECURE | 2019 (DOL rule) | 2021 (SECURE Act) |
 | Audit requirement | Plan-level | Plan-level | Plan-level |
@@ -45,11 +45,12 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 
 | Year | Development |
 |------|-------------|
-| Pre-2019 | Traditional MEPs required common ownership or affiliation |
+| Pre-2019 | DOL treated a MEP as a single plan only if the employers shared a genuine common interest and controlled the plan |
 | 2019 | DOL issued rule allowing "Association Retirement Plans" (ARPs) |
 | 2019 | SECURE Act created PEPs |
 | 2021 | PEPs became available (January 1) |
-| 2022 | SECURE 2.0 expanded and clarified PEP rules |
+| 2022 | SECURE 2.0 expanded and clarified PEP rules, including 403(b) plans |
+| 2023 | Schedule MEP added to the Form 5500 series |
 
 ---
 
@@ -57,16 +58,18 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 
 ### 1. Traditional Multiple Employer Plans
 
-**Definition:** Plans covering employees of two or more employers that have some common ownership or control.
+**Definition:** Plans covering employees of two or more employers that are **not** under common control but share a genuine common interest unrelated to the plan, and that control the plan in form and substance (IRC 413(c); 29 CFR 2510.3-55).
 
 **Characteristics:**
-- Common ownership (e.g., controlled group, affiliated service group)
+- Employers are unrelated for tax purposes but linked by a common interest (e.g., franchise, supplier, or partial common ownership below controlled-group levels)
 - Single plan document
 - Single trust
 - Unified administration
-- Subject to "one bad apple" rule
+- "One bad apple" risk, with relief under IRC 413(e) (see below)
 
-**Example:** A parent company sponsors a 401(k) that covers employees of multiple subsidiaries.
+**Example:** Several companies with overlapping but minority ownership, and a shared business relationship, sponsor one 401(k).
+
+**Not a MEP:** A parent company's plan covering employees of its controlled-group subsidiaries. A controlled group or affiliated service group is treated as one employer (IRC 414(b), (c), (m)), so that is a single-employer plan.
 
 ### 2. Association Retirement Plans (ARPs)
 
@@ -90,9 +93,9 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 **Key Requirements:**
 - Must be administered by a registered PPP
 - PPP must be named fiduciary
-- PPP must register with DOL
+- PPP must register with DOL and Treasury (Form PR) before starting operations
 - No common nexus required between employers
-- "One bad apple" rule does not apply
+- "One bad apple" relief depends on the plan document containing, and the PPP following, the IRC 413(e) procedures
 
 **Structure:**
 ```
@@ -135,7 +138,7 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 | Fiduciary duties | Apply | Apply (PPP is named fiduciary) |
 | Reporting (Form 5500) | Single plan filing | Single plan filing |
 | Audit requirement | Same as single employer | Same as single employer |
-| Bonding | Required | Required |
+| Bonding | Required (max $500,000; $1,000,000 if employer securities) | Required (max $1,000,000; [FAB 2008-04](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2008-04)) |
 | Prohibited transactions | Apply | Apply |
 
 ### IRC Requirements
@@ -143,28 +146,35 @@ Pooled Employer Plans (PEPs) are a specific type of MEP created by the SECURE Ac
 | Requirement | MEP | PEP |
 |-------------|-----|-----|
 | Qualification under 401(a) | Required | Required |
-| Nondiscrimination testing | Plan-wide (some per-employer) | Plan-wide with PPP flexibility |
-| 415 limits | Per employer | Per employer |
-| ADP/ACP testing | Generally plan-wide | Can be per employer |
+| Nondiscrimination testing | Per employer | Per employer |
+| 415 limits | Per participant, combining **all** participating employers | Same |
+| 401(a)(17) compensation limit | Per employer | Per employer |
+| ADP/ACP testing | Per employer | Per employer |
 | Coverage testing | Per employer | Per employer |
+| Top-heavy testing | Per employer | Per employer |
+| Eligibility and vesting service | Counts service with all participating employers | Same |
+
+"Employer" here means each participating employer together with its controlled group. Sources: [IRS IRM 7.11.7, Multiple Employer Plans](https://www.irs.gov/irm/part7/irm_07-011-007); IRC 413(c); Treas. Reg. 1.413-2, 1.415(a)-1(e), 1.401(a)(17)-1(b). The regulation texts could not be opened when this table was last updated, so confirm the 415 and 401(a)(17) rows in the current regulations before relying on them.
 
 ### DOL Guidance
 
 **Key DOL Guidance:**
-- 29 CFR 2510.3-55: Definition of employer for MEP purposes
-- Field Assistance Bulletin 2019-01: Association Retirement Plans
-- 29 CFR 2510.3-44: Registration requirements for PPPs
+- 29 CFR 2510.3-55: Definition of employer, association retirement plans and other MEPs
+- 29 CFR 2510.3-44: Registration requirements for PPPs (Form PR)
+- Field Assistance Bulletin 2019-01: past, time-limited penalty relief for MEP Form 5500 filings that lacked participating-employer information. It is not ongoing relief
 
 ### One Bad Apple Rule
 
 **Traditional Rule (MEPs):**
 If one participating employer fails to satisfy qualification requirements, the entire plan could be disqualified.
 
-**PEP Exception:**
-Under SECURE Act Section 101, if one employer fails to take corrective action for a compliance failure:
-- The PPP can spin off that employer's portion
-- Other employers are not affected
-- The non-compliant employer becomes responsible for their own plan
+**Statutory Relief (IRC 413(e), added by SECURE Act Section 101):**
+Available to PEPs **and** to defined contribution MEPs whose employers share a common interest. If the plan terms and procedures meet the statute, one employer's failure does not disqualify the plan for the others:
+- The plan document must provide for spinning off or otherwise removing the noncompliant employer's portion, to a plan or IRAs, unless the IRS finds that is not in participants' best interest
+- The noncompliant employer is responsible for its own failure
+- Relief is not automatic. Read the plan document and confirm the procedures were followed
+
+The IRS [proposed regulations in March 2022](https://www.govinfo.gov/content/pkg/FR-2022-03-28/pdf/2022-06005.pdf) with detailed notice and spin-off steps. No final rule was found as of December 2026. Check for updates.
 
 ---
 
@@ -174,15 +184,17 @@ Under SECURE Act Section 101, if one employer fails to take corrective action fo
 
 The audit requirement for MEPs and PEPs follows the same rules as single employer plans:
 
-| Plan Size | Audit Requirement |
+| Participants with balances at beginning of plan year | Audit Requirement |
 |-----------|-------------------|
-| Under 100 participants with balances | Exempt (small plan) |
-| 100-120 participants with balances | 80-120 rule may apply |
-| Over 120 participants with balances | Audit required |
+| Under 100 | Usually none, **if** the small-plan audit waiver conditions are met ([29 CFR 2520.104-46](https://www.law.cornell.edu/cfr/text/29/2520.104-46): qualifying assets or extra bonding, plus disclosures) |
+| 100-120 | Depends on last year's filing category (80-120 rule below) |
+| Over 120 | Audit required |
 
 **Important:** The participant count is for the entire MEP/PEP, not per employer.
 
-**2023 Rule Change:** Effective for plan years beginning January 1, 2023, count only participants **with account balances**, not all "eligible" participants.
+**2023 Rule Change:** Effective for plan years beginning January 1, 2023, count only participants **with account balances**, not all "eligible" participants. Count at the beginning of the plan year (for a plan's first year, at year-end).
+
+**No special MEP exemption found:** The SECURE Act let DOL create simplified reporting for some MEPs with fewer than 1,000 participants and no employer with 100 or more. No rule putting that into effect was found as of December 2026, so do not assume an exemption.
 
 ### Counting Participants
 
@@ -196,27 +208,26 @@ Employer C participants with balances:    55
 Total participants with balances:        135 → Audit required
 ```
 
-### 100/120 Rule Application
+### 80-120 Rule Application
 
-The number "80" is irrelevant. Only two thresholds matter: **100** and **120**.
+Under the 80-120 rule ([29 CFR 2520.103-1(d)](https://www.law.cornell.edu/cfr/text/29/2520.103-1)), a plan with 80 to 120 participants at the beginning of the year may elect to file in the same category (large or small) as last year.
 
-| If Last Year Was: | And This Year Participants Are: | Audit Requirement |
+| If Last Year Was Filed As: | And This Year Participants Are: | Audit Requirement |
 |-------------------|---------------------------------|-------------------|
-| Large plan (audit) | 100 or more | Continue audit |
-| Large plan (audit) | Under 100 | May elect small plan (no audit) |
-| Small plan (no audit) | Under 121 | Continue small plan (no audit) |
+| Large plan (audit) | 100 or more | Audit required |
+| Large plan (audit) | 80 to 99 | Small by count; may elect to stay large (then the audit is required) |
+| Large plan (audit) | Under 80 | Small plan |
+| Small plan (no audit) | 120 or fewer | May stay small |
 | Small plan (no audit) | 121 or more | Audit required |
 
-**Key thresholds:**
-- **100** = Point where large plans can drop to small
-- **121** = Point where small plans must become large
+Small-plan status avoids the audit only if the waiver conditions above are also met.
 
 ### Limited Scope vs. Full Scope
 
-MEPs and PEPs can elect limited scope audits if:
+MEPs and PEPs can elect an ERISA Section 103(a)(3)(C) audit (formerly "limited scope") if:
 - A qualifying institution holds the assets
 - A proper certification is obtained
-- The certification covers all employers' assets
+- The certification covers all employers' assets (any uncertified assets are fully audited)
 
 ---
 
@@ -283,8 +294,8 @@ Document in your planning memo:
 | 4 | Review PPP's administrative capabilities | ___ |
 | 5 | Evaluate PPP's fiduciary oversight | ___ |
 
-**DOL PPP Registration Database:**
-PPP registration can be verified at: https://www.askebsa.dol.gov/
+**Checking Registration:**
+PPPs register on [Form PR](https://www.dol.gov/sites/dolgov/files/EBSA/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-pr/form.pdf). Obtain the filing and its acknowledgment ID from the PPP and compare it with Schedule MEP and with DOL's filing search, reached from the [EBSA reporting and filing page](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing).
 
 ### Participating Employer Procedures
 
@@ -320,10 +331,10 @@ PPP registration can be verified at: https://www.askebsa.dol.gov/
 
 | Test | Testing Approach |
 |------|------------------|
-| ADP/ACP | Can be plan-wide or disaggregated by employer |
+| ADP/ACP | Tested separately for each employer ([IRM 7.11.7](https://www.irs.gov/irm/part7/irm_07-011-007)) |
 | Coverage (410(b)) | Must be tested separately for each employer |
 | Top-Heavy | Tested separately for each employer |
-| 415 Limits | Applied separately for each employer |
+| 415 Limits | Applied per participant, combining annual additions from all participating employers |
 | 401(a)(17) Compensation | Applied separately for each employer |
 
 **Procedures:**
@@ -331,12 +342,12 @@ PPP registration can be verified at: https://www.askebsa.dol.gov/
 | Step | Procedure | W/P Ref |
 |------|-----------|---------|
 | 1 | Obtain compliance testing results | ___ |
-| 2 | Identify testing method (plan-wide vs. per employer) | ___ |
+| 2 | Confirm ADP/ACP was run separately for each employer (with its controlled group) | ___ |
 | 3 | Review HCE/NHCE determination by employer | ___ |
 | 4 | Review key employee determination by employer | ___ |
 | 5 | Verify coverage testing by employer | ___ |
 | 6 | Review top-heavy testing by employer | ___ |
-| 7 | Verify 415 compliance by employer | ___ |
+| 7 | Verify 415 compliance per participant across all employers | ___ |
 | 8 | Document any compliance failures and corrections | ___ |
 
 ### Employer Withdrawal Procedures
@@ -387,7 +398,7 @@ PPPs must file registration with DOL including:
 - PPP identifying information
 - Acknowledgment of fiduciary status
 - Statement regarding administrative duties
-- List of PEPs administered
+- PEPs administered (reported by supplemental filing as each begins operating)
 
 ### Auditing PPP Functions
 
@@ -433,7 +444,6 @@ Assets:
   Investments, at fair value:
     Mutual funds                               $XX,XXX,XXX
     Common/collective trusts                    XX,XXX,XXX
-    Participant loans                            X,XXX,XXX
       Total investments                        XX,XXX,XXX
 
   Receivables:
@@ -518,7 +528,8 @@ If specific employers represent a significant portion of plan assets:
 
 **Schedule of Delinquent Contributions:**
 - List late contributions by employer
-- Include date contributed and date should have been contributed
+- Use the DOL column format: not corrected, corrected outside VFCP, pending in VFCP, fully corrected under VFCP
+- Keep withholding and deposit dates in the workpapers
 
 ---
 
@@ -531,33 +542,35 @@ If specific employers represent a significant portion of plan assets:
 | Who files | Plan administrator | PPP (as plan administrator) |
 | Filing type | Single Form 5500 | Single Form 5500 |
 | Plan number | Single plan number | Single plan number |
-| Employer listing | Required on specific lines | Required on specific lines |
+| Employer listing | Required on Schedule MEP | Required on Schedule MEP |
 
 ### Key Form 5500 Lines
 
 **Part I - Annual Report Identification:**
-- Box A: Check "Multiple Employer Plan" or "Pooled Employer Plan"
+- Line A: check the "multiple-employer plan" box (a PEP is reported as a type of multiple-employer plan and identified as a PEP on Schedule MEP)
 
 **Part II - Basic Plan Information:**
-- Line 1c: PPP's EIN (for PEPs)
-- Line 2a: Plan name (MEP/PEP name)
-- Line 5: Total participants (all employers combined)
+- Line 1: plan name, three-digit plan number, effective date
+- Line 2: plan sponsor name and EIN (the PPP, for a PEP)
+- Line 3: plan administrator (the PPP, for a PEP)
+- Lines 5 and 6: participant counts for all employers combined, including line 6g(1) (balances at beginning of year) and 6g(2) (balances at end of year)
 
-**Schedule MEP (for PEPs):**
-A new schedule specifically for PEPs requiring:
-- List of all participating employers
-- EIN for each employer
-- Number of participants per employer
-- Contributions per employer
+**Schedule MEP (all multiple-employer pension plans, including PEPs, association plans and PEO plans):**
+- Added starting with 2023 plan-year forms; also attached to Form 5500-SF filings
+- Each participating employer's name and EIN
+- Each employer's share of total contributions and its aggregate account balances
+- For PEPs only, Part III: PPP questions, including the Form PR filing identifier
+
+Source: [2025 Schedule MEP](https://www.dol.gov/sites/dolgov/files/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-schedule-mep.pdf) and [2025 Form 5500 instructions](https://www.dol.gov/sites/dolgov/files/EBSA/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-instructions.pdf). Check the form for the year being filed.
 
 ### Reconciliation to Financial Statements
 
 | Form 5500 Line | Financial Statement Line | Notes |
 |---------------|-------------------------|-------|
-| Line 1c(1) - Total assets BOY | Net assets BOY | Should agree |
-| Line 1c(2) - Total assets EOY | Net assets EOY | Should agree |
+| Schedule H line 1l, column (a) - Net assets BOY | Net assets BOY | Should agree or be reconciled |
+| Schedule H line 1l, column (b) - Net assets EOY | Net assets EOY | Should agree or be reconciled |
 | Schedule H Line 4i | Schedule of Assets | Should agree |
-| Schedule MEP | N/A (employer detail) | No F/S equivalent |
+| Schedule MEP | N/A (employer detail) | No F/S equivalent; compare totals to plan totals |
 
 ---
 
@@ -634,7 +647,7 @@ Testing must verify correct formula applied to correct employer's participants
 
 ### Issue 5: Compliance Testing Complexity
 
-**Challenge:** Some tests are plan-wide, others are per-employer.
+**Challenge:** Most tests are per employer, but 415 and service counting look across all employers.
 
 **Audit Considerations:**
 - Understand which approach is used for each test
@@ -646,10 +659,10 @@ Testing must verify correct formula applied to correct employer's participants
 
 | Test | Testing Level | Notes |
 |------|--------------|-------|
-| ADP/ACP | Plan-wide OR per employer | Plan document determines |
+| ADP/ACP | Per employer | Required |
 | Coverage (410(b)) | Per employer | Required |
 | Top-Heavy | Per employer | Required |
-| 415 Limits | Per employer | Required |
+| 415 Limits | Per participant, all employers combined | Required |
 | 401(a)(17) | Per employer | Required |
 
 ### Issue 6: Data Integration Issues
@@ -678,11 +691,11 @@ Testing must verify correct formula applied to correct employer's participants
 - Consider impact on plan qualification
 - Document in management letter
 
-**PEP Advantage:**
-For PEPs, the "one bad apple" rule does not apply. If an employer fails to correct:
-- PPP can spin off that employer's assets
+**Statutory Relief:**
+IRC 413(e) can protect the other employers in a PEP or a common-interest MEP if the plan document has the required terms and they are followed:
+- The noncompliant employer's portion is spun off or otherwise removed
 - Other employers are not affected
-- Non-compliant employer bears consequences alone
+- Noncompliant employer bears consequences alone
 
 ---
 
@@ -746,11 +759,11 @@ For PEPs, the "one bad apple" rule does not apply. If an employer fails to corre
 | Step | Procedure | Done By | Date | W/P Ref |
 |------|-----------|---------|------|---------|
 | 29 | Obtain compliance test results | ___ | ___ | ___ |
-| 30 | Verify testing approach (plan-wide vs. employer) | ___ | ___ | ___ |
+| 30 | Verify testing approach (ADP/ACP, coverage and top-heavy per employer) | ___ | ___ | ___ |
 | 31 | Review ADP/ACP testing | ___ | ___ | ___ |
 | 32 | Review 410(b) coverage by employer | ___ | ___ | ___ |
 | 33 | Review top-heavy testing by employer | ___ | ___ | ___ |
-| 34 | Review 415 limit testing | ___ | ___ | ___ |
+| 34 | Review 415 limit testing across all employers | ___ | ___ | ___ |
 | 35 | Document failures and corrections | ___ | ___ | ___ |
 
 ### Other Substantive Testing
@@ -771,7 +784,7 @@ For PEPs, the "one bad apple" rule does not apply. If an employer fails to corre
 | 42 | Prepare financial statements | ___ | ___ | ___ |
 | 43 | Include appropriate MEP/PEP disclosures | ___ | ___ | ___ |
 | 44 | Prepare supplemental schedules | ___ | ___ | ___ |
-| 45 | Review Form 5500 and Schedule MEP | ___ | ___ | ___ |
+| 45 | Read draft Form 5500 and Schedule MEP before dating the report | ___ | ___ | ___ |
 | 46 | Obtain management representations | ___ | ___ | ___ |
 | 47 | Issue audit report | ___ | ___ | ___ |
 
@@ -784,7 +797,7 @@ For PEPs, the "one bad apple" rule does not apply. If an employer fails to corre
 | Adopting Employer | An employer that joins a MEP or PEP through an adoption agreement |
 | Association Retirement Plan (ARP) | A MEP sponsored by a bona fide employer association |
 | Commonality/Nexus | A shared characteristic (industry, geography, etc.) required for traditional MEPs |
-| One Bad Apple Rule | Rule that one employer's compliance failure can disqualify the entire plan |
+| One Bad Apple Rule | Rule that one employer's compliance failure can disqualify the entire plan, unless IRC 413(e) relief applies |
 | Participating Employer | An employer whose employees participate in a MEP/PEP |
 | Pooled Employer Plan (PEP) | A type of MEP under SECURE Act administered by a PPP |
 | Pooled Plan Provider (PPP) | The entity that administers a PEP and serves as named fiduciary |
@@ -797,6 +810,7 @@ For PEPs, the "one bad apple" rule does not apply. If an employer fails to corre
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Corrected per-employer testing, 415 aggregation, one-bad-apple relief, 80-120 rule, and Schedule MEP |
 
 ---
 

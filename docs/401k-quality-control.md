@@ -1,6 +1,6 @@
 # 401(k) Plan Audit Quality Control Checklists
 
-Comprehensive quality control checklists for 401(k) plan audits covering engagement acceptance, planning, fieldwork, review, and report issuance. These checklists help ensure compliance with professional standards and firm quality control requirements.
+Quality control (now "quality management") checklists for 401(k) plan audits covering engagement acceptance, planning, fieldwork, review, and report issuance. These checklists help ensure compliance with professional standards and firm quality control requirements.
 
 ---
 
@@ -25,9 +25,12 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 
 | Standard | Focus |
 |----------|-------|
-| QC Section 10 | Firm's system of quality control |
-| AU-C 220 | Quality control for an engagement |
-| SAS 136 | Specific EBP audit quality requirements |
+| SQMS No. 1 | Firm's system of quality management. Replaced SQCS No. 8 (QC Section 10); systems were due to be designed and implemented by December 15, 2025, with the first evaluation within one year after that |
+| SQMS No. 2 | Engagement quality reviews |
+| SAS No. 146 (AU-C 220) | Quality management for an engagement; audits of periods beginning on or after December 15, 2025 |
+| SAS No. 136 (AU-C 703) | Performing and reporting on audits of ERISA plan financial statements |
+
+Effective dates: [RSM effective date reminder](https://www.rsmus.com/insights/financial-reporting/2026-effective-date-reminder). A checklist is not a substitute for the risk-based system that SQMS No. 1 requires.
 
 ### Review Levels
 
@@ -36,7 +39,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | Self-Review | Preparer | Continuous |
 | Detailed Review | Manager/Senior Manager | During/after fieldwork |
 | Partner Review | Engagement Partner | Before report issuance |
-| EQR | Concurring Partner | High-risk engagements |
+| EQR | Engagement quality reviewer (not a member of the engagement team) | Before report release, when required by firm policy, law or the firm's response to quality risks |
 
 ### Quality Control Objectives
 
@@ -82,7 +85,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 |---|------|--------|------------------|
 | 17 | Management integrity issues? | [ ] | _________________ |
 | 18 | Disagreements about accounting/auditing? | [ ] | _________________ |
-| 19 | Fraud or illegal acts? | [ ] | _________________ |
+| 19 | Identified or suspected fraud or noncompliance with laws and regulations? | [ ] | _________________ |
 | 20 | Internal control communications? | [ ] | _________________ |
 | 21 | Reason for change? | [ ] | _________________ |
 | 22 | Workpaper access requested? | [ ] | _________________ |
@@ -137,8 +140,8 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 
 | # | Item | Done | W/P Ref | Reviewer |
 |---|------|------|---------|----------|
-| 18 | Audit scope determined (limited/full) | [ ] | ___ | ___ |
-| 19 | Certification evaluated (limited scope) | [ ] | ___ | ___ |
+| 18 | Audit type determined (ERISA Section 103(a)(3)(C), formerly "limited scope", or full scope) | [ ] | ___ | ___ |
+| 19 | Management's acknowledgment that the 103(a)(3)(C) election is permissible obtained; certification read and management's assessment of the certifier evaluated | [ ] | ___ | ___ |
 | 20 | Sample sizes determined and justified | [ ] | ___ | ___ |
 | 21 | Audit program customized for plan | [ ] | ___ | ___ |
 | 22 | Timing of procedures planned | [ ] | ___ | ___ |
@@ -176,15 +179,15 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 3 | Review notes cleared | [ ] | ___ | ___ |
 | 4 | All significant issues discussed with partner | [ ] | ___ | ___ |
 
-### Investments (Limited Scope)
+### Investments (ERISA Section 103(a)(3)(C), formerly Limited Scope)
 
 | # | Item | Done | W/P Ref | Reviewer |
 |---|------|------|---------|----------|
 | 5 | Certification obtained | [ ] | ___ | ___ |
 | 6 | Certifying institution qualified | [ ] | ___ | ___ |
-| 7 | Certification content complete | [ ] | ___ | ___ |
+| 7 | Certification states that the information is both complete and accurate and is signed by an authorized person | [ ] | ___ | ___ |
 | 8 | Certification covers entire year | [ ] | ___ | ___ |
-| 9 | Certified amounts agreed to F/S | [ ] | ___ | ___ |
+| 9 | Certified information agreed to F/S and related disclosures read | [ ] | ___ | ___ |
 | 10 | Non-certified investments identified and tested | [ ] | ___ | ___ |
 
 ### Investments (Full Scope)
@@ -206,7 +209,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 18 | Sample size appropriate for risk | [ ] | ___ | ___ |
 | 19 | Participant deferrals traced to payroll | [ ] | ___ | ___ |
 | 20 | Employer contributions recalculated | [ ] | ___ | ___ |
-| 21 | Contribution limits (402(g), 415) tested | [ ] | ___ | ___ |
+| 21 | Contribution limits (402(g), 414(v), 415) and Roth catch-up rule (from 2026) tested | [ ] | ___ | ___ |
 | 22 | Timeliness of remittance tested | [ ] | ___ | ___ |
 | 23 | Late contributions documented | [ ] | ___ | ___ |
 
@@ -238,7 +241,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 |---|------|------|---------|----------|
 | 36 | Loan population reconciled | [ ] | ___ | ___ |
 | 37 | Loan limits (50%/$50K) tested | [ ] | ___ | ___ |
-| 38 | Loan terms (5 years) tested | [ ] | ___ | ___ |
+| 38 | Loan terms (5 years, longer for a principal residence) tested | [ ] | ___ | ___ |
 | 39 | Level amortization tested | [ ] | ___ | ___ |
 | 40 | Defaulted loans identified | [ ] | ___ | ___ |
 | 41 | Loan defaults properly treated | [ ] | ___ | ___ |
@@ -320,7 +323,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | **Investment Disclosures** |
 | 18 | Investment valuation methods disclosed | [ ] | ___ | ___ |
 | 19 | Fair value hierarchy disclosure (ASC 820) | [ ] | ___ | ___ |
-| 20 | Investments representing 5%+ of net assets | [ ] | ___ | ___ |
+| 20 | Certified investment information identified (103(a)(3)(C) audits). The former 5%-of-net-assets investment disclosure was eliminated by ASU 2015-12 | [ ] | ___ | ___ |
 | 21 | Investment concentration risks disclosed | [ ] | ___ | ___ |
 | **Plan-Specific Disclosures** |
 | 22 | Tax status disclosed | [ ] | ___ | ___ |
@@ -329,7 +332,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 25 | Subsequent events disclosed (if any) | [ ] | ___ | ___ |
 | 26 | Plan termination disclosed (if applicable) | [ ] | ___ | ___ |
 | **Reconciliations** |
-| 27 | Form 5500 reconciliation included | [ ] | ___ | ___ |
+| 27 | Form 5500 reconciliation included if amounts differ | [ ] | ___ | ___ |
 | 28 | Reconciling items properly explained | [ ] | ___ | ___ |
 
 ### Supplemental Schedules
@@ -339,7 +342,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 29 | Schedule of Assets (Held at End of Year) complete | [ ] | ___ | ___ |
 | 30 | All required columns included | [ ] | ___ | ___ |
 | 31 | Party-in-interest investments marked (*) | [ ] | ___ | ___ |
-| 32 | Loans included in schedule | [ ] | ___ | ___ |
+| 32 | Participant loans included in schedule | [ ] | ___ | ___ |
 | 33 | Schedule ties to Statement of Net Assets | [ ] | ___ | ___ |
 | 34 | Schedule of Delinquent Contributions (if applicable) | [ ] | ___ | ___ |
 | 35 | Schedule G - Prohibited Transactions (if applicable) | [ ] | ___ | ___ |
@@ -361,17 +364,17 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | # | Item | Done | W/P Ref | Reviewer |
 |---|------|------|---------|----------|
 | **Opinion Section** |
-| 1 | Opinion section appears first | [ ] | ___ | ___ |
+| 1 | Section order correct: Opinion first in a full scope report; "Scope and Nature of the ERISA Section 103(a)(3)(C) Audit" first, then Opinion, in a 103(a)(3)(C) report | [ ] | ___ | ___ |
 | 2 | Financial statements properly identified | [ ] | ___ | ___ |
-| 3 | Opinion type appropriate (limited scope = disclaimer) | [ ] | ___ | ___ |
+| 3 | Opinion type appropriate. An ERISA Section 103(a)(3)(C) report carries a two-part opinion, **not** a disclaimer | [ ] | ___ | ___ |
 | **Basis for Opinion Section** |
 | 4 | Basis for Opinion section included | [ ] | ___ | ___ |
 | 5 | Reference to GAAS | [ ] | ___ | ___ |
 | 6 | Independence statement included | [ ] | ___ | ___ |
-| **Limited Scope Language (if applicable)** |
-| 7 | Scope limitation clearly described | [ ] | ___ | ___ |
+| **ERISA Section 103(a)(3)(C) Language (if applicable)** |
+| 7 | Election, its basis and the certified information described (the election is not a scope limitation) | [ ] | ___ | ___ |
 | 8 | Certifying institution identified | [ ] | ___ | ___ |
-| 9 | Disclaimer language appropriate | [ ] | ___ | ___ |
+| 9 | Two-part opinion present: (a) non-certified amounts and disclosures fairly presented under GAAP; (b) certified investment information agrees to, or is derived from, the certification | [ ] | ___ | ___ |
 | **Responsibilities Section** |
 | 10 | Management's responsibilities described | [ ] | ___ | ___ |
 | 11 | Auditor's responsibilities described | [ ] | ___ | ___ |
@@ -379,7 +382,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 12 | Supplemental schedule paragraph included | [ ] | ___ | ___ |
 | 13 | Opinion on supplemental schedules appropriate | [ ] | ___ | ___ |
 | **Other** |
-| 14 | Report dated as of last day of fieldwork | [ ] | ___ | ___ |
+| 14 | Report dated no earlier than when sufficient appropriate evidence was obtained, including reading the draft Form 5500 and management taking responsibility for the statements | [ ] | ___ | ___ |
 | 15 | Firm signature appropriate | [ ] | ___ | ___ |
 | 16 | City/state of firm included | [ ] | ___ | ___ |
 
@@ -399,10 +402,10 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 |---|------|------|---------|----------|
 | 22 | Management letter prepared (if findings) | [ ] | ___ | ___ |
 | 23 | Required communications to governance completed | [ ] | ___ | ___ |
-| 24 | Internal control deficiencies communicated in writing | [ ] | ___ | ___ |
-| 25 | Material weaknesses communicated prior to report | [ ] | ___ | ___ |
+| 24 | Significant deficiencies and material weaknesses communicated in writing | [ ] | ___ | ___ |
+| 25 | That communication made no later than 60 days after the report release date (AU-C 265) | [ ] | ___ | ___ |
 | 26 | Management representation letter obtained | [ ] | ___ | ___ |
-| 27 | Rep letter dated same as or immediately before report | [ ] | ___ | ___ |
+| 27 | Rep letter dated as of the date of the auditor's report (AU-C 580) | [ ] | ___ | ___ |
 
 ---
 
@@ -410,9 +413,11 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 
 ### When EQR is Required
 
+SQMS No. 1 does not list factors for every firm; the firm sets its own criteria in response to its quality risks. Common triggers:
+
 | Factor | Required? |
 |--------|-----------|
-| High-risk engagement | [ ] Yes |
+| High-risk engagement | [ ] Per firm policy |
 | First-year audit | [ ] Consider |
 | Material weakness identified | [ ] Consider |
 | Significant unusual transactions | [ ] Consider |
@@ -484,7 +489,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 | 12 | Fraud risk assessment | [ ] | ___ |
 | 13 | Completed audit programs | [ ] | ___ |
 | 14 | Signed management representation letter | [ ] | ___ |
-| 15 | Draft Form 5500 reviewed | [ ] | ___ |
+| 15 | Draft Form 5500 obtained and read before the report date | [ ] | ___ |
 | 16 | Control deficiency communications | [ ] | ___ |
 | 17 | Signed audit report | [ ] | ___ |
 
@@ -502,7 +507,7 @@ Comprehensive quality control checklists for 401(k) plan audits covering engagem
 |---|------|----------|------|
 | 21 | All documents electronic or scanned | [ ] | ___ |
 | 22 | File organized per firm policy | [ ] | ___ |
-| 23 | Engagement closed within 60 days | [ ] | ___ |
+| 23 | Final file assembled within 60 days after the report release date (AU-C 230) | [ ] | ___ |
 | 24 | File access restricted appropriately | [ ] | ___ |
 
 ---
@@ -626,7 +631,7 @@ B - Financial Statements
 
 C - Investments
     C-1   Investment lead schedule
-    C-2   Certification (limited scope)
+    C-2   Certification (103(a)(3)(C) audit)
     C-3   Investment testing
 
 D - Contributions
@@ -693,6 +698,7 @@ J - Completion
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | SQMS/SAS 146 references; AU-C 703 report checks replace disclaimer checks |
 
 ---
 

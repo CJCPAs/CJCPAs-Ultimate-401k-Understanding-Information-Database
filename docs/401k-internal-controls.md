@@ -2,7 +2,7 @@
 
 ## Overview
 
-Internal controls are the policies and procedures that ensure plan operations are conducted properly. During a 401(k) audit, the auditor evaluates internal controls to determine their effectiveness and to plan the audit approach.
+Internal controls are the policies and procedures that ensure plan operations are conducted properly. During a 401(k) audit, the auditor evaluates internal controls to assess risk and plan the audit approach. A plan financial statement audit does not include an opinion on the effectiveness of internal control.
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ Internal controls are the policies and procedures that ensure plan operations ar
 
 ### COSO Framework
 
-Most plans use the COSO Internal Control Framework:
+The COSO Internal Control Framework is the common reference for evaluating plan controls. Its five components are:
 - Control Environment
 - Risk Assessment
 - Control Activities
@@ -45,7 +45,7 @@ Controls help ensure:
 |-----------|-------------|
 | Existence | Assets and liabilities exist |
 | Completeness | All transactions recorded |
-| Rights | Plan has rights to assets |
+| Rights and obligations | Plan has rights to assets; liabilities are the plan's obligations |
 | Valuation | Amounts properly valued |
 | Presentation | Proper classification and disclosure |
 
@@ -232,7 +232,7 @@ When control deficiencies identified:
 | Payroll reconciliation | Compare contributions to payroll |
 | Timing monitoring | Track deposit dates |
 | Authorization | Approve contribution amounts |
-| Limit testing | Verify IRS limits |
+| Limit testing | Verify IRS limits for the correct calendar year, including who must make catch-up contributions as Roth (from 2026) |
 | Allocation verification | Confirm proper crediting |
 
 ### Participant Data Controls
@@ -264,7 +264,7 @@ When control deficiencies identified:
 | Authorization | Dual approval for large amounts |
 | Documentation | Complete request forms |
 | Tax withholding | Proper withholding applied |
-| Identity verification | Confirm recipient |
+| Identity verification | Confirm recipient, using multi-factor authentication for online requests and a hold or call-back when bank or contact details were recently changed |
 
 ### Loan Controls
 
@@ -318,9 +318,11 @@ When control deficiencies identified:
 
 | Classification | Definition |
 |----------------|------------|
-| Deficiency | Control doesn't operate effectively |
-| Significant Deficiency | More than remote likelihood of material misstatement |
-| Material Weakness | Reasonable possibility of material misstatement |
+| Deficiency | A control's design or operation does not allow a misstatement to be prevented, or detected and corrected, on a timely basis |
+| Significant Deficiency | Less severe than a material weakness, yet important enough to merit attention by those charged with governance |
+| Material Weakness | There is a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis |
+
+Under AU-C 265, significant deficiencies and material weaknesses must be communicated in writing to management and those charged with governance.
 
 ### Evaluation Factors
 
@@ -358,7 +360,7 @@ Steps to address deficiencies:
 
 ### What is a SOC 1 Report?
 
-Service Organization Control report:
+System and Organization Controls report:
 - Covers controls at service organizations
 - Relevant to user entity financial reporting
 - Prepared by independent auditor
@@ -397,15 +399,18 @@ Controls the plan must perform:
 | Review coverage | Ensure period covers plan year |
 | Evaluate exceptions | Assess impact of exceptions |
 | Consider CUECs | Verify user controls in place |
-| Bridge period | Consider controls after report period |
+| Bridge period | Obtain a bridge (gap) letter and consider controls after the report period |
+| Subservice organizations | Check whether they are carved out and whether their own SOC 1 reports are needed |
 
 ### When SOC 1 Not Available
 
 Options:
 - Request SOC 1 from provider
 - Perform alternative procedures
-- Obtain written representations
+- Visit the service organization or use another auditor to perform procedures there
 - Test controls directly
+
+Written representations from the provider do not replace this work.
 
 ---
 
@@ -443,6 +448,8 @@ Depends on:
 - History of exceptions
 - Other controls in place
 
+*Illustrative ranges only. They are not from auditing standards; use the firm's methodology (AU-C 530).*
+
 | Frequency | Typical Sample |
 |-----------|---------------|
 | Daily | 25-40 |
@@ -459,7 +466,8 @@ Depends on:
 - [Audit Testing](401k-audit-testing.md)
 - [Audit Findings](401k-audit-findings.md)
 - [Fiduciary Responsibilities](401k-fiduciary.md)
+- [Cybersecurity](401k-cybersecurity.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

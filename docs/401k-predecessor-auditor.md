@@ -27,11 +27,10 @@ This guide provides detailed procedures, sample communications, and documentatio
 
 | Standard | Requirement |
 |----------|-------------|
-| AU-C 210 | Terms of Engagement - Successor auditor communications |
+| AU-C 210 | Terms of Engagement - Required inquiries of the predecessor before accepting an initial audit, as amended by SAS 147 (specific inquiry about fraud and noncompliance) |
 | AU-C 510 | Opening Balances - Audit evidence for beginning balances |
-| AU-C 550 | Related Parties - Consider predecessor's knowledge |
-| AU-C 560 | Subsequent Events - Consider predecessor's findings |
-| AU-C 600 | Group Audits - If component auditor changed |
+| AU-C 700 | Reporting - Comparative statements when a predecessor audited the prior period |
+| AU-C 703 | Forming an opinion and reporting on ERISA plan financial statements (SAS 136) |
 
 ### Why Predecessor Communication Is Required
 
@@ -127,7 +126,7 @@ ________________________________    _______________
 | Integrity | Information bearing on management's integrity |
 | Disagreements | Disagreements with management on accounting, auditing, or reporting |
 | Reason for change | Understanding of why client is changing auditors |
-| Fraud/Illegal acts | Communications regarding fraud or illegal acts |
+| Fraud/Noncompliance | Identified or suspected fraud, and noncompliance with laws and regulations that is more than clearly inconsequential, whether or not it was communicated (SAS 147) |
 | Internal controls | Significant deficiencies or material weaknesses communicated |
 | Other | Any other information relevant to acceptance decision |
 
@@ -148,7 +147,7 @@ ________________________________    _______________
 | Internal control issues | Consider impact | Medium |
 | Integrity concerns raised | Significant | High |
 | Unresolved disagreements | Significant | High |
-| Fraud or illegal acts | Very Significant | High |
+| Fraud or noncompliance | Very Significant | High |
 
 #### If Predecessor Limits Response
 
@@ -158,6 +157,8 @@ ________________________________    _______________
 | Predecessor refuses to respond | Consider implications for acceptance |
 | Litigation pending | May limit some responses |
 | Partial response | Evaluate what is provided |
+
+SAS 147 requires the successor to ask **specifically** about identified or suspected fraud and noncompliance once management has authorized the predecessor to respond. See the [AICPA SAS 147 at-a-glance](https://www.aicpa-cima.com/resources/download/sas-no-147-at-a-glance).
 
 **Red Flag:** If client does not authorize full communication or predecessor significantly limits response, consider carefully before accepting engagement.
 
@@ -201,7 +202,7 @@ Summary of Inquiries and Responses:
    Reasons consistent? [ ] Yes  [ ] No
    If no, explain: ______________________________________
 
-4. FRAUD OR ILLEGAL ACTS
+4. FRAUD OR NONCOMPLIANCE (IDENTIFIED OR SUSPECTED)
    Question asked: _______________________________________
    Response: ____________________________________________
    Concern level: [ ] Low  [ ] Medium  [ ] High
@@ -260,10 +261,12 @@ When a predecessor auditor has audited the prior period financial statements:
 
 ### Opening Balance Verification Approaches
 
+*These are not equal alternatives. AU-C 510 requires sufficient appropriate evidence about opening balances. A clean prior report alone is not enough, and the successor's report may not cite the predecessor's work as a basis for its own opinion. Combine approaches as risk requires.*
+
 #### Option 1: Rely on Prior Audit Report
 
 **When Appropriate:**
-- Prior report was unmodified (or modified for limited scope)
+- Starting point only, when the prior report was unmodified (including an ERISA Section 103(a)(3)(C) report; before SAS 136, limited scope reports were disclaimers)
 - No known issues with predecessor
 - Opening balances reconcile to prior report
 
@@ -271,7 +274,9 @@ When a predecessor auditor has audited the prior period financial statements:
 - Obtain prior audited financial statements
 - Agree opening balances to prior year ending balances
 - Evaluate any differences
-- Document reliance on prior audit
+- Consider whether current-year procedures (e.g., on contributions, distributions, participant accounts) also give evidence about opening balances
+- Review predecessor documentation (Option 2) or do specific tests (Option 3) for what remains
+- Document the evidence obtained
 
 #### Option 2: Review Predecessor Workpapers
 
@@ -452,9 +457,11 @@ Reviewed By: ______________________ Date: ________________
 
 | Document | Retention Period |
 |----------|------------------|
-| Client authorization | With engagement file (7 years minimum) |
-| Predecessor communications | With engagement file (7 years minimum) |
-| Workpaper access notes | With engagement file (7 years minimum) |
+| Client authorization | With engagement file (firm policy) |
+| Predecessor communications | With engagement file (firm policy) |
+| Workpaper access notes | With engagement file (firm policy) |
+
+AU-C 230 sets a floor of 5 years from the report release date. State board rules, legal requirements and firm policy may be longer; many firms use 7 years.
 
 ---
 
@@ -497,9 +504,10 @@ We would appreciate your response to the following inquiries:
 3. What is your understanding of the reason(s) for the change
    in auditors?
 
-4. Did you make any communications to the Plan Administrator,
-   Plan Committee, or management regarding fraud or possible
-   illegal acts?
+4. Did you identify or suspect any fraud, or any noncompliance
+   with laws or regulations that was more than clearly
+   inconsequential? Did you communicate such matters to the Plan
+   Administrator, Plan Committee, or management?
 
 5. Did you communicate any significant deficiencies or material
    weaknesses in internal control to those charged with
@@ -555,8 +563,9 @@ Name] and provide the following responses:
    precipitated by any disagreement or dissatisfaction with
    our services.
 
-4. FRAUD OR ILLEGAL ACTS: We made no communications regarding
-   fraud or possible illegal acts during our tenure as auditors.
+4. FRAUD OR NONCOMPLIANCE: We did not identify or suspect fraud,
+   or noncompliance with laws or regulations that was more than
+   clearly inconsequential, during our tenure as auditors.
 
 5. INTERNAL CONTROL MATTERS: We communicated [no significant
    deficiencies or material weaknesses / the following matters]
@@ -611,8 +620,9 @@ and provide the following responses:
    understanding] regarding the reason for the change.
    [Describe if different understanding].
 
-4. FRAUD OR ILLEGAL ACTS: We [did not communicate / communicated]
-   regarding [describe if applicable] during our tenure.
+4. FRAUD OR NONCOMPLIANCE: We [did not identify or suspect /
+   identified or suspected] fraud or noncompliance with laws or
+   regulations [describe if applicable] during our tenure.
 
 5. INTERNAL CONTROL MATTERS: We communicated the following
    significant deficiencies to those charged with governance:
@@ -724,7 +734,7 @@ Inquiries Made:
   [ ] 2.1 Management integrity
   [ ] 2.2 Disagreements with management
   [ ] 2.3 Reason for auditor change
-  [ ] 2.4 Fraud or illegal acts
+  [ ] 2.4 Identified or suspected fraud and noncompliance
   [ ] 2.5 Internal control communications
   [ ] 2.6 Other relevant information
 
@@ -762,7 +772,7 @@ Predecessor's Understanding: ________________________________
 Reasons Consistent:  [ ] Yes  [ ] No
 If inconsistent, explain: ___________________________________
 
-C.4 FRAUD OR ILLEGAL ACTS
+C.4 FRAUD OR NONCOMPLIANCE
 Response: ____________________________________________________
 ____________________________________________________________
 Issues Identified:  [ ] None  [ ] Yes - describe: _____________
@@ -807,12 +817,13 @@ Prior Year Audit Report:
   [ ] 5.1 Obtained prior year audited financial statements
   [ ] 5.2 Prior year report was:
         [ ] Unmodified
-        [ ] Modified - limited scope (standard for 401(k))
-        [ ] Modified - other: ________________________________
+        [ ] Unmodified - ERISA Section 103(a)(3)(C) audit
+        [ ] Disclaimer - pre-SAS 136 limited scope
+        [ ] Modified - describe: ______________________________
   [ ] 5.3 Reviewed prior year report for issues
 
 Opening Balance Verification Method:
-  [ ] Reliance on prior audit report
+  [ ] Prior report read and balances agreed (not sufficient alone)
   [ ] Review of predecessor workpapers
   [ ] Substantive testing of opening balances
   [ ] Combination: __________________________________________
@@ -864,7 +875,7 @@ Partner Approval: ____________________ Date: _________________
 | Predecessor won't respond | May indicate problems | Document, proceed cautiously |
 | Predecessor significantly limits response | May be hiding issues | Inquire further, consider implications |
 | Disagreements cited | May recur | Understand details, assess |
-| Fraud or illegal acts mentioned | Serious | Full investigation before accepting |
+| Fraud or noncompliance mentioned | Serious | Full investigation before accepting |
 | Multiple auditor changes | Pattern of problems | Investigate reasons |
 | Predecessor resigned | Rare, significant | Understand fully |
 
@@ -901,7 +912,7 @@ Partner Approval: ____________________ Date: _________________
 |-----------|---------------------|
 | Clean predecessor communication | No report modification needed |
 | Prior year modified opinion | Evaluate if issue persists |
-| Unable to verify opening balances | May need qualified opinion on Statement of Changes |
+| Unable to verify opening balances | May need a qualified opinion or disclaimer on the Statement of Changes |
 | Prior period adjustment discovered | Disclose in notes, consider opinion impact |
 | Predecessor identified fraud | Consider current year implications |
 
@@ -909,9 +920,9 @@ Partner Approval: ____________________ Date: _________________
 
 | Prior Year Presentation | Current Year Action |
 |------------------------|---------------------|
-| Prior year audited by predecessor | Include predecessor's report or reference in notes |
+| Prior year audited by predecessor | If the predecessor's report is not reissued, add an other-matter paragraph to the auditor's report giving the predecessor's opinion type, report date, and reasons for any modification. A note to the financial statements is not a substitute |
 | Prior year audited with modifications | Disclose nature of modifications |
-| Prior year not audited | Single-year presentation acceptable |
+| Prior year not audited | ERISA requires a comparative statement of net assets, so the prior year-end is still presented. Mark it clearly as unaudited, or audit it, and address it in the report. The statement of changes may cover one year |
 
 ---
 
@@ -924,4 +935,4 @@ Partner Approval: ____________________ Date: _________________
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

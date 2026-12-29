@@ -2,7 +2,7 @@
 
 ## Overview
 
-Managing terminated participants is a critical aspect of 401(k) plan administration. When employees leave, plans must properly handle their accounts, process distributions, calculate vesting, manage forfeitures, and comply with regulatory requirements. This comprehensive guide covers all aspects of terminated participant management.
+Managing terminated participants is a critical aspect of 401(k) plan administration. When employees leave, plans must properly handle their accounts, process distributions, calculate vesting, manage forfeitures, and comply with regulatory requirements. This guide covers the main steps in managing terminated participants' accounts.
 
 ## Table of Contents
 
@@ -51,7 +51,8 @@ Managing terminated participants is a critical aspect of 401(k) plan administrat
 | IRC 411 | Vesting requirements |
 | ERISA 203 | Vesting standards |
 | IRC 402 | Distribution taxation |
-| DOL 2550.404a-3 | Safe harbor for missing participants |
+| 29 CFR 2550.404a-2 | Fiduciary safe harbor for automatic IRA rollovers of small balances |
+| 29 CFR 2550.404a-3 | Fiduciary safe harbor for distributions from **terminated** plans when participants do not elect, including missing participants |
 
 ---
 
@@ -92,9 +93,9 @@ Tax Reporting (1099-R)
 
 | Action | Deadline |
 |--------|----------|
-| Update status | Within 30 days of termination |
+| Update status | Promptly (many plans use an internal target such as 30 days) |
 | Provide distribution notice | Reasonable time after termination |
-| Process distribution request | Per plan document (typically 30-90 days) |
+| Process distribution request | Per plan document and recordkeeper procedures |
 | Issue 1099-R | January 31 following distribution year |
 
 ### Termination Notice to Participant
@@ -120,7 +121,7 @@ Must inform terminated participant of:
 | Employee deferrals (pre-tax) | IRC requirement |
 | Employee deferrals (Roth) | IRC requirement |
 | Rollover contributions | Participant's own money |
-| Safe harbor contributions | Safe harbor requirement |
+| Safe harbor contributions | Safe harbor requirement (QACA may use a cliff of up to 2 years) |
 | QNEC/QMAC | Testing requirement |
 
 #### Subject to Vesting Schedule
@@ -181,8 +182,9 @@ Typically 1,000 hours in computation period:
 | 5-year break | 5 consecutive 1-year breaks |
 
 **Effect of Breaks:**
-- After 5-year break, prior non-vested service may be disregarded
-- Rule of parity may apply
+- After five consecutive 1-year breaks, later service need not increase vesting in the earlier account, and the non-vested part may be forfeited
+- Rule of parity: if the participant had **no** vested employer money, prior service may be disregarded once consecutive breaks are at least the greater of five or the years of prior service
+- See [Vesting](401k-vesting.md#breaks-in-service)
 
 ### Vesting Calculation Workpaper
 
@@ -196,7 +198,8 @@ Service Calculation:
 - Hire date: March 1, 2020
 - Termination date: October 15, 2024
 - Years of service: 4.63 years
-- Vesting service: 4 years (completed plan years)
+- Vesting service: 4 years (completed years, elapsed-time method; an
+  hours-based plan may give a different count)
 
 Account Balances at Termination:
                         Balance    Vested%   Vested Amount
@@ -227,7 +230,7 @@ Participant may receive distribution upon:
 | Death | To beneficiary |
 | Disability | IRS definition |
 | Plan termination | Full distribution required |
-| Age 59½ | In-service distribution |
+| Age 59½ | In-service distribution, if the plan allows |
 | Hardship | If permitted and qualified |
 
 ### Distribution Methods
@@ -245,8 +248,8 @@ Participant may receive distribution upon:
 | Form | Requirement |
 |------|-------------|
 | Distribution election | Participant's choice |
-| Spousal consent | If QJSA plan and not rollover |
-| Tax withholding | 20% mandatory on eligible amounts |
+| Spousal consent | If the plan is subject to QJSA rules, required for any form other than the joint and survivor annuity, **including a rollover**, above the cash-out limit |
+| Tax withholding | 20% mandatory on eligible rollover distributions not directly rolled over |
 | Direct rollover notice | Required explanation |
 | Special tax notice | IRC 402(f) notice |
 
@@ -259,8 +262,8 @@ Plan must offer direct rollover to:
 | Traditional IRA | Yes |
 | Roth IRA | Yes (taxable if pre-tax) |
 | Employer's plan | If accepts rollovers |
-| 403(b) | Yes |
-| Governmental 457(b) | Yes |
+| 403(b) | If it accepts rollovers |
+| Governmental 457(b) | If it accepts rollovers |
 
 ### Tax Considerations
 
@@ -268,9 +271,9 @@ Plan must offer direct rollover to:
 |-------------------|---------------|
 | Pre-tax distribution | Ordinary income |
 | Roth distribution | Tax-free if qualified |
-| Direct rollover | No current tax |
+| Direct rollover | No current tax (pre-tax money to a Roth account is taxable) |
 | Indirect rollover | 20% withholding, 60 days to complete |
-| Early distribution | 10% penalty if under 59½ |
+| Early distribution | 10% additional tax if under 59½, unless an exception applies. One common exception: leaving the employer in or after the year you turn 55 |
 
 ---
 
@@ -283,10 +286,11 @@ Plans may force distribution of small balances:
 | Balance | Treatment |
 |---------|-----------|
 | $0 | No distribution needed |
-| $1-$1,000 | May distribute to participant |
-| $1,001-$5,000 | Must roll to IRA if no election |
-| $5,001-$7,000 | May roll to IRA (SECURE 2.0) |
-| Over limit | Cannot force out |
+| $1,000 or less | May pay to the participant in cash |
+| Over $1,000 up to the plan's limit | **Must** roll to an IRA if no election |
+| Over the plan's limit | Cannot force out without consent |
+
+The plan's limit can be as high as **$7,000** for distributions after December 31, 2023 (SECURE 2.0 Section 304). It is optional: a plan may keep $5,000 or a lower limit, so check the plan document. Sources: IRC 401(a)(31)(B); [Milliman summary](https://www.milliman.com/en/insight/client-action-bulletin-secure-2-mandatory-cash-out-limit).
 
 ### Automatic Rollover Rules
 
@@ -316,8 +320,8 @@ Wait for Election Period (30-180 days)
     ↓
 No Election Received?
     ↓
-If $1,001-$5,000 → Automatic IRA Rollover
-If $1-$1,000 → Cash Distribution
+If over $1,000 up to plan limit (max $7,000) → Automatic IRA Rollover
+If $1,000 or less → Cash Distribution
 ```
 
 ### Notice Requirements
@@ -339,23 +343,26 @@ Before cash-out:
 ### Definition of Missing Participant
 
 Participant is "missing" when:
-- Mail returned undeliverable
-- No response to communications
-- Cannot locate current address
-- Distribution cannot be completed
+- Mail or email is returned undeliverable
+- A current address cannot be found
+- Checks go uncashed or the person does not respond, even at a good address ("nonresponsive")
 
-### DOL Safe Harbor for Missing Participants
+### DOL Guidance on Missing Participants
 
-#### Required Search Steps
+There is **no DOL safe harbor list of search steps for ongoing plans**. In January 2021 the DOL issued non-binding *Best Practices for Pension Plans*, and FAB 2021-01, an enforcement policy that lets terminating defined contribution plans use the PBGC Missing Participants Program.
+
+#### Common Search Steps
 
 | Step | Description |
 |------|-------------|
-| 1 | Certified mail to last known address |
-| 2 | Check related plan records |
-| 3 | Check employer records |
-| 4 | Use free electronic search tools |
-| 5 | Use commercial locator service (if cost-effective) |
-| 6 | Contact designated beneficiary |
+| 1 | Check related plan records |
+| 2 | Check employer and payroll records |
+| 3 | Contact designated beneficiary and emergency contacts |
+| 4 | Use free electronic search tools and public records |
+| 5 | Certified mail to last known address |
+| 6 | Use commercial locator service (weigh cost against the balance) |
+
+Repeat searches periodically. One failed search does not end the duty.
 
 #### Search Documentation
 
@@ -383,19 +390,21 @@ Next Steps: Hold in plan per fiduciary decision
 
 | Option | Description |
 |--------|-------------|
-| Hold in plan | Maintain account in plan |
-| Transfer to IRA | Set up IRA for participant |
-| State unclaimed property | Escheat to state |
+| Hold in plan | Maintain account in plan and keep searching |
+| Transfer to IRA | For balances within the plan's cash-out limit, or on plan termination |
+| State unclaimed property fund | Voluntary, for balances of $1,000 or less, if [FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) conditions are met |
 | PBGC program | For terminating plans |
-| Federally insured bank | Bank account in participant's name |
+| Federally insured bank account | Limited cases on plan termination under 29 CFR 2550.404a-3 |
+
+Do **not** forfeit a vested balance because someone is missing unless the plan document allows it and restores the benefit when the person is found. A 100% withholding "distribution" to the IRS is not an acceptable solution.
 
 ### Escheatment Considerations
 
 | Factor | Consideration |
 |--------|---------------|
-| State laws | Vary by state |
-| Dormancy period | Typically 3-5 years |
-| Due diligence | Required before escheatment |
+| ERISA preemption | ERISA generally preempts state escheat law for ongoing ERISA plans; get counsel's advice before sending plan money to a state |
+| State laws | May still apply to money that has left the plan; vary by state |
+| Due diligence | Search first and document it |
 | Plan document | May address process |
 
 ---
@@ -405,7 +414,7 @@ Next Steps: Hold in plan per fiduciary decision
 ### When Forfeitures Occur
 
 Forfeitures typically occur when:
-- Non-vested participant terminates
+- A participant with no vested balance terminates (a "deemed cash-out", if the plan so provides)
 - Participant takes cash-out before fully vested
 - After specified break in service period
 
@@ -418,7 +427,6 @@ Per plan document, typically:
 | Upon distribution | When vested balance distributed |
 | After break period | After 5 consecutive 1-year breaks |
 | Upon cash-out | Upon distribution of vested portion |
-| End of plan year | For terminated participants |
 
 ### Use of Forfeitures
 
@@ -433,9 +441,7 @@ Plan document specifies use:
 
 ### Forfeiture Timing Rules
 
-Recent IRS guidance requires forfeitures to be used by end of:
-- Plan year following forfeiture
-- Or reasonable time for administrative processing
+Proposed IRS regulations (REG-122286-18) would require forfeitures to be used within 12 months after the end of the plan year in which they arise. They were still proposed as of late 2026 ([summary](https://q3adv.com/401k-forfeiture/)). Use forfeitures promptly and follow the plan document.
 
 ### Forfeiture Tracking
 
@@ -445,9 +451,9 @@ FORFEITURE ACCOUNT RECONCILIATION
 Beginning Balance (1/1/24):        $25,000
 
 Current Year Forfeitures:
-- Smith, John (3/15/24)            $9,200
 - Williams, Mary (7/22/24)         $5,400
 - Johnson, Robert (11/3/24)        $3,800
+- Smith, John (11/29/24)           $9,200
 Total Forfeitures:                 $18,400
 
 Use of Forfeitures:
@@ -468,14 +474,17 @@ For terminated participants:
 
 | Situation | Required Beginning Date |
 |-----------|------------------------|
-| 5%+ owner | April 1 after year reaching RMD age |
-| Non-owner | April 1 after later of RMD age or termination |
+| More-than-5% owner | April 1 after the year reaching RMD age |
+| Everyone else | April 1 after the later of the year reaching RMD age or the year of termination |
+
+The second RMD is due by December 31 of that same year. Roth accounts in the plan have no RMDs during the participant's life (from 2024).
 
 ### RMD Ages
 
 | Birth Year | RMD Age |
 |------------|---------|
-| Before 1951 | 72 |
+| Before July 1, 1949 | 70½ |
+| July 1, 1949 through 1950 | 72 |
 | 1951-1959 | 73 |
 | 1960+ | 75 |
 
@@ -509,8 +518,8 @@ Minimum distribution required: $20,325
 
 | Issue | Penalty |
 |-------|---------|
-| Failure to take RMD | 25% of shortfall |
-| Timely correction | Reduced to 10% |
+| Failure to take RMD | 25% excise tax on the shortfall, owed by the participant |
+| Timely correction | Reduced to 10%; report on Form 5329, which can also request a waiver |
 
 ---
 
@@ -530,19 +539,21 @@ When participant dies:
 
 ### Beneficiary Categories
 
+These are the longest periods tax law allows. A plan may pay faster, and many pay only a lump sum; a beneficiary can usually move the money by direct transfer to an inherited IRA. See the [2024 final RMD regulations](https://www.federalregister.gov/documents/2024/07/19/2024-14542/required-minimum-distributions).
+
 | Category | Distribution Options |
 |----------|---------------------|
 | Surviving spouse | Rollover to own account, remain in plan, lump sum |
 | Non-spouse designated | 10-year rule or immediate distribution |
 | Eligible designated beneficiary | Life expectancy distributions |
-| Non-designated (estate) | 5-year rule |
+| Non-designated (estate) | 5-year rule, or the participant's remaining life expectancy if death was after RMDs were required to begin |
 
 ### Eligible Designated Beneficiaries
 
 | Type | Description |
 |------|-------------|
 | Surviving spouse | Married at death |
-| Minor child | Of participant (not grandchild) |
+| Minor child | Of participant (not grandchild); life expectancy payments until age 21, then a 10-year period |
 | Disabled | IRS definition |
 | Chronically ill | IRS definition |
 | Not more than 10 years younger | Age proximity |
@@ -563,8 +574,8 @@ When participant dies:
 | Type | Distribution Period |
 |------|---------------------|
 | Eligible designated | Life expectancy |
-| Designated (not eligible) | 10-year rule |
-| Non-designated | 5-year rule |
+| Designated (not eligible) | 10-year rule; annual RMDs also apply in years 1-9 if death was on or after the required beginning date |
+| Non-designated | 5-year rule, or the participant's remaining life expectancy if death was after the required beginning date |
 
 ---
 
@@ -619,7 +630,7 @@ Conclusion: No exceptions
 
 ### Documentation Requirements
 
-Maintain for 6+ years:
+Keep records supporting Form 5500 filings for at least 6 years (ERISA 107). Keep records needed to determine benefits (ERISA 209), such as vesting, elections and payment proof, for as long as they may be relevant, which can be much longer:
 
 | Document | Purpose |
 |----------|---------|
@@ -673,7 +684,9 @@ Maintain for 6+ years:
 - [Participant Data Management](401k-participant-data.md)
 - [Administration](401k-administration.md)
 - [Audit Testing](401k-audit-testing.md)
+- [Required Minimum Distributions](401k-rmd.md)
+- [Tax Treatment](401k-tax-treatment.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

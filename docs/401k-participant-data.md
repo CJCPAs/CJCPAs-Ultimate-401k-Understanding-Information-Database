@@ -2,7 +2,7 @@
 
 ## Overview
 
-Accurate participant data is the foundation of effective 401(k) plan administration. Data integrity affects every aspect of plan operations, from contribution calculations to compliance testing to audit procedures. This comprehensive guide covers all aspects of participant data management, including collection, maintenance, validation, and protection.
+Accurate participant data is the foundation of effective 401(k) plan administration. Data integrity affects every aspect of plan operations, from contribution calculations to compliance testing to audit procedures. This guide covers the main aspects of participant data management, including collection, maintenance, validation, and protection.
 
 ## Table of Contents
 
@@ -68,7 +68,7 @@ Plan Sponsor (Data Owner)
 | Full legal name | Identification | HR records |
 | Social Security Number | Tax reporting, identification | Employment application |
 | Date of birth | Eligibility, RMDs, catch-up | HR records |
-| Gender | Required for certain testing | HR records |
+| Gender | Rarely needed for a 401(k) plan; collect only if a specific use requires it | HR records |
 | Marital status | QJSA, beneficiary | Participant |
 | Home address | Communications, 1099-R | Participant |
 | Email address | Electronic communications | Participant |
@@ -82,7 +82,7 @@ Plan Sponsor (Data Owner)
 | Date of termination | Distributions, forfeitures | HR records |
 | Rehire date | Break in service, vesting | HR records |
 | Employment status | Active, terminated, LOA | HR records |
-| Hours of service | Eligibility, vesting | Payroll/time system |
+| Hours of service | Eligibility, vesting, long-term part-time (500+ hours) tracking | Payroll/time system |
 | Employee classification | Eligibility exclusions | HR records |
 | Location/division | Testing, coverage | HR records |
 | Union status | Eligibility exclusions | HR records |
@@ -97,6 +97,7 @@ Plan Sponsor (Data Owner)
 | Bonus | Deferral eligibility | Payroll |
 | Commission | Deferral eligibility | Payroll |
 | Prior year compensation | HCE determination | Prior year payroll |
+| Prior year FICA (Form W-2 Box 3) wages | Roth catch-up requirement, 2026 and later (separate from the HCE test) | Prior year payroll |
 
 ### Plan-Specific Data
 
@@ -204,7 +205,7 @@ Plan Sponsor (Data Owner)
 |-------|-----------------|
 | Compensation | Non-negative |
 | YTD compensation | Increases over year |
-| Deferral rate | 0-100%, within limits |
+| Deferral rate | 0-100%, within plan and annual dollar limits |
 | Match allocation | Matches formula |
 
 ### Quality Control Procedures
@@ -334,7 +335,7 @@ For nondiscrimination testing:
 | Element | Test Usage |
 |---------|------------|
 | SSN | Participant identification |
-| Date of birth | HCE, age requirements |
+| Date of birth | Age and entry requirements, catch-up eligibility |
 | Date of hire | Eligibility, vesting |
 | Date of termination | Testing population |
 | Hours of service | Eligibility determination |
@@ -385,9 +386,9 @@ For nondiscrimination testing:
 | Regulation | Requirement |
 |------------|-------------|
 | ERISA | Protect plan records |
-| HIPAA | Protect health information (if integrated) |
+| HIPAA | Applies to health plans, not to a 401(k) plan as such; relevant only if systems hold health plan data |
 | State laws | State privacy requirements |
-| DOL guidance | Cybersecurity best practices |
+| DOL guidance | Cybersecurity best practices (April 2021 guidance; 2024 update confirms it covers all ERISA plans) |
 
 ### Security Controls
 
@@ -441,7 +442,8 @@ Breach Response Steps:
 
 1. Detect and contain breach
 2. Assess scope and impact
-3. Notify appropriate parties
+3. Notify appropriate parties (counsel, insurer, service providers,
+   affected people and regulators as state law requires)
 4. Investigate root cause
 5. Remediate vulnerability
 6. Document incident
@@ -511,15 +513,17 @@ Maintain documentation to support:
 
 ### Retention Periods
 
+ERISA Section 107 requires records supporting plan filings to be kept for at least 6 years after the filing date (or the date it would have been due). ERISA Section 209 separately requires records needed to determine each participant's benefits, for as long as they may be relevant. The 6-year entries below are therefore **minimums**. Keep contribution, distribution, hours and vesting history until the participant is fully paid out plus 6 years.
+
 | Document Type | Retention Period |
 |---------------|------------------|
 | Plan documents | Permanent |
 | Participant records | 6 years after final distribution |
-| Contribution records | 6 years |
-| Distribution records | 6 years |
-| Census data | 6 years |
+| Contribution records | 6 years after final distribution |
+| Distribution records | 6 years after final distribution |
+| Census data | 6 years after filing; longer where needed to prove benefits |
 | Testing results | 6 years |
-| Form 5500 | 6 years |
+| Form 5500 | 6 years after filing |
 
 ### Retention Best Practices
 
@@ -533,7 +537,7 @@ Maintain documentation to support:
 
 ### Electronic Records
 
-DOL allows electronic retention if:
+DOL allows electronic retention (29 CFR 2520.107-1) if, among other conditions, there is:
 - Reasonable access
 - Adequate backup
 - Audit trail
@@ -570,7 +574,7 @@ DOL allows electronic retention if:
 
 | Metric | Target |
 |--------|--------|
-| Data accuracy rate | >99% |
+| Data accuracy rate (illustrative targets, not regulatory standards) | >99% |
 | Processing timeliness | <1 business day |
 | Exception rate | <2% |
 | Reconciliation variances | 0 |
@@ -624,4 +628,4 @@ Phase 4: Monitoring (Ongoing)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

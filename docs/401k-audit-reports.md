@@ -40,21 +40,25 @@ Typically addressed to:
 
 #### 3. Opinion Section
 
+*The examples in this document are educational paraphrases that show structure. They are not verbatim AICPA text; use the illustrative reports in AU-C 703 for an actual engagement.*
+
 ```
 Opinion
 
-We have audited the financial statements of [Plan Name], which 
-comprise the statement of net assets available for benefits as 
-of December 31, 20XX, and the related statement of changes in 
-net assets available for benefits for the year then ended, and 
-the related notes to the financial statements.
+We have audited the financial statements of [Plan Name], an 
+employee benefit plan subject to ERISA, which comprise the 
+statements of net assets available for benefits as of 
+December 31, 20X2 and 20X1, and the related statement of changes in 
+net assets available for benefits for the year ended 
+December 31, 20X2, and the related notes to the financial 
+statements.
 
 In our opinion, the accompanying financial statements present 
-fairly, in all material respects, the financial position of 
-[Plan Name] as of December 31, 20XX, and the changes in its 
-net assets available for benefits for the year then ended in 
-accordance with accounting principles generally accepted in 
-the United States of America.
+fairly, in all material respects, the net assets available for 
+benefits of [Plan Name] as of December 31, 20X2 and 20X1, and 
+the changes in its net assets available for benefits for the 
+year ended December 31, 20X2, in accordance with accounting 
+principles generally accepted in the United States of America.
 ```
 
 #### 4. Basis for Opinion
@@ -92,6 +96,14 @@ evaluate whether there are conditions or events, considered in the
 aggregate, that raise substantial doubt about [Plan Name]'s ability 
 to continue as a going concern for one year after the date that the 
 financial statements are available to be issued.
+
+Management is also responsible for maintaining a current plan 
+instrument, including all plan amendments; administering the plan; 
+and determining that the plan's transactions that are presented and 
+disclosed in the financial statements conform with the plan's 
+provisions, including maintaining sufficient records with respect 
+to each participant to determine benefits due or which may become 
+due.
 ```
 
 #### 6. Auditor's Responsibilities
@@ -107,17 +119,25 @@ includes our opinion.
 [Additional paragraphs describe the audit process]
 ```
 
-#### 7. Supplemental Schedules Section
+#### 7. Supplemental Schedules Section (Other Matter)
 
 ```
-Report on Supplemental Schedules Required by ERISA
+Supplemental Schedules Required by ERISA
 
-The supplemental schedules of [assets held for investment purposes, 
+The supplemental schedules of [assets (held at end of year), 
 reportable transactions, etc.] as of December 31, 20XX, are required 
 by the Department of Labor's Rules and Regulations for Reporting and 
 Disclosure under the Employee Retirement Income Security Act of 1974, 
 and are not a required part of the financial statements. Such 
 supplemental schedules are the responsibility of management.
+
+[Describe the procedures applied to the schedules.]
+
+In our opinion, the information in the accompanying schedules is 
+fairly stated, in all material respects, in relation to the 
+financial statements as a whole, and the form and content are 
+presented in conformity with the Department of Labor's Rules and 
+Regulations for Reporting and Disclosure under ERISA.
 ```
 
 #### 8. Signature, Date, and Location
@@ -183,9 +203,10 @@ supplemental schedules are the responsibility of management.
 
 **When Issued:**
 - Unable to obtain sufficient evidence
-- Significant scope limitations
-- Multiple material uncertainties
-- Limited scope audit for certified investments
+- Possible effects of undetected misstatements could be both material and pervasive
+- In rare cases, multiple uncertainties whose combined effect cannot be judged
+
+**Not a reason to disclaim:** an ERISA section 103(a)(3)(C) ("limited scope") audit. Before SAS 136 these reports ended in a disclaimer. They no longer do; see the next section.
 
 **Language:**
 "Because of the significance of the matter described in the Basis for Disclaimer of Opinion section, we have not been able to obtain sufficient appropriate audit evidence to provide a basis for an audit opinion..."
@@ -196,59 +217,93 @@ supplemental schedules are the responsibility of management.
 
 ### What is a Limited Scope Audit?
 
-Under ERISA Section 103(a)(3)(C), plans can limit the audit scope for investments held by banks, trust companies, or insurance carriers that provide certification.
+Under ERISA Section 103(a)(3)(C), plan management can elect to exclude from the audit investment information that is prepared and certified by a qualified bank, trust company, or insurance carrier. Professional standards now call this an "ERISA section 103(a)(3)(C) audit." "Limited scope" is the older, informal name.
 
 ### Limited Scope Report Components
 
-#### Scope Limitation Paragraph
+The report for an ERISA section 103(a)(3)(C) audit is **not** a disclaimer. Since SAS 136 (AU-C 703) took effect for periods ending on or after December 15, 2021, it has these parts:
+
+| Section | What it does |
+|---------|--------------|
+| Scope and Nature of the ERISA Section 103(a)(3)(C) Audit | States that management elected this type of audit, who certified, and that no audit procedures were performed on the certified information beyond those the standard requires |
+| Opinion | Two parts: (1) non-certified amounts and disclosures are presented fairly under GAAP; (2) certified investment information agrees to, or is derived from, the certification |
+| Basis for Opinion | GAAS, independence, sufficiency of evidence |
+| Responsibilities of Management | Includes the plan-specific duties, and that the election does not relieve management of responsibility for the statements |
+| Auditor's Responsibilities | As in a full scope report, limited to exclude certified information |
+| Other Matter: Supplemental Schedules Required by ERISA | Two-part opinion on the schedules, including the certified part |
+
+The wording below is an educational paraphrase of that structure. It is not AICPA text. Use the illustrative reports in AU-C 703 for an actual engagement ([SAS 136 resource center](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center)).
+
+#### Scope and Nature Section (Illustrative)
 
 ```
-As permitted by 29 CFR 2520.103-8 of the Department of Labor's 
-Rules and Regulations for Reporting and Disclosure under ERISA, 
-the plan administrator instructed us not to perform, and we did 
-not perform, any auditing procedures with respect to the 
-information summarized in Note X, which was certified by 
-[Bank/Trust Company], the trustee (or custodian) of the Plan, 
-except for comparing the information with the related financial 
-statements and supplemental schedules. We have been informed by 
-the plan administrator that the trustee (or custodian) holds the 
-Plan's investment assets and executes investment transactions. 
-The plan administrator has obtained a certification from the 
-trustee (or custodian) as of December 31, 20XX, and for the year 
-then ended, that the information provided to the plan 
-administrator by the trustee (or custodian) is complete and accurate.
+Scope and Nature of the ERISA Section 103(a)(3)(C) Audit
+
+We have performed audits of the financial statements of [Plan Name],
+an employee benefit plan subject to ERISA, as permitted by ERISA
+section 103(a)(3)(C). [Identify the statements and periods.]
+
+Management elected this type of audit after determining that it is
+permissible. As a result, our audits did not extend to investment
+information prepared and certified by [Institution], a bank or
+similar institution or insurance carrier that is regulated and
+examined by a state or federal agency, and included in the financial
+statements as described in Note X. Management obtained a
+certification that the information is complete and accurate.
 ```
 
-#### Disclaimer on Certified Information
+#### Two-Part Opinion (Illustrative)
 
 ```
-Because of the significance of the matter described in the Basis 
-for Disclaimer of Opinion section, we are unable to obtain 
-sufficient appropriate audit evidence to provide a basis for an 
-audit opinion on the financial statements as a whole. Accordingly, 
-we do not express an opinion on these financial statements.
+Opinion
+
+In our opinion, based on our audits and the procedures described in
+the Auditor's Responsibilities section:
+
+- the amounts and disclosures in the financial statements, other than
+  those agreed to or derived from the certified investment
+  information, are presented fairly, in all material respects, in
+  accordance with accounting principles generally accepted in the
+  United States of America.
+
+- the information in the financial statements related to assets held
+  by and certified to by a qualified institution agrees to, or is
+  derived from, in all material respects, the information prepared
+  and certified by that institution.
 ```
 
-#### Opinion on Form and Content
+#### Supplemental Schedules (Illustrative)
 
 ```
-Opinion on the Form and Content of Supplemental Schedules
+Other Matter - Supplemental Schedules Required by ERISA
 
-The supplemental schedule(s) [identified] are the responsibility 
-of the Plan's management. The supplemental schedule(s) has/have 
-been subjected to the auditing procedures applied in our audit of 
-the financial statements and, in our opinion, is/are fairly stated, 
-in all material respects, in relation to the financial statements 
-as a whole.
+The supplemental schedules [identify] are presented for additional
+analysis and are required by the Department of Labor's reporting
+rules. They are management's responsibility.
+
+In our opinion:
+
+- the form and content of the schedules, other than information that
+  agrees to or is derived from the certified investment information,
+  are presented, in all material respects, in conformity with the
+  Department of Labor's rules under ERISA.
+
+- the information in the schedules related to assets held by and
+  certified to by a qualified institution agrees to, or is derived
+  from, in all material respects, the certified information.
 ```
+
+#### When a Real Scope Limitation Exists
+
+If the certification is invalid and the investments cannot be audited another way, that is a true scope limitation. The auditor then considers a qualified opinion or a disclaimer under the ordinary modification rules. A disclaimer generally does not satisfy the ERISA audit requirement, and the DOL may reject the Form 5500.
 
 ### Certification Requirements
 
-The certifying institution must provide written certification that:
+The certifying institution must provide written certification ([29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5)) that:
 1. Information furnished is complete and accurate
-2. Prepared in accordance with GAAP
-3. Includes all required elements
-4. Signed by authorized official
+2. Is signed by a person authorized to represent the institution
+
+The regulation does not require a statement that the information was prepared in accordance with GAAP. Management must separately determine that the certified information is properly measured, presented and disclosed.
 
 ---
 
@@ -279,7 +334,7 @@ Compilations may be appropriate in these limited situations:
 
 | Situation | Use Case |
 |-----------|----------|
-| **Small plans (under 100 participants)** | Voluntary financial statements for internal governance |
+| **Small plans (under 100 participants)** that meet the [audit waiver conditions](https://www.law.cornell.edu/cfr/text/29/2520.104-46) | Voluntary financial statements for internal governance |
 | **Plan termination** | Financial statements for final distributions (if audit not required) |
 | **Interim financial statements** | Mid-year statements for committee review |
 | **Internal reporting** | Statements for plan sponsor management |
@@ -292,14 +347,15 @@ Compilations may be appropriate in these limited situations:
 
 The current authoritative guidance for compilation engagements includes:
 
-| Standard | Description | Effective |
+| Standard | Description | Effective (or issued, where noted) |
 |----------|-------------|-----------|
 | **SSARS 21** | Comprehensive revision of compilation standards | December 2015 |
-| **SSARS 22** | Compilation of pro forma information | May 2016 |
-| **SSARS 23** | Omnibus amendments | October 2016 |
-| **SSARS 24** | Omnibus amendments | May 2018 |
-| **SSARS 25** | Materiality and adverse conclusions | Effective 2021 |
-| **SSARS 26** | Quality management requirements | Effective 2025 |
+| **SSARS 22** | Compilation of pro forma information | Issued September 2016; [reports dated on or after May 1, 2017](https://www.journalofaccountancy.com/news/2016/sep/ssars-no-22/) |
+| **SSARS 23** | Omnibus amendments | Issued October 2016 |
+| **SSARS 24** | Omnibus amendments | Issued May 2018 |
+| **SSARS 25** | Materiality and adverse conclusions in reviews | Periods ending on or after December 15, 2021 |
+| **SSARS 26** | Quality management requirements | Around December 15, 2025 (confirm the exact wording in the standard) |
+| **SSARS 27** | Excludes certain consulting-engagement statements from AR-C 70 | Periods ending on or after December 15, 2026 |
 
 All compilation engagements are now codified under **AR-C Section 80** of AICPA Professional Standards.
 
@@ -587,11 +643,13 @@ Assets:
     Mutual funds                          $XX,XXX,XXX
     Common/collective trusts               X,XXX,XXX
     Employer securities                    X,XXX,XXX
-    Stable value fund                      X,XXX,XXX
-    Participant loans                        XXX,XXX
-      Total investments                   XX,XXX,XXX
+      Total investments at fair value     XX,XXX,XXX
+
+  Fully benefit-responsive investment
+    contracts, at contract value           X,XXX,XXX
 
   Receivables:
+    Notes receivable from participants       XXX,XXX
     Employer contributions                     XX,XXX
     Participant contributions                  XX,XXX
     Accrued interest                            X,XXX
@@ -601,11 +659,13 @@ Assets:
 
 Liabilities:
   Accrued expenses                             XX,XXX
-  Benefits payable                             XX,XXX
+  Excess contributions payable                 XX,XXX
     Total liabilities                          XX,XXX
 
 Net assets available for benefits         $XX,XXX,XXX
 ```
+
+Notes: Participant loans are shown as notes receivable (unpaid principal plus accrued interest), not as investments. Under GAAP, benefits requested but not yet paid at year-end are not accrued as a liability of a defined contribution plan; they are disclosed. Form 5500 does show them as a liability, which creates a reconciling item.
 
 ### Statement of Changes in Net Assets Available for Benefits
 
@@ -643,10 +703,9 @@ Net assets available for benefits:
 
 ### Comparative Statements
 
-Many plans present comparative statements (current and prior year):
-- Provides trend information
-- Required by some plan document provisions
-- Best practice for user understanding
+- ERISA reporting calls for the statement of net assets in comparative form (end of current year and end of prior year)
+- The statement of changes is commonly presented for the current year only; a comparative year is optional for most plans
+- The auditor's report must cover every period presented
 
 ---
 
@@ -681,12 +740,12 @@ Interest
 ### Schedule of Assets (Acquired and Disposed Within Year)
 
 Required if applicable:
-- Assets both purchased and sold during year
-- Schedule H, Line 4j
+- Assets both purchased and sold during year (subject to exceptions in the instructions)
+- Also part of Schedule H, Line 4i
 
 ### Schedule of Reportable Transactions
 
-Required if any transaction exceeds 5% of plan assets:
+Required if a transaction, or a series of transactions in the same issue, exceeds 5% of the current value of plan assets at the beginning of the year. Participant-directed transactions in an individual account plan are generally excluded:
 
 ```
 Schedule H, Line 4j - Schedule of Reportable Transactions
@@ -709,19 +768,24 @@ Schedule H, Line 4a - Schedule of Delinquent Participant
 Contributions
 For the Year Ended December 31, 20XX
 
-                            Total that Constitute       Total Fully
-Participant     Total       Nonexempt Prohibited        Corrected
-Contributions   Contributions Transactions              Under VFCP
-Transferred Late Per VFCP    Per VFCP
+Participant      Total that Constitute Nonexempt            Total Fully
+Contributions    Prohibited Transactions                    Corrected
+Transferred      ---------------------------------------    Under VFCP
+Late to Plan     Not         Corrected     Pending          and PTE
+                 Corrected   Outside VFCP  Correction       2002-51
+                                           in VFCP
 
-Check here if   $XX,XXX       $XX,XXX                   $XX,XXX
-late deposits
-fully corrected ☐
+$XX,XXX          $XX,XXX     $XX,XXX       $XX,XXX          $XX,XXX
+
+Check here if late participant loan
+repayments are included ☐
 ```
+
+Confirm the column layout in the Form 5500 instructions for the year being filed. Late deposits are reported here (line 4a), even when fully corrected, and are not repeated on line 4d or Schedule G ([DOL FAQ](https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/faqs/delinquent-participant-contributions-reporting.pdf)).
 
 ### Schedule of Nonexempt Transactions
 
-Required if prohibited transactions occurred:
+Required if nonexempt party-in-interest transactions occurred, other than late participant contributions reported on line 4a:
 
 ```
 Schedule G, Part III - Schedule of Nonexempt Transactions
@@ -730,7 +794,8 @@ For the Year Ended December 31, 20XX
 Identity of    Relationship  Description   Transaction  
 Party Involved to Plan       of Trans.     Amount
 
-[Party Name]   Employer      Late deposits $XX,XXX
+[Party Name]   Owner of      Excess rent   $XX,XXX
+               employer
 ```
 
 ---
@@ -813,14 +878,14 @@ annual beneficiary designation review process beginning in Q1 20XX.
 ### Attachment to Form 5500
 
 The audit report must be attached to Form 5500:
-- As Schedule H attachment (Part IV)
+- As an attachment to Schedule H (the accountant's opinion questions are in Part III, line 3)
 - Including financial statements
 - Including supplemental schedules
 - Electronic filing through EFAST2
 
 ### Consistency Requirements
 
-Financial statement amounts must agree with Form 5500:
+Financial statement amounts must agree with Form 5500 or be reconciled in a note:
 - Total plan assets
 - Total liabilities
 - Net assets
@@ -839,8 +904,12 @@ The following is a reconciliation of net assets available for
 benefits per the financial statements to the Form 5500:
 
 Net assets per financial statements        $XX,XXX,XXX
-Adjustment from fair value to contract 
-  value for stable value fund                  (XX,XXX)
+Amounts allocated to withdrawing 
+  participants at year-end                     (XX,XXX)
+Loans deemed distributed for Form 5500         (XX,XXX)
+Adjustment from contract value to fair value
+  for fully benefit-responsive investment
+  contracts, if any (increase or decrease)      XX,XXX
 Net assets per Form 5500                    $XX,XXX,XXX
 ```
 
@@ -854,7 +923,8 @@ Net assets per Form 5500                    $XX,XXX,XXX
 |-----------|-------------|
 | DOL | Via Form 5500 filing |
 | IRS | Via Form 5500 filing |
-| PBGC | If applicable |
+| PBGC | Not applicable to a 401(k) plan (defined benefit plans only) |
+| SEC | Form 11-K, if employer stock interests in the plan are registered |
 | Plan Committee | For review and approval |
 
 ### Available Upon Request
@@ -883,4 +953,4 @@ After Form 5500 filing, distribute SAR to participants:
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

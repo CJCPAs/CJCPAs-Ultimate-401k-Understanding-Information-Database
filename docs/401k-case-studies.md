@@ -1,6 +1,6 @@
 # 401(k) Plan Audit Case Studies
 
-Real-world scenarios and examples illustrating common audit situations, findings, and resolutions. These case studies provide practical guidance for handling complex audit issues.
+Illustrative, hypothetical scenarios showing common audit situations, findings, and resolutions. These case studies provide practical guidance for handling complex audit issues.
 
 ---
 
@@ -42,14 +42,14 @@ During contribution testing, you discover that participant deferrals are consist
 | 1/29/XX | 2/17/XX | 13 business days | $47,500 |
 | 2/12/XX | 3/2/XX | 12 business days | $44,200 |
 | ... | ... | ... | ... |
-| 12/17/XX | 1/8/XX+1 | 14 business days | $52,000 |
+| 12/17/XX | 1/6/XX+1 | 14 business days | $52,000 |
 
 **Total contributions for year:** $1,180,000
-**All 26 payrolls:** 10-14 business days late
+**All 26 payrolls:** deposited 10-14 business days after payday
 
 ### Analysis
 
-**DOL Safe Harbor:** Deposits within 7 business days are generally considered timely for plans with fewer than 100 participants. For larger plans, the standard is "as soon as administratively feasible."
+**DOL Safe Harbor:** Deposits within 7 business days are generally considered timely for plans with fewer than 100 participants. With 350 participants, this plan cannot use that safe harbor. Its standard is the earliest date the money can reasonably be segregated from the employer's general assets.
 
 **Key Questions:**
 1. Is there a valid business reason for the delay?
@@ -69,10 +69,10 @@ The HR Director explained:
 **Finding:** Late remittance of participant contributions – Prohibited Transaction
 
 **Reasoning:**
-- 10-14 business days exceeds any reasonable interpretation of "as soon as administratively feasible"
+- The employer could reasonably segregate the money within about 3 business days (when the contribution report arrives), so 10-14 business days is late
 - Pattern is consistent, indicating systemic issue, not isolated incidents
 - No technical barrier exists to faster remittance
-- This constitutes a prohibited transaction under ERISA Section 406(a)(1)(D) and IRC Section 4975
+- This constitutes a prohibited transaction under ERISA Section 406 (including 406(a)(1)(D)) and IRC Section 4975
 
 ### Resolution Steps
 
@@ -84,25 +84,30 @@ The HR Director explained:
    **Example Calculation (one payroll):**
    ```
    Payroll: 1/15/XX
-   Should have been deposited: 1/24/XX (7 business days)
+   Should have been deposited: 1/20/XX (3 business days, the
+     earliest reasonable date for this employer)
    Actually deposited: 2/3/XX
-   Late period: 10 days
+   Late period: 14 days
    Amount: $45,000
-   Underpayment rate: 8% annually
+   Underpayment rate: 8% annually (assumed)
 
-   Lost earnings = $45,000 × (8%/365) × 10 = $98.63
+   Lost earnings = $45,000 × (8%/365) × 14 = $138.08
    ```
+   This is a simple-interest approximation. The DOL calculator compounds daily and uses the actual IRS rate for each quarter.
 
 2. **Deposit Lost Earnings**
-   - Total lost earnings for year: $2,847
+   - Total lost earnings for year, all 26 payrolls: $2,847 (assumed for this example)
    - Allocate to affected participant accounts
 
 3. **File Under VFCP**
    - Consider filing under DOL's Voluntary Fiduciary Correction Program
    - Provides "no action" letter from DOL
    - Requires correction and documentation
+   - The VFCP [Self-Correction Component](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/vfcp) (since March 17, 2025) is not available here because lost earnings exceed its $1,000 limit
+   - File Form 5330 and pay the 15% excise tax on the interest element for each year, unless PTE 2002-51 relief applies
 
 4. **Report on Schedule of Delinquent Contributions**
+   - Schedule H, line 4a, even after correction
    - Include in supplemental schedules
 
 5. **Recommend Process Improvements**
@@ -119,8 +124,9 @@ Condition: Participant contributions were deposited 10-14 business
 days after each payroll throughout the plan year.
 
 Criteria: DOL regulations require participant contributions to be
-remitted as soon as administratively feasible, generally within
-7 business days for small plans.
+remitted as soon as they can reasonably be segregated from the
+employer's general assets. The 7-business-day safe harbor does not
+apply because the plan has 100 or more participants.
 
 Cause: Inefficient manual reconciliation process and weekly wire
 transfer schedule.
@@ -179,10 +185,10 @@ Vice President, Retirement Services
 | Requirement | Met? | Issue |
 |-------------|------|-------|
 | Qualifying institution? | ❌ | Mutual fund company is NOT a bank, trust company, or insurance carrier |
-| Regulated by federal/state agency? | ⚠️ | SEC-regulated but not for custody purposes |
+| Regulated by federal/state agency? | ⚠️ | SEC-regulated, but not supervised and examined as a bank or insurance carrier |
 | Includes all required elements? | ❌ | Missing: investment income, gains/losses, transactions |
 | Covers entire plan year? | ❌ | Only certifies ending balances |
-| Proper certifying language? | ❌ | Does not certify "complete and accurate" per DOL |
+| Proper certifying language? | ⚠️ | Says "complete and accurate," but the signer does not represent a qualifying institution |
 
 ### Auditor's Response
 
@@ -193,7 +199,9 @@ Vice President, Retirement Services
 > 1. The certifying entity (mutual fund company) is not a qualifying institution under DOL regulations
 > 2. The certification does not include all required elements (income, gains/losses, transactions)
 >
-> Without a valid certification, we cannot perform a limited scope audit."
+> Without a valid certification, we cannot perform an ERISA section 103(a)(3)(C) (limited scope) audit."
+
+Management, not the auditor, is responsible for deciding that the election is permitted and that the certifier qualifies. The auditor evaluates that assessment.
 
 **Step 2: Identify Alternatives**
 
@@ -225,7 +233,7 @@ EIN: XX-XXXXXXX  Plan Number: 001
 We hereby certify that the information in the attached statements
 prepared by [Bank Name] and furnished to the Plan Administrator
 for preparation of the annual return/report of the Plan is complete
-and accurate as of the date of this certification.
+and accurate for the plan year ended December 31, 20XX.
 
 The certified information includes:
 - Fair value of investments at beginning of year: $7,892,156
@@ -235,20 +243,22 @@ The certified information includes:
 - All investment transactions during the plan year
 
 This certification is provided in accordance with the requirements
-of 29 CFR 2520.103-8.
+of 29 CFR 2520.103-5.
 
 [Signature]
 [Title], [Bank Name]
 Dated: March 15, 20XX+1
 
-[Bank Name] is a [state]-chartered bank regulated by [State Agency]
-and the Office of the Comptroller of the Currency.
+[Bank Name] is a national bank regulated and examined by the
+Office of the Comptroller of the Currency.
 ```
+
+*The figures are simplified: beginning value plus income and gains equals ending value because contributions and withdrawals are assumed to net to zero.*
 
 ### Key Takeaways
 
 - Always verify the certifying entity is a qualifying institution
-- Mutual fund companies and broker-dealers do NOT qualify
+- Mutual fund companies and broker-dealers do NOT qualify (an affiliated trust company or bank that holds the assets may)
 - The actual trustee/custodian must provide certification
 - Know the difference between recordkeeper and trustee
 - Review the trust agreement to identify proper parties
@@ -286,7 +296,7 @@ RESULT: FAILED (HCEs exceed limit by 3.3%)
 
 | Group | Average Contribution % |
 |-------|-----------------------|
-| HCEs | 2.8% |
+| HCEs | 2.27% |
 | NHCEs | 1.4% |
 
 **ACP Test Limits:**
@@ -294,8 +304,8 @@ RESULT: FAILED (HCEs exceed limit by 3.3%)
 ```
 NHCE Average: 1.4%
 Maximum HCE Average (1.4% × 2): 2.8%
-Actual HCE Average: 2.8%
-RESULT: PASSED (exactly at limit)
+Actual HCE Average: 2.27%
+RESULT: PASSED
 ```
 
 ### Auditor's Procedures
@@ -304,8 +314,8 @@ RESULT: PASSED (exactly at limit)
 
 | Step | Procedure | Result |
 |------|-----------|--------|
-| 1 | Verify HCE identification | 15 HCEs correctly identified (5% owners + $155,000 threshold) |
-| 2 | Verify compensation used | 415 compensation properly calculated |
+| 1 | Verify HCE identification | 15 HCEs correctly identified (more-than-5% owners, or prior-year pay above the lookback threshold: $150,000 of 2023 pay for 2024 testing) |
+| 2 | Verify compensation used | Plan's testing compensation properly calculated and capped |
 | 3 | Test sample of individual ADPs | Agreed to underlying records |
 | 4 | Recalculate group averages | Confirmed test results |
 
@@ -325,24 +335,38 @@ The plan administrator indicated the failure was discovered in February (after p
 
 ### Corrective Distribution Calculation
 
-**Method:** Leveling Method (starting with highest HCE ADPs)
+*Example uses 2024 limits. All 15 HCEs are under age 50, so no excess can be kept as catch-up.*
 
-| HCE | Original Deferral | Original ADP | Revised ADP | Excess Amount |
-|-----|-------------------|--------------|-------------|---------------|
-| CEO | $23,000 | 12.5% | 5.2% | $13,432 |
-| CFO | $23,000 | 11.8% | 5.2% | $12,144 |
-| VP Sales | $20,500 | 9.8% | 5.2% | $9,639 |
-| ... | ... | ... | ... | ... |
-| **Total** | | | | **$52,847** |
+**Step 1: Total excess (level the percentages)**
+
+The 15 HCE percentages add up to 127.5% (15 × 8.5%). To average 5.2% they can add up to only 78.0%. Lowering the highest percentages until that is met gives a leveled ADP of 7.25%.
+
+| HCEs | Compensation | Deferral | Original ADP | Leveled ADP | Excess per Person | Total |
+|------|--------------|----------|--------------|-------------|-------------------|-------|
+| 4 HCEs | $160,000 | $23,000 | 14.375% | 7.25% | $11,400 | $45,600 |
+| 4 HCEs | $184,000 | $23,000 | 12.50% | 7.25% | $9,660 | $38,640 |
+| 5 HCEs | $200,000 | $8,000 | 4.00% | 4.00% | $0 | $0 |
+| 2 HCEs | $200,000 | $0 | 0.00% | 0.00% | $0 | $0 |
+| **Total** | | | | | | **$84,240** |
+
+Check: (8 × 7.25% + 5 × 4.00% + 2 × 0%) / 15 = 78.0% / 15 = 5.2%.
+
+**Step 2: Who gets it (level the dollars)**
+
+The refund goes first to the HCEs who deferred the most dollars, not the highest percentages. All 8 HCEs deferred $23,000, so they share equally: $84,240 / 8 = **$10,530 each**. That leaves each with $12,470 of deferrals, still more than the next group's $8,000.
 
 **Allocable Income:**
 ```
-Excess Amount: $52,847
-Investment Return (Jan 1 - March 10): 2.1%
-Allocable Income: $52,847 × 2.1% = $1,110
+Excess Amount: $84,240
+Investment Return for the plan year (Jan 1 - Dec 31): 2.1%
+Allocable Income: $84,240 × 2.1% = $1,769
 
-Total Corrective Distribution: $53,957
+Total Corrective Distribution: $86,009
 ```
+
+Earnings are required only through the end of the plan year. "Gap period" earnings (January 1 to the refund date) are not required for ADP/ACP refunds.
+
+**Also check the match:** A match on refunded deferrals generally must be forfeited. Here each remaining deferral is still above 6% of pay ($12,470 is 7.8% of $160,000 and 6.8% of $184,000), so no match is lost.
 
 ### Audit Documentation
 
@@ -350,9 +374,11 @@ Total Corrective Distribution: $53,957
 
 **Condition:** The plan failed the ADP test for the 20XX plan year. HCE average deferral percentage of 8.5% exceeded the maximum allowable of 5.2%.
 
-**Correction:** Corrective distributions totaling $53,957 (including allocable income) were made to 8 HCEs on March 10, 20XX+1.
+**Correction:** Corrective distributions totaling $86,009 (including allocable income) were made to 8 HCEs on March 10, 20XX+1.
 
-**Compliance Status:** Distributions were made within 2½ months after plan year end; therefore, no 10% excise tax applies. Corrective distributions are taxable to recipients in 20XX.
+**Compliance Status:** Distributions were made within 2½ months after plan year end; therefore, no 10% excise tax applies. Corrective distributions of pre-tax deferrals are taxable to recipients in the year distributed (20XX+1), not the year of the deferral.
+
+**Alternative correction:** The employer could instead make a QNEC for NHCEs, if the plan uses current-year testing. Refunds or a QNEC must be completed within 12 months after plan year-end.
 
 **Recommendation:** Consider converting to Safe Harbor 401(k) to avoid future testing failures.
 
@@ -360,16 +386,18 @@ Total Corrective Distribution: $53,957
 
 | Box | Content |
 |-----|---------|
-| 1 | Gross distribution: $53,957 |
-| 2a | Taxable amount: $53,957 |
-| 7 | Distribution code: P (excess contributions plus earnings) |
-| Tax year | 20XX (the year of excess) |
+| 1 | Gross distribution: total for all eight forms $86,009 (each HCE's own refund plus earnings, about $10,751) |
+| 2a | Taxable amount: same, if the deferrals were pre-tax |
+| 7 | Distribution code: 8 (excess contributions plus earnings taxable in the year distributed); add B for a designated Roth account |
+| Tax year | 20XX+1 (the year distributed) |
+
+Issue one Form 1099-R per HCE. Confirm codes in the current [Form 1099-R instructions](https://www.irs.gov/instructions/i1099r).
 
 ### Key Takeaways
 
 - ADP/ACP test failures are common
-- Corrective distributions must be made by March 15 to avoid 10% excise tax
-- Calculate allocable income through distribution date
+- Corrective distributions must be made by March 15 (calendar year plan) to avoid 10% excise tax; June 30 for certain eligible automatic contribution arrangements
+- Calculate allocable income through the end of the plan year
 - Document correction method and timing
 - Consider recommending Safe Harbor conversion
 
@@ -418,6 +446,8 @@ Actual loan: $55,000
 Excess: $7,500
 
 CONCLUSION: Deemed distribution of $7,500 on April 15, 20XX
+            (only the excess, when the amount limit is the
+            only failure)
 ```
 
 **Loan #27 – Exceeded Term**
@@ -438,7 +468,8 @@ CONCLUSION: Loan does not satisfy IRC 72(p)
 ```
 Participant: Bob Wilson
 Original Loan: $25,000
-Last Payment: March 15, 20XX
+Last Payment: March 15, 20XX (biweekly payroll)
+First Missed Payment: March 29, 20XX
 Outstanding Balance: $18,500
 Cure Period End: June 30, 20XX (end of quarter + 1 quarter)
 Audit Date: December 15, 20XX
@@ -446,8 +477,16 @@ Audit Date: December 15, 20XX
 Status: 9 months since last payment
 Cure period expired: June 30, 20XX
 
-CONCLUSION: Deemed distribution of $18,500 on July 1, 20XX
+CONCLUSION: Deemed distribution of $18,500 plus accrued
+            interest when the cure period ended,
+            June 30, 20XX
 ```
+
+The cure period runs from the **missed** payment, not the last payment made. If the first missed payment had been in April, the latest cure date would be September 30.
+
+**Loans #45 and #67 – Balloon Payment and No Written Agreement**
+
+These failures are not limited to an excess amount. A loan that is not repaid in substantially level payments, or is not in an enforceable written agreement, is generally a deemed distribution of the **entire** loan balance at the date made. The amounts must be added to the total once determined.
 
 ### Resolution
 
@@ -460,23 +499,24 @@ CONCLUSION: Deemed distribution of $18,500 on July 1, 20XX
    - 10% early withdrawal penalty if under age 59½
 
 2. **Account Adjustment:**
-   - Loan offset reduces participant balance
-   - Investment in contract (basis) created
+   - A deemed distribution is a tax event only. The loan is **not** offset against the account until a distributable event occurs, and it still counts toward loan limits while unpaid
+   - Later repayments of a deemed loan create basis (investment in the contract)
 
 3. **Prohibited Transaction:**
-   - Loans not meeting 72(p) are prohibited transactions
-   - Report on Schedule G (if not corrected)
-   - Excise tax under IRC 4975
+   - Failing 72(p) does not by itself make a loan a prohibited transaction. The separate test is ERISA section 408(b)(1): available to all on a reasonably equivalent basis, made under plan terms, reasonable interest rate, adequately secured
+   - A loan that breaks plan terms or was never documented may fail that test. If it does, excise tax under IRC 4975 can apply and the loan may need to be reported as a nonexempt transaction (Schedule G)
 
 **Correction Options:**
 
 | Loan | Correction Approach |
 |------|---------------------|
-| #12 | VCP filing; return excess $7,500 + earnings to account |
-| #27 | VCP filing; restructure to 5-year term |
-| #45 | Restructure payment schedule |
-| #67 | Execute proper promissory note |
-| #89 | Deemed distribution occurred; cannot be corrected |
+| #12 | Participant repays the excess to the plan; re-amortize the rest over the original term |
+| #27 | Re-amortize so it is repaid within 5 years of the **original** loan date |
+| #45 | Re-amortize in level payments within 5 years of the original loan date |
+| #67 | No simple cure for a missing written agreement; discuss with ERISA counsel or VCP |
+| #89 | Lump-sum catch-up, re-amortization, or both, within the maximum loan term. If not corrected, report the deemed distribution |
+
+[Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf) expanded self-correction (SCP) for participant loan failures, so VCP is no longer the only route for many of these. Whether deemed-distribution reporting can be avoided depends on correcting under its terms; confirm with counsel.
 
 ### Audit Documentation
 
@@ -490,26 +530,27 @@ Criteria: IRC 72(p) requires loans to:
 - Not exceed 50% of vested balance or $50,000
 - Have maximum 5-year term (except principal residence)
 - Be repaid in substantially level payments at least quarterly
-- Be documented with enforceable agreement
+- Be documented with a legally enforceable agreement
 
 Cause: Lack of controls over loan approval process;
 inadequate training of HR personnel.
 
-Effect: Deemed distributions totaling $41,000; prohibited
+Effect: Deemed distributions of at least $41,000 (loans #12, #27
+and #89), plus loans #45 and #67; possible prohibited
 transactions; participant tax liability; plan disqualification risk.
 
 Recommendation: Implement loan approval controls including:
 - Systematic calculation of maximum loan amount
 - Required promissory note execution before funding
 - Automated repayment monitoring with alerts
-- File VCP for correctable violations
+- Correct through SCP where eligible, otherwise VCP
 ```
 
 ### Key Takeaways
 
 - Loan violations can result in deemed distributions
-- Deemed distributions create prohibited transactions
-- Some violations can be corrected under VCP
+- A 72(p) failure and a prohibited transaction are separate questions; test both
+- Many violations can now be corrected under SCP; others need VCP
 - Strong controls over loan processing are essential
 - Test both loan origination and ongoing repayment
 
@@ -538,11 +579,15 @@ For distributions to qualify as hardship under safe harbor:
 - Tuition and education expenses
 - Prevent eviction or foreclosure
 - Funeral expenses
-- Repair of damage to principal residence
+- Repair of casualty damage to principal residence
+- Expenses and losses from a federally declared disaster (added by the 2019 hardship regulations)
 
 **Distribution Necessary to Satisfy Need:**
-- Employee has obtained all other available distributions
-- Employee has obtained all available loans (unless loan would increase need)
+- Employee has obtained all other currently available distributions (not loans, unless the plan still requires it)
+- Employee represents that they have insufficient cash or other liquid assets
+- Deferrals may **not** be suspended because of the hardship ([since January 1, 2020](https://www.irs.gov/retirement-plans/correct-common-hardship-distribution-errors))
+
+A plan may instead use a facts-and-circumstances standard, and may rely on participant self-certification (SECURE 2.0 section 312, optional). This plan uses the safe harbor list and requires source documents.
 
 ### Findings
 
@@ -583,7 +628,7 @@ Documentation: Credit card statements showing $22,000 balance
 
 ANALYSIS:
 - Credit card debt is NOT a qualifying hardship purpose
-- Does not fit any of the 6 safe harbor categories
+- Does not fit any of the 7 safe harbor categories
 - Even if participant is financially stressed,
   credit card debt alone does not qualify
 
@@ -597,15 +642,17 @@ CONCLUSION: Invalid hardship distribution
 
 | Option | Description | Consequence |
 |--------|-------------|-------------|
-| VCP Filing | Correct under IRS program | Employee repays amount; plan deposits earnings |
-| Recharacterize | Treat as other in-service (if eligible) | Must meet other distribution rules |
+| EPCRS correction | SCP if eligible, otherwise VCP | Plan takes reasonable steps to have the employee return the amount plus earnings, and notifies the employee that it was not an eligible distribution |
+| Recharacterize | Treat as other in-service (if eligible, e.g., age 59½) | Must meet other distribution rules |
 | Leave as-is | Document finding; potential disqualification | Plan operational failure |
 
 **Recommended Corrections:**
 
 - **Distribution #5:** Obtain documentation retroactively if possible
-- **Distribution #7:** VCP filing; employee repays $22,000 + earnings
-- **Distribution #11:** VCP filing; employee repays $5,000 + earnings
+- **Distribution #7:** EPCRS correction (SCP if eligible, otherwise VCP); request return of $22,000 + earnings
+- **Distribution #11:** EPCRS correction; request return of $5,000 + earnings
+
+A plan that adopts the optional emergency personal expense withdrawal (SECURE 2.0 section 115; up to $1,000 per calendar year) gives participants another route for small needs like a car repair.
 
 ### Control Recommendations
 
@@ -622,6 +669,8 @@ Hardship Distribution Controls:
      - Eviction/Foreclosure: Notice from lender/landlord
      - Funeral: Death certificate, funeral home invoice
      - Home Repair: Contractor estimate, photos
+     - Federal Disaster: Address in declared area, expense support
+   □ Or signed self-certification, if the plan relies on it
 
 2. APPROVAL PROCESS
    □ HR review of documentation
@@ -631,17 +680,17 @@ Hardship Distribution Controls:
 
 3. AMOUNT LIMITATIONS
    □ Cannot exceed the amount of need
-   □ Include taxes and penalties in calculation
+   □ May include taxes and penalties the participant expects to owe
    □ Document calculation of need
 ```
 
 ### Key Takeaways
 
-- Hardship distributions require specific documentation
-- Only 6 safe harbor purposes qualify
+- Hardship distributions require documentation or, if the plan allows, participant self-certification
+- There are 7 safe harbor purposes; anything else qualifies only if the plan uses a broader standard
 - "Bills" or "debt" alone does not qualify
 - Strong documentation controls prevent errors
-- Invalid hardships can be corrected under VCP
+- Invalid hardships can be corrected under EPCRS (SCP or VCP)
 
 ---
 
@@ -657,7 +706,7 @@ Hardship Distribution Controls:
 ### Discovery
 
 During participant data testing, you notice:
-- 47 terminated participants have not taken distributions
+- 47 terminated participants have not responded to distribution notices
 - Many have outdated addresses
 - Some accounts date back 10+ years
 
@@ -688,8 +737,8 @@ Selected 15 terminated participants with balances:
 **2. RMD Failures**
 
 ```
-3 participants over age 73:
-- Edward Miller: Age 76, balance $28,000, no RMDs taken
+3 participants past their RMD starting age (plan year 2026 assumed):
+- Edward Miller: Age 75, balance $28,000, no RMDs taken
 - Patricia Wilson: Age 74, balance $22,000, no RMDs taken
 - James Taylor: Age 78, balance $17,000, no RMDs taken
 ```
@@ -698,11 +747,11 @@ Selected 15 terminated participants with balances:
 
 **DOL Guidance on Missing Participants:**
 
-Plan fiduciaries must take reasonable steps to locate missing participants:
+The DOL's January 2021 [Best Practices for Pension Plans](https://www.dol.gov/sites/dolgov/files/ebsa/employers-and-advisers/plan-administration-and-compliance/retirement/missing-participants-guidance/best-practices-for-pension-plans.pdf) lists steps fiduciaries can consider. It is not a mandatory checklist or a safe harbor; what is reasonable depends on the facts, including account size and cost. Common steps:
 1. Certified mail to last known address
-2. Check related plan records
+2. Check related plan and employer records
 3. Contact designated beneficiary
-4. Use free electronic search tools (SSA letter forwarding, etc.)
+4. Use free electronic search tools and public records
 5. Use commercial locator services
 6. Search internet and social media
 
@@ -711,26 +760,28 @@ Plan fiduciaries must take reasonable steps to locate missing participants:
 **For RMD Failures:**
 
 ```
-Participant: Edward Miller
-Age: 76
-Balance (12/31/XX): $28,000
-Required Beginning Date: April 1, 20XX-2 (age 73)
+Participant: Edward Miller (born 1951, terminated)
+Age in 2026: 75
+Required Beginning Date: April 1, 2025 (following the year he
+turned 73, 2024)
 
-RMD Calculation (using Uniform Lifetime Table):
-Year 1 (age 73): $28,000 / 26.5 = $1,057
-Year 2 (age 74): $28,500 / 25.5 = $1,118
-Year 3 (age 75): $29,000 / 24.6 = $1,179
-Year 4 (age 76): $28,000 / 23.7 = $1,181
+RMD Calculation (Uniform Lifetime Table, prior year-end balance):
+2024 (age 73): $28,000 / 26.5 = $1,057
+2025 (age 74): $28,500 / 25.5 = $1,118
+2026 (age 75): $29,000 / 24.6 = $1,179
 
-Total Missed RMDs: $4,535
+Total Missed RMDs: $3,354
 
-50% Excise Tax (participant liability): $2,268
+Excise Tax (participant liability): 25% = $839
+Reduced rate if corrected in the correction window: 10% = $335
 ```
+
+The excise tax rate was 50% before SECURE 2.0 section 302. Starting age depends on birth date: 70½ if born before July 1, 1949; 72 if born July 1, 1949 through 1950; 73 if born 1951-1959; 75 if born 1960 or later. James Taylor (age 78) therefore has more missed years than Edward.
 
 **Correction Steps:**
 1. Locate participant using search methods
-2. Distribute missed RMDs
-3. Participant files Form 5329 requesting penalty waiver
+2. Distribute missed RMDs with earnings (plan correction under EPCRS)
+3. Participant files Form 5329 to pay the reduced tax or request a waiver
 4. Document reasonable cause for waiver
 
 **For Missing Participants:**
@@ -745,14 +796,14 @@ Total Missed RMDs: $4,535
 
 **If Participant Cannot Be Located:**
 
-Options for small balances (≤$7,000):
-- Automatic rollover to IRA
-- Escheat to state (if allowed by plan/law)
+Options for small balances:
+- Over $1,000 up to the plan's cash-out limit (maximum $7,000): automatic rollover to an IRA if no election is made
+- $1,000 or less: under [FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01), DOL will not pursue fiduciaries who transfer the balance to an eligible state unclaimed property fund, if its conditions are met. This is voluntary. ERISA generally preempts state escheat laws for ongoing plans; ask counsel before turning over larger balances
 
 Options for larger balances:
 - Continue search efforts
 - Maintain in plan
-- Consider DOL Missing Participant Program (terminated plans only)
+- For terminating plans only, consider the PBGC Missing Participants Program ([FAB 2021-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2021-01))
 
 ### Audit Documentation
 
@@ -764,23 +815,26 @@ Condition:
 - 3 participants over RMD age with no distributions ($67,000)
 
 Criteria:
-- DOL requires reasonable efforts to locate missing participants
-- IRC 401(a)(9) requires RMDs beginning at age 73
+- ERISA fiduciary duties include reasonable efforts to locate
+  missing participants
+- IRC 401(a)(9) requires RMDs beginning at the applicable age
+  (73 for participants born 1951-1959)
 
 Cause:
 - No systematic process for locating missing participants
 - No monitoring of participants reaching RMD age
 
 Effect:
-- 50% excise tax liability for RMD failures (participant)
-- Fiduciary breach for failing to locate participants
-- Account balances may be escheated to state
+- 25% excise tax liability for RMD failures, 10% if timely
+  corrected (participant)
+- Possible fiduciary breach for failing to look for participants
 
 Recommendation:
 1. Implement missing participant search procedures
 2. Create RMD monitoring and distribution system
 3. Consider automatic rollover program for small balances
-4. File VCP for RMD failures
+4. Correct RMD failures under EPCRS (SCP if eligible,
+   otherwise VCP)
 ```
 
 ### Key Takeaways
@@ -789,7 +843,7 @@ Recommendation:
 - Document all search efforts
 - RMD monitoring is essential for terminated participants
 - Consider automatic rollover programs
-- File Form 5329 for penalty waiver on missed RMDs
+- Participants use Form 5329 for the reduced tax or a waiver on missed RMDs
 
 ---
 
@@ -798,7 +852,7 @@ Recommendation:
 ### Background
 
 **Plan:** Family Business 401(k) Plan
-**Participants:** 45
+**Participants:** 145
 **Plan Year:** December 31, 20XX
 **Ownership:** 100% owned by Smith family
 
@@ -822,13 +876,16 @@ A: The plan was paying rent for office space used for plan administration.
 
 ```
 Smith Properties LLC:
-- Owned by 5% owners of plan sponsor ✓
-- Therefore: Party-in-Interest under ERISA 3(14)(H)
+- Owned 50% or more by the owners of the plan sponsor ✓
+- Therefore: Party-in-Interest under ERISA 3(14)(G)
 
 Transaction Type:
-- Furnishing of goods/services (office space rental)
-- ERISA 406(a)(1)(C) prohibits furnishing of services
-  between plan and party-in-interest
+- Lease of property between plan and party-in-interest:
+  ERISA 406(a)(1)(A)
+- Transfer of plan assets to a party-in-interest:
+  ERISA 406(a)(1)(D)
+- Self-dealing, if a family member acting as plan fiduciary
+  caused the plan to rent the space: ERISA 406(b)
 
 CONCLUSION: Prohibited Transaction (unless exemption applies)
 ```
@@ -837,23 +894,23 @@ CONCLUSION: Prohibited Transaction (unless exemption applies)
 
 | Exemption | Applicable? | Reasoning |
 |-----------|-------------|-----------|
-| ERISA 408(b)(2) - Reasonable compensation | Possibly | If rent is reasonable and necessary |
-| ERISA 408(c)(2) - Office space | Possibly | Specific exemption for office space rental |
+| ERISA 408(b)(2) - Office space and necessary services | Possibly, for 406(a) only | Covers office space if necessary, under a reasonable arrangement, for no more than reasonable compensation |
+| Any exemption for 406(b) self-dealing | No | [29 CFR 2550.408b-2](https://www.law.cornell.edu/cfr/text/29/2550.408b-2) says 408(b)(2) does not cover a fiduciary using its authority to benefit itself |
 
-**ERISA 408(c)(2) Requirements:**
+**ERISA 408(b)(2) Requirements:**
 
-For office space rental to parties-in-interest:
+For office space provided by a party-in-interest:
 1. Office space must be necessary for plan operation
-2. Rental must be for reasonable compensation
-3. No commission to party-in-interest
+2. The arrangement must be reasonable (including the right to terminate on reasonably short notice without penalty)
+3. No more than reasonable compensation may be paid
 
 **Evaluation:**
 
 | Requirement | Analysis | Met? |
 |-------------|----------|------|
-| Necessary? | Plan has 45 participants; dedicated office space seems excessive | ❓ |
+| Necessary? | Plan has 145 participants and an outside recordkeeper; dedicated office space seems excessive | ❓ |
 | Reasonable? | $50,000/year for "plan office" – need to compare to market rates | ❓ |
-| No commission? | Direct payment to owner | ✓ |
+| Independent decision? | A Smith family member who is a plan fiduciary approved the rent | ❌ |
 
 ### Further Investigation
 
@@ -875,6 +932,8 @@ Rate paid: $100/sq ft
 CONCLUSION: Rent significantly exceeds market rate
              Does not meet "reasonable compensation" requirement
              Prohibited transaction without exemption
+             The self-dealing problem would remain even at
+             market rent
 ```
 
 ### Resolution
@@ -884,26 +943,26 @@ CONCLUSION: Rent significantly exceeds market rate
 1. **Refund excess rent to plan:**
    ```
    Rent paid: $50,000
-   Reasonable rent (est.): $15,000
+   Reasonable rent (est., top of range): $15,000
    Excess: $35,000
    Plus lost earnings: $1,200 (estimated)
-   Total refund to plan: $36,200
+   Minimum refund to plan: $36,200
    ```
+   Because a fiduciary approved the payment to his own family's company, ERISA counsel should decide whether the full $50,000 must be restored.
 
 2. **Excise Tax:**
-   - 15% of "amount involved" for each year
-   - Amount involved = $50,000 (full rent, not just excess)
-   - Year 1 excise tax: $7,500
-   - File Form 5330
+   - 15% of the "amount involved" for each year in the taxable period; 100% if not corrected in time
+   - For *services* covered by IRC 4975(d)(2), IRC 4975(f)(4) limits the amount involved to the excess compensation. If office space gets the same treatment (a question for a tax adviser): $35,000 × 15% = $5,250
+   - Otherwise, or if the exemption is unavailable because of self-dealing, the full rent may be the amount involved: $50,000 × 15% = $7,500. Get tax advice before filing
+   - The disqualified person (not the plan) files Form 5330 and pays the tax
 
 3. **Report on Schedule G:**
    - Part III: Nonexempt Transactions
    - Include all details
 
 4. **Future Rent:**
-   - Establish fair market rent through appraisal
-   - Document necessity of space
-   - Create proper lease agreement
+   - The safest course is for the sponsor to stop charging the plan for space
+   - Otherwise, an independent fiduciary should decide on necessity and market rent, with a written lease
 
 ### Audit Documentation
 
@@ -913,10 +972,11 @@ Finding: Prohibited Transaction - Office Space Rental
 Condition: Plan paid $50,000 rent to Smith Properties LLC,
 a company owned by the plan sponsor's owners.
 
-Criteria: ERISA Section 406(a)(1)(C) prohibits furnishing of
-goods/services between plan and party-in-interest unless
-exemption applies. ERISA 408(c)(2) permits office space rental
-at reasonable compensation.
+Criteria: ERISA Section 406(a)(1)(A) prohibits leasing between a
+plan and a party-in-interest unless an exemption applies. ERISA
+408(b)(2) permits necessary office space at no more than
+reasonable compensation, but does not exempt self-dealing under
+Section 406(b).
 
 Cause: Lack of understanding of prohibited transaction rules;
 no independent review of related party transactions.
@@ -925,9 +985,9 @@ Effect: Prohibited transaction; 15% excise tax; correction
 required; Schedule G disclosure.
 
 Recommendation:
-1. Refund excess rent ($35,000) plus earnings to plan
+1. Refund at least the excess rent ($35,000) plus earnings
 2. File Form 5330 and pay excise tax
-3. Obtain appraisal for future rent
+3. Stop the arrangement or have an independent fiduciary review it
 4. Implement related party transaction review procedures
 ```
 
@@ -946,10 +1006,11 @@ Recommendation:
 ### Background
 
 **Plan:** Startup Tech 401(k) Plan
-**Participants:** 145 (current), 85 (at BOY)
+**Participants (with account balances):** 85 at beginning of prior year, 128 at beginning of current year, 145 at current year-end
 **Plan Year:** December 31, 20XX (first audit year)
 **Plan Established:** January 1, 20XX-2 (two years ago)
-**Prior Years:** Never audited (small plan exemption)
+**Prior Years:** Never audited (filed as a small plan and met the audit waiver conditions)
+**Why an audit now:** 128 at the beginning of the year is above 120, so the plan can no longer file as small
 
 ### Unique Challenges
 
@@ -958,7 +1019,7 @@ Recommendation:
 - No predecessor auditor workpapers
 
 **2. Rapid Growth:**
-- 85 participants at BOY → 145 at EOY
+- 85 participants at prior-year BOY → 128 at current-year BOY → 145 at EOY
 - Crossed 100-participant threshold during prior year
 
 **3. Opening Balance Verification:**
@@ -995,7 +1056,7 @@ Testing of 20XX-1 contributions revealed:
 - One participant was excluded from plan for 3 months after becoming eligible
 - Missed deferrals: $2,400
 - Missed match: $1,200
-- Total: $3,600
+- Total missed: $3,600
 
 **2. Vesting Calculation Error**
 
@@ -1008,13 +1069,15 @@ Three terminated participants in prior year:
 **Contribution Error:**
 ```
 Corrective Contribution:
-- Missed deferrals: $2,400
-- Missed match: $1,200
-- Lost earnings (2 years): $420
-- Total corrective contribution: $4,020
+- QNEC for missed deferrals: 50% × $2,400 = $1,200
+- Missed match, on the full missed deferral: $1,200
+- Lost earnings (2 years, estimated): $280
+- Total corrective contribution: $2,680
 
 Correction Method: Self-Correction Program (SCP)
 ```
+
+The employer replaces the lost *opportunity* to defer, so the QNEC is 50% of the missed deferral, not all of it. It can be 25% or 0% if an EPCRS safe harbor and its notice rules are met ([Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf)).
 
 **Vesting Error:**
 ```
@@ -1172,6 +1235,7 @@ For the acquired plan's pre-merger period:
 - Obtain financial statements or trial balance from Target Plan
 - Understand Target Plan provisions
 - Identify any known issues
+- Confirm the Target Plan files its own **final** Form 5500 for its short final plan year, with its own audit if it is a large plan
 
 **2. Merger Date Testing (October 1)**
 
@@ -1237,7 +1301,8 @@ One participant loan from Target Plan was in default at merger:
 Participant: Chris Wilson
 Loan balance at merger: $8,500
 Last payment: April 15, 20XX
-Days since payment: 168 days (past cure period)
+Days since payment: 169 days (cure period for a
+  payment missed in Q2 ended September 30)
 
 ISSUE: Loan should have been treated as deemed distribution
        prior to merger
@@ -1314,7 +1379,7 @@ Self-directed brokerage accounts (SDBAs) create unique audit challenges:
 
 | Item | Brokerage Statements | Plan Records | Variance |
 |------|---------------------|--------------|----------|
-| Beginning balance | $11,247,893 | $11,247,893 | $0 |
+| Beginning balance | $9,247,893 | $9,247,893 | $0 |
 | Contributions | $1,856,000 | $1,856,000 | $0 |
 | Distributions | ($723,000) | ($723,000) | $0 |
 | Investment income | $412,500 | $412,500 | $0 |
@@ -1339,9 +1404,9 @@ Reviewed holdings for prohibited investments:
 | Investment | Concern | Finding |
 |------------|---------|---------|
 | Employer stock | Allowed if plan permits | Verified - not held in SDBAs |
-| Collectibles | Prohibited | None found |
-| Life insurance | Prohibited (generally) | None found |
-| S-Corp stock | Not prohibited | Found in 2 accounts |
+| Collectibles | Treated as a taxable distribution when bought in a self-directed account (IRC 408(m)) | None found |
+| Life insurance | Allowed only within incidental-benefit limits and if the plan permits | None found |
+| S-Corp stock | Not prohibited, but the plan's share of S corporation income is generally unrelated business taxable income (Form 990-T) | Found in 2 accounts |
 | Real estate | Not prohibited but complex | None found |
 | Cryptocurrency | Complex; emerging issue | See below |
 
@@ -1355,16 +1420,21 @@ Holdings: Bitcoin ($15,000), Ethereum ($8,000)
 Total crypto: $23,000
 
 ISSUES:
-1. DOL has issued warnings about crypto in 401(k)s
+1. DOL position has changed (see below)
 2. Valuation complexity
 3. Plan document may not address
 
 ANALYSIS:
 - Plan document silent on cryptocurrency
 - Brokerage allows crypto trading
-- DOL Compliance Assistance Release 2022-01
-  expresses concern but doesn't prohibit
+- DOL Compliance Assistance Release 2022-01, which
+  urged "extreme care," was rescinded May 28, 2025
+  by Release 2025-01
+- DOL is now neutral; ordinary fiduciary prudence
+  and loyalty still apply
 ```
+
+Source: [DOL Compliance Assistance Releases](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases). A DOL rule on selecting *designated* investment alternatives, including alternative assets, takes effect February 16, 2027 ([91 FR 81280](https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25049.pdf)).
 
 ### Valuation Considerations
 
@@ -1374,7 +1444,7 @@ ANALYSIS:
 |----------------|--------------------| ------|
 | Publicly traded stocks | Quoted prices | Level 1 |
 | Bonds | Matrix pricing | Level 2 |
-| Options | Pricing models | Level 2/3 |
+| Options | Quoted prices if exchange-traded; otherwise pricing models | Level 1, 2 or 3 |
 | Cryptocurrency | Exchange prices | Level 1* |
 
 *Crypto pricing on exchanges may qualify as Level 1 but with high volatility.
@@ -1395,7 +1465,7 @@ Procedures:
 
 Findings:
 - No exceptions in reconciliation
-- No prohibited investments (collectibles, insurance)
+- No collectibles or life insurance held
 - One participant holds cryptocurrency ($23,000)
 
 Conclusion:
@@ -1506,8 +1576,8 @@ CLASSIFICATION: MATERIAL WEAKNESS
 **Material Weakness – Required Communications:**
 
 1. **Written communication to management and those charged with governance**
-   - Must be communicated before report release
    - Must be in writing
+   - Best made by the report release date, and no later than 60 days after it (AU-C 265)
 
 2. **Content of communication:**
    - Definition of material weakness
@@ -1525,8 +1595,16 @@ RE: Material Weakness in Internal Control
 In planning and performing our audit of the financial
 statements of [Plan Name] for the year ended December 31,
 20XX, we considered the Plan's internal control over financial
-reporting as a basis for designing our audit procedures.
-We identified the following material weakness:
+reporting as a basis for designing our audit procedures, but
+not for the purpose of expressing an opinion on the
+effectiveness of the Plan's internal control. Accordingly, we
+do not express such an opinion.
+
+A material weakness is a deficiency, or combination of
+deficiencies, such that there is a reasonable possibility that a
+material misstatement will not be prevented, or detected and
+corrected, on a timely basis. We identified the following
+material weakness:
 
 MATERIAL WEAKNESS:
 
@@ -1597,7 +1675,7 @@ anyone other than these specified parties.
 **Participants:** 285
 **Plan Year:** December 31, 20XX
 **Audit Type:** Initially Limited Scope
-**Situation:** TPA changed mid-year; certification only available for partial year
+**Situation:** TPA and custodian changed mid-year; the certification in hand covers only part of the year
 
 ### Facts Discovered
 
@@ -1606,7 +1684,7 @@ The plan sponsor changed Third Party Administrators (TPAs) during the plan year:
 | Period | TPA | Certification Status |
 |--------|-----|---------------------|
 | January 1 – September 30 | ABC Retirement Services | Valid certification provided |
-| October 1 – December 31 | XYZ Benefits Administration | No certification available |
+| October 1 – December 31 | XYZ Benefits Administration | None received yet from the new custodian |
 
 **Reason for Change:** The sponsor switched TPAs due to service quality issues and better pricing from the new provider.
 
@@ -1620,33 +1698,30 @@ The plan sponsor changed Third Party Administrators (TPAs) during the plan year:
 
 **New TPA (XYZ Benefits Administration):**
 - Uses a different custodian (Regional Trust Company)
-- Regional Trust Company is willing to provide certification
-- However, they only have records from October 1 forward
-- Cannot certify the full plan year
+- Regional Trust Company only has records from October 1 forward
+- It can speak only to its own period, not the full plan year
+- It has not yet said whether it will certify that period
 - Investment information: $19,875,000 as of 12/31/XX
 
 ### Analysis
 
-**Question:** Can we perform a limited scope audit with two partial-year certifications?
+**Question:** Can the plan elect an ERISA section 103(a)(3)(C) audit with two partial-year certifications?
 
-**Answer:** No. ERISA Section 103(a)(3)(C) requires certification covering the **entire plan year**. Two partial certifications do not satisfy this requirement.
+**Answer:** Generally yes, if **each** institution that held assets during the year is qualified and certifies its own period, so that together the certifications cover the whole year. No single custodian needs to certify all 12 months. AICPA Employee Benefit Plan Audit Quality Center guidance tells administrators to obtain a certification from every trustee or custodian that held assets during the year, and lists having only one of the two as a common deficiency ([ERISA section 103(a)(3)(C) advisory](http://assets.ctfassets.net/rb9cdnjh59cm/1jVddJFGVj0IpXwxUyMath/9c366fa92fd72f79434d4b13cdd3e10e/erisa-section-103a3c-advisory.pdf); [common deficiencies](https://assets.ctfassets.net/rb9cdnjh59cm/5Gu1p0Oo4RGN9lCvhob2Jr/38f43bbd1f1329fc1bdbc9b5a663823d/common-deficiencies-in-erisa-section-103a3c-certifications.pdf)).
 
 **Options Available:**
 
-| Option | Description | Audit Impact |
-|--------|-------------|--------------|
-| **Option A** | Full scope audit for entire year | Test all investments for 12 months |
-| **Option B** | Hybrid approach | Limited scope for certified period; full scope for uncertified period |
-| **Option C** | Delay audit | Wait for combined certification (not possible with different custodians) |
+| Option | When it applies | Audit Impact |
+|--------|-----------------|--------------|
+| **Option A** | Regional Trust Company also provides a valid certification for October 1 – December 31 | 103(a)(3)(C) audit for the full year; reconcile the October 1 transfer |
+| **Option B** | Only one valid certification can be obtained | Rely on it for the certified information; audit the uncertified information in full ("hybrid") |
+| **Option C** | No valid certification, or management does not make the election | Full scope audit for the entire year |
 
-**Recommended Approach: Option B – Hybrid Audit**
+**First step: Option A.** Ask Regional Trust Company for a certification of its own period. It is the simplest and least costly answer.
 
-This is the most practical and cost-effective approach when:
-- One period has valid certification from a qualifying institution
-- The uncertified period is relatively short (3 months)
-- Testing the uncertified period is feasible
+**In this case** Regional Trust Company declined to certify, so the auditor moved to **Option B**. Year-end balances are therefore uncertified and must be fully audited.
 
-### Hybrid Audit Procedures
+### Hybrid Audit Procedures (Option B)
 
 **For Certified Period (January 1 – September 30):**
 
@@ -1684,8 +1759,8 @@ Confirmed all investment positions with Regional Trust Company as of 12/31/XX:
 
 | Investment Type | Quantity | Value per Statement | Confirmed |
 |-----------------|----------|---------------------|-----------|
-| Vanguard 500 Index | 45,678 shares | $8,234,567 | ✓ |
-| Bond Fund | 123,456 shares | $4,567,890 | ✓ |
+| S&P 500 Index Fund | 45,684.144 shares | $8,234,567 | ✓ |
+| Bond Fund | 123,456.486 shares | $4,567,890 | ✓ |
 | Target Date Funds | Various | $5,123,456 | ✓ |
 | Stable Value | N/A | $1,949,087 | ✓ |
 | **Total** | | **$19,875,000** | ✓ |
@@ -1696,7 +1771,7 @@ For each investment, verified fair value as of 12/31/XX:
 
 | Investment | Plan Value | Quoted Price/NAV | Source | Variance |
 |------------|------------|------------------|--------|----------|
-| Vanguard 500 | $8,234,567 | $180.25/share | Vanguard | $0 |
+| S&P 500 Index Fund | $8,234,567 | $180.25/share | Fund company | $0 |
 | Bond Fund | $4,567,890 | $37.00/share | Provider | $0 |
 | Target Funds | $5,123,456 | Various | Provider | $0 |
 | Stable Value | $1,949,087 | Contract value | Contract | $0 |
@@ -1719,54 +1794,57 @@ No special presentation is required in the financial statements. The statements 
 
 ### Audit Report – Modified for Hybrid Approach
 
+This is an educational outline that follows the structure of AU-C 703 (SAS 136). It is not AICPA text. Partial certification is unusual, so build the actual report from the AU-C 703 illustrations and consult your firm's technical resources.
+
 ```
               INDEPENDENT AUDITOR'S REPORT
 
 To the Plan Administrator and Plan Participants
 Regional Services 401(k) Plan
 
-Scope and Nature of the Audit
+Scope and Nature of the ERISA Section 103(a)(3)(C) Audit
 
-We have audited the financial statements of the Regional Services
-401(k) Plan (the "Plan"), which comprise the statements of net
-assets available for benefits as of December 31, 20XX and 20XX-1,
-and the related statements of changes in net assets available for
-benefits for the years then ended, and the related notes to the
-financial statements.
+[Identify the plan, the statements and the periods, and state that
+the audit was performed as permitted by ERISA section 103(a)(3)(C).]
 
-ERISA-Permitted Limited Scope Audit – Partial Year
+[State that management elected this type of audit after determining
+it is permissible, and that the audit did not extend to investment
+information for January 1, 20XX through September 30, 20XX that was
+certified as complete and accurate by First National Bank, a
+qualified institution, as described in Note X.]
 
-As permitted by 29 CFR 2520.103-8 of the Department of Labor's
-Rules and Regulations for Reporting and Disclosure under ERISA,
-and as elected by the plan administrator, we were instructed not
-to perform, and we did not perform, any auditing procedures with
-respect to the certified investment information for the period
-January 1, 20XX through September 30, 20XX, which was certified
-by First National Bank, the custodian of the Plan during that
-period. We were informed that the custodian is a bank regulated
-by a federal agency and that the certification required by
-29 CFR 2520.103-8 has been received for this period.
+[State that investment information for October 1, 20XX through
+December 31, 20XX, including investments held at December 31, 20XX,
+was not certified and was subject to the auditor's procedures.]
 
-Full Scope Audit Procedures – Partial Year
+Opinion
 
-Due to a change in plan service providers during the year, no
-certification meeting the requirements of 29 CFR 2520.103-8 was
-available for the period October 1, 20XX through December 31, 20XX.
-Accordingly, we performed full scope auditing procedures with
-respect to the investment information for this period, including
-confirming investments held with the custodian and verifying fair
-values as of December 31, 20XX.
+In our opinion, based on our audit and the procedures described in
+the Auditor's Responsibilities section:
 
-[Standard sections continue...]
+- the amounts and disclosures in the financial statements, other than
+  those agreed to or derived from the certified investment
+  information, are presented fairly, in all material respects, in
+  accordance with U.S. GAAP.
 
-Emphasis of Matter – Change in Service Providers
+- the information in the financial statements related to assets held
+  by and certified to by a qualified institution agrees to, or is
+  derived from, in all material respects, the information prepared
+  and certified by that institution.
 
-As discussed in Note X to the financial statements, the Plan
-changed its third-party administrator and custodian effective
-October 1, 20XX. Our opinion is not modified with respect to
-this matter.
+Basis for Opinion
+[Standard section]
 
-[Opinion section – unmodified opinion appropriate if no exceptions]
+Emphasis of Matter - Change in Service Providers (optional)
+
+As discussed in Note X, the Plan changed its third-party
+administrator and custodian effective October 1, 20XX. Our opinion
+is not modified with respect to this matter.
+
+[Responsibilities of Management; Auditor's Responsibilities]
+
+Other Matter - Supplemental Schedules Required by ERISA
+[Two-part opinion on the schedules]
 ```
 
 ### Note Disclosure
@@ -1781,12 +1859,14 @@ First National Bank to Regional Trust Company.
 
 Total assets transferred on October 1, 20XX: $18,450,000
 
-Due to the mid-year service provider change, the independent
-auditor performed limited scope audit procedures for the period
-January 1 through September 30, 20XX, relying on the certification
-provided by First National Bank, and full scope audit procedures
-for the period October 1 through December 31, 20XX.
+First National Bank certified the completeness and accuracy of the
+following investment information for the period January 1 through
+September 30, 20XX: [list]. Management did not obtain a
+certification of investment information for the period October 1
+through December 31, 20XX.
 ```
+
+The note describes the plan and the certified information. It should not describe the auditor's procedures; that belongs in the report.
 
 ### Audit Documentation
 
@@ -1797,18 +1877,18 @@ Situation: The Plan changed third-party administrators and
 custodians effective October 1, 20XX. The former custodian
 (First National Bank) provided a valid ERISA 103(a)(3)(C)
 certification for January 1 – September 30. The new custodian
-(Regional Trust Company) could not provide a certification
-covering the full plan year.
+(Regional Trust Company) was asked to certify October 1 -
+December 31 and declined.
 
 Resolution: Performed hybrid audit:
-- Limited scope procedures for January 1 – September 30 (9 months)
-  relying on First National Bank certification
+- ERISA section 103(a)(3)(C) election for January 1 – September 30
+  (9 months), using the First National Bank certification
 - Full scope investment procedures for October 1 – December 31
   (3 months) including existence confirmation and valuation testing
 
 Result: No exceptions noted. Investment balances properly
-reconciled between custodians. Report includes Emphasis of
-Matter paragraph regarding service provider change.
+reconciled between custodians. Two-part opinion issued, with an
+optional Emphasis of Matter regarding the provider change.
 
 Additional Testing Performed:
 - Confirmed $18,450,000 transfer between custodians
@@ -1819,12 +1899,12 @@ Additional Testing Performed:
 
 ### Key Takeaways
 
-- Two partial-year certifications do NOT satisfy ERISA 103(a)(3)(C)
-- Hybrid approach allows limited scope for certified period
-- Full investment testing required for uncertified period
-- Report should include Emphasis of Matter for service provider change
+- After a custodian change, get a certification from **each** institution for the period it held the assets; together they can support a full-year 103(a)(3)(C) audit
+- If one period cannot be certified, that information must be fully audited
+- One certification covering part of the year is not enough by itself to exclude the rest
+- The report uses the two-part opinion, not a disclaimer; an Emphasis of Matter is optional
 - Document reconciliation of assets transferred between custodians
-- Financial statement notes should disclose the situation
+- Financial statement notes should identify the certified information
 
 ---
 
@@ -1835,7 +1915,7 @@ Additional Testing Performed:
 **Plan:** Professional Services 401(k) Plan
 **Participants:** 175
 **Plan Year:** December 31, 20XX
-**Plan Document Type:** Volume Submitter / Pre-approved Plan
+**Plan Document Type:** Pre-approved Plan (formerly called "volume submitter" or "prototype")
 **Situation:** Adoption agreement amended during year; no new Determination Letter obtained
 
 ### Facts Discovered
@@ -1844,8 +1924,8 @@ During review of plan documents, you discover:
 
 **Original Plan:**
 - Established: January 1, 20XX-5
-- Last IRS Determination Letter: March 15, 20XX-4
-- Document Type: Volume Submitter (pre-approved)
+- IRS opinion letter (issued to the document provider): March 15, 20XX-4
+- Document Type: Pre-approved (volume submitter)
 
 **Amendment:**
 - Amendment Date: July 1, 20XX
@@ -1893,8 +1973,8 @@ All other provisions of the Plan remain unchanged.
 |-----------|-------------------------------|
 | Discretionary amendment to pre-approved plan | Generally NO |
 | Changing to a different pre-approved plan | Generally NO |
-| Significant customization outside plan boundaries | YES |
-| Individually designed plan amendments | Recommended |
+| Significant customization outside plan boundaries | Reliance on the opinion letter may be lost; an application may be needed to restore it |
+| Individually designed plan amendments | Usually not available. Since 2017 the IRS generally accepts individually designed plan applications only for initial qualification, plan termination and [limited other cases](https://www.irs.gov/retirement-plans/determination-letters-for-individually-designed-retirement-plans-faqs) |
 | Response to IRS examination | Depends on findings |
 
 **Evaluating This Amendment:**
@@ -1908,10 +1988,10 @@ All other provisions of the Plan remain unchanged.
 
 **Key Points:**
 
-1. **Pre-approved plans** (prototype and volume submitter) receive Opinion Letters or Advisory Letters that cover the plan document
+1. **Pre-approved plans** (older terms: prototype and volume submitter) receive Opinion Letters (some older plans: Advisory Letters), issued to the document provider, that cover the plan document
 2. **Adopting employers** may rely on the plan's Opinion/Advisory Letter
 3. **Discretionary amendments** using options already in the pre-approved document do not require a new Determination Letter
-4. **Significant modifications** outside the plan's pre-approved language may require individual Determination Letter
+4. **Significant modifications** outside the plan's pre-approved language may turn it into an individually designed plan. A Determination Letter is never legally required for qualification; it gives assurance
 
 ### Auditor's Evaluation
 
@@ -1946,7 +2026,7 @@ Even without a new Determination Letter, verify:
 | Item | Procedure | Result |
 |------|-----------|--------|
 | Amendment properly adopted | Review board resolution | ✓ Approved 6/15/XX |
-| Amendment within plan authority | Compare to Volume Submitter | ✓ Options permitted |
+| Amendment within plan authority | Compare to pre-approved plan document | ✓ Options permitted |
 | Effective date reasonable | Check for anti-cutback issues | ✓ Prospective only |
 | Participant notice provided | Review SMM distribution | ✓ Sent 6/20/XX |
 | Vesting change properly handled | Check 411(d)(6) compliance | ✓ See below |
@@ -1964,13 +2044,18 @@ violate anti-cutback rules?
 Analysis:
 - New schedule (3-year cliff) is MORE generous than old
   (6-year graded) for most participants
-- However, some participants may have higher vesting under
-  old schedule (e.g., 4 years of service = 60% under graded,
-  0% under cliff)
+- However, some participants have higher vesting under the
+  old schedule (2 years of service = 20% under graded,
+  0% under cliff). At 3 or more years the cliff is higher
 
-Requirement: Participants must receive the GREATER of:
-- Vesting under old schedule (for pre-amendment service)
-- Vesting under new schedule
+Requirement:
+- No one's vested percentage may be reduced
+  (IRC 411(a)(10)(A))
+- Balances earned before the amendment keep the GREATER of
+  the old or new schedule as service continues
+- Participants with 3 or more years of service must be able to
+  elect the old schedule (IRC 411(a)(10)(B)); not needed if
+  the new schedule is never less favorable to them
 
 Documentation Check:
 - Amendment states new schedule is prospective
@@ -1978,7 +2063,7 @@ Documentation Check:
 - Tested 10 participants with 1-5 years of service:
   All show higher of two schedules applied
 
-RESULT: 411(d)(6) properly applied ✓
+RESULT: 411(a)(10) and 411(d)(6) properly applied ✓
 ```
 
 ### Resolution
@@ -1988,7 +2073,7 @@ RESULT: 411(d)(6) properly applied ✓
 Based on our analysis:
 
 1. Both amendments are discretionary changes using pre-approved plan options
-2. The Volume Submitter Opinion Letter remains valid
+2. The pre-approved plan's Opinion Letter remains valid
 3. No individual Determination Letter is required
 4. No financial statement disclosure is necessary regarding the lack of Determination Letter
 
@@ -2006,8 +2091,9 @@ We represent that:
     IRC Section 501(a).
 
 (b) The Plan is operated in accordance with a pre-approved
-    volume submitter plan document for which a favorable
-    IRS Opinion Letter has been issued to the plan sponsor.
+    plan document for which a favorable IRS Opinion Letter
+    has been issued to the document provider, and the Plan
+    may rely on that letter.
 
 (c) Amendment 2020-1, effective July 1, 20XX, was adopted
     pursuant to discretionary provisions within the pre-approved
@@ -2027,15 +2113,15 @@ We represent that:
 
 ### When WOULD a Determination Letter Be Required?
 
-For comparison, here are amendments that WOULD require action:
+A Determination Letter is not legally required for a plan to be qualified. For comparison, these changes generally end reliance on the existing opinion letter and call for advice on whether an application is available:
 
 | Amendment Type | Determination Letter? | Alternative |
 |----------------|----------------------|-------------|
-| Change plan type (e.g., add cash balance) | YES | Or adopt new pre-approved document |
-| Add ESOP features | YES | Specialized plan |
-| Significant customization of provisions | YES | Individual DL application |
+| Change plan type (e.g., add cash balance) | Consider | Or adopt new pre-approved document |
+| Add ESOP features | Consider | Specialized plan |
+| Significant customization of provisions | Consider | Keep to pre-approved options |
 | Correct qualification failure | DEPENDS | May use VCP instead |
-| Convert from pre-approved to individually designed | YES | Required for ongoing reliance |
+| Convert from pre-approved to individually designed | Consider | Check whether the IRS will accept an application (generally limited to initial qualification and termination) |
 
 ### Financial Statement Impact
 
@@ -2082,18 +2168,18 @@ Changes Made:
 2. Vesting schedule: 6-year graded → 3-year cliff
 
 Analysis:
-- Both changes are discretionary options within the Volume
-  Submitter pre-approved plan document
+- Both changes are discretionary options within the
+  pre-approved plan document
 - Changes do not require modification of language beyond
   standard adoption agreement elections
-- Volume Submitter Opinion Letter remains valid
+- Pre-approved plan Opinion Letter remains valid
 - Individual IRS Determination Letter is NOT required
 
 Anti-Cutback Compliance:
 - Tested 10 participants with 1-5 years of service
 - All participant accounts reflect greater of prior or
   new vesting percentage
-- IRC 411(d)(6) requirements satisfied
+- IRC 411(a)(10) and 411(d)(6) requirements satisfied
 
 Participant Notification:
 - SMM distributed June 20, 20XX (verified)
@@ -2110,20 +2196,20 @@ Conclusion:
 ### Key Takeaways
 
 - Not all amendments require a new IRS Determination Letter
-- Pre-approved plan (Volume Submitter/Prototype) discretionary amendments generally do not require individual Determination Letters
+- Pre-approved plan (formerly Volume Submitter/Prototype) discretionary amendments generally do not require individual Determination Letters
 - Evaluate whether amendments fall within pre-approved plan options
-- Always check anti-cutback (411(d)(6)) compliance for vesting changes
+- Always check anti-cutback (411(d)(6)) and vesting-change (411(a)(10)) compliance for vesting changes
 - Obtain management representations regarding plan qualification
 - Document your analysis of whether Determination Letter is needed
 - Standard plan amendment disclosures in notes are still required
 
 ### When to Recommend a Determination Letter
 
-Advise clients to seek a Determination Letter when:
+Discuss with ERISA counsel whether a Determination Letter is available and worthwhile when:
 
 1. Converting from pre-approved to individually designed plan
 2. Making significant modifications outside pre-approved options
-3. Plan has never had a Determination Letter
+3. An individually designed plan has never had a Determination Letter
 4. Concerns about plan qualification
 5. Major corporate transactions (merger, acquisition, spin-off)
 6. In connection with plan termination
@@ -2152,6 +2238,7 @@ Advise clients to seek a Determination Letter when:
 |---------|------|---------|
 | 1.0 | 2024 | Initial release with 12 case studies |
 | 1.1 | 2025 | Added Case Study 13 (Mid-Year TPA Change with Partial Certification) and Case Study 14 (Amended Adoption Agreement Without Determination Letter) |
+| 1.2 | December 2026 | Corrected Case Studies 1-8, 10-14, including the ADP refund example, RMD ages and excise tax, loan corrections, QNEC amount, partial-year certification answer and the SAS 136 report structure |
 
 ---
 

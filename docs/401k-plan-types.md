@@ -44,7 +44,7 @@ Compares average deferral rates between HCEs and NHCEs:
 | If NHCE Average Is: | HCE Maximum Is: |
 |---------------------|-----------------|
 | 0% - 2% | NHCE rate × 2 |
-| 2% - 8% | NHCE rate + 2% |
+| 2% - 8% | NHCE rate + 2 percentage points |
 | Over 8% | NHCE rate × 1.25 |
 
 #### ACP Test (Actual Contribution Percentage)
@@ -52,8 +52,8 @@ Same structure as ADP but for matching and after-tax contributions.
 
 #### Top-Heavy Test
 Plan is top-heavy if key employees have more than 60% of plan assets. If top-heavy:
-- Minimum 3% contribution required for NHCEs
-- Accelerated vesting required
+- Minimum employer contribution for non-key employees: 3% of pay, or the highest rate any key employee received if lower
+- Vesting at least as fast as 3-year cliff or 6-year graded (already the general rule for employer contributions)
 
 ### Advantages
 
@@ -119,15 +119,16 @@ Employee Defers   →   Employer Matches
    - All safe harbor contributions immediately vested
    - Cannot impose vesting schedule
 
-2. **Annual Notice**
+2. **Annual Notice** (match-based safe harbors)
    - Provide 30-90 days before plan year
+   - Generally not required for nonelective safe harbor plans (SECURE Act Section 103)
    - Explain safe harbor formula
    - Include enrollment information
 
 3. **Cannot Be Amended Mid-Year** (generally)
    - Must maintain for full plan year
-   - Limited exceptions for financial hardship
-   - Can add but not reduce mid-year
+   - Can reduce or suspend mid-year only if the employer is operating at an economic loss or the notice reserved that right, with 30 days' advance notice and ADP/ACP testing for the year
+   - A 3% nonelective safe harbor can be added up to 30 days before year-end, or a 4% one later
 
 4. **No Last-Day Requirement Allowed**
    - All eligible employees get contribution
@@ -137,13 +138,13 @@ Employee Defers   →   Employer Matches
 
 Safe harbor plans are exempt from:
 - ADP test
-- ACP test (if match is safe harbor)
-- Top-heavy minimum contribution (in most cases)
+- ACP test (if match stays within safe harbor limits)
+- Top-heavy minimum contribution (only if the plan receives nothing beyond deferrals and safe harbor contributions; adding profit sharing can end this)
 
 Still subject to:
 - Coverage test (410(b))
-- Compensation limit ($345,000 in 2024)
-- Annual additions limit ($69,000 in 2024)
+- Compensation limit ($360,000 in 2026; $375,000 in 2027)
+- Annual additions limit ($72,000 in 2026; $75,000 in 2027)
 
 ### Advantages
 
@@ -156,7 +157,7 @@ Still subject to:
 ### Disadvantages
 
 ❌ Mandatory employer contributions
-❌ Must provide annual notice
+❌ Must provide annual notice (match-based designs)
 ❌ Limited flexibility to change mid-year
 ❌ Higher employer costs than traditional plan
 
@@ -177,22 +178,22 @@ SIMPLE (Savings Incentive Match Plan for Employees) 401(k) is a simplified plan 
 
 ### Eligibility to Sponsor
 
-- Employer must have 100 or fewer employees
-- Employees who earned $5,000+ in prior year
-- Cannot maintain another employer-sponsored retirement plan
+- Employer must have 100 or fewer employees who earned $5,000+ in the prior year
+- Employees covered by the SIMPLE 401(k) cannot be covered by another plan of the employer
 - 2-year grace period if employee count exceeds 100
 
 ### Contribution Structure
 
 #### Employee Deferrals
-- Lower limits than regular 401(k): $16,000 (2024)
-- Catch-up limit: $3,500 (50+)
+- Lower limits than regular 401(k): $17,000 (2026); $17,500 (2027)
+- Catch-up limit (50+): $4,000 (2026 and 2027); ages 60-63: $5,250
+- Higher limits apply to certain small employers ($18,100 deferral in 2026; $19,100 in 2027)
 - Immediately 100% vested
 
 #### Required Employer Contribution (Choose One)
 1. **Matching Contribution**
    - Dollar-for-dollar match up to 3% of compensation
-   - May reduce to 1% for 2 of any 5 years
+   - Cannot be reduced to 1%. That option exists only for SIMPLE **IRA** plans
 
 2. **Non-Elective Contribution**
    - 2% of compensation for all eligible employees
@@ -202,7 +203,7 @@ SIMPLE (Savings Incentive Match Plan for Employees) 401(k) is a simplified plan 
 
 - **No Nondiscrimination Testing**: Automatically satisfies ADP/ACP
 - **Immediate Vesting**: All contributions 100% vested
-- **Simplified Administration**: Fewer reporting requirements
+- **Simplified Administration**: No ADP/ACP or top-heavy testing, but Form 5500 filing still applies
 - **Annual Notice Required**: Similar to Safe Harbor
 
 ### Advantages
@@ -217,9 +218,11 @@ SIMPLE (Savings Incentive Match Plan for Employees) 401(k) is a simplified plan 
 
 ❌ Lower contribution limits
 ❌ Only for employers with ≤100 employees
-❌ Cannot have other retirement plans
+❌ Covered employees cannot have another plan of the employer
 ❌ Mandatory employer contributions
-❌ Higher penalty for early withdrawal (25% first 2 years)
+❌ Still a qualified plan with a plan document and Form 5500
+
+*The 25% early-withdrawal tax in the first two years applies to SIMPLE IRAs, not to SIMPLE 401(k) plans, which use the normal 10% rule. See [IRS: SIMPLE 401(k)](https://www.irs.gov/retirement-plans/choosing-a-retirement-plan-simple-401k-plan).*
 
 ### Best For
 
@@ -241,35 +244,41 @@ Also called Individual 401(k) or Self-Employed 401(k), this plan is designed for
 - Self-employed individuals
 - Small business owners with no employees
 - Spouse can participate if employed by business
-- Cannot have non-spouse employees (certain exceptions)
+- Cannot have non-spouse employees who are eligible. Long-term part-time employees (500+ hours in 2 consecutive years) can become eligible, so watch part-time help
 
 ### Contribution Structure
 
 #### As Employee
-- Defer up to $23,000 (2024)
-- Plus $7,500 catch-up if 50+
-- Same as regular 401(k) limits
+- Defer up to $24,500 (2026) or $25,500 (2027)
+- Plus catch-up if 50+: $8,000 (2026), $8,500 (2027)
+- Or, if ages 60-63: $11,250 (2026), $11,750 (2027)
+- One limit per person across **all** employers' plans, including a day job's 401(k)
 
 #### As Employer
-- Up to 25% of net self-employment income
-- For sole proprietors: 25% of (net SE income - ½ SE tax)
-- Subject to annual additions limit ($69,000)
+- Corporation: up to 25% of W-2 compensation
+- Sole proprietor or partner: up to **20%** of (net SE income - ½ SE tax). This equals 25% of compensation after subtracting the contribution itself
+- Subject to annual additions limit ($72,000 in 2026; $75,000 in 2027)
 
 #### Maximum Total
-- $69,000 ($76,500 with catch-up) for 2024
+- 2026: $72,000 ($80,000 with 50+ catch-up; $83,250 at ages 60-63)
+- 2027: $75,000 ($83,500 with 50+ catch-up; $86,750 at ages 60-63)
 - Limited by earned income
 
 ### Calculation for Self-Employed
+
+Sole proprietor under age 50, 2026, no other wages:
 
 ```
 Net Self-Employment Income              $150,000
 Less: 1/2 Self-Employment Tax           ($10,597)
 Adjusted Net SE Income                  $139,403
 
-Employer Contribution (25%)             $34,851
-Employee Deferral                       $23,000
-Total Contribution                      $57,851
+Employer Contribution (20%)             $27,881
+Employee Deferral                       $24,500
+Total Contribution                      $52,381
 ```
+
+Half of SE tax = $150,000 × 92.35% × 15.3% ÷ 2 = $10,597 (income is below the 2026 Social Security wage base of $184,500). Using a flat 25% here would overstate the employer contribution by about $6,970 and create an excess contribution. See the worksheets in [IRS Publication 560](https://www.irs.gov/publications/p560).
 
 ### Features
 
@@ -280,12 +289,14 @@ Total Contribution                      $57,851
 
 ### Filing Requirements
 
-- **Under $250,000**: No Form 5500 required
-- **$250,000+**: Form 5500-EZ required annually
+- **$250,000 or less** in total assets at year-end, across all of the owner's one-participant plans: no annual return required
+- **Over $250,000**: Form 5500-EZ required annually
+- **Final year**: Form 5500-EZ required when the plan is terminated and paid out, whatever the balance
+- Late filers can use the [IRS penalty relief program](https://www.irs.gov/retirement-plans/penalty-relief-program-for-form-5500-ez-late-filers)
 
 ### Advantages
 
-✅ Highest possible contribution for self-employed
+✅ High contribution limits for the self-employed at a given income
 ✅ Both employee and employer contributions
 ✅ Roth option available
 ✅ Loan feature available
@@ -319,12 +330,12 @@ Not a separate plan type, but a feature that can be added to any 401(k) plan all
 - **Contributions**: Made with after-tax dollars (no current deduction)
 - **Growth**: Accumulates tax-free
 - **Distributions**: Tax-free if qualified
-- **Limits**: Same total limit as pre-tax ($23,000 in 2024)
+- **Limits**: One combined limit with pre-tax deferrals ($24,500 in 2026; $25,500 in 2027)
 
 ### Qualified Distribution Requirements
 
 To receive tax-free distribution:
-1. Account must be open 5+ years, AND
+1. At least 5 tax years since the first Roth contribution to that plan, AND
 2. Distribution is due to:
    - Attaining age 59½
    - Death
@@ -337,14 +348,14 @@ To receive tax-free distribution:
 | Contribution Tax | Pre-tax | After-tax |
 | Growth | Tax-deferred | Tax-free |
 | Qualified Withdrawal | Taxable | Tax-free |
-| RMDs | Required at 73 | Not required (SECURE 2.0) |
+| RMDs during owner's life | Required from age 73 (75 if born 1960 or later); may be delayed while working unless a more-than-5% owner | Not required, 2024 and later (SECURE 2.0) |
 | Best if | Tax bracket lower in retirement | Tax bracket same/higher |
 
 ### SECURE 2.0 Changes
 
-- **Roth Employer Contributions**: Now permitted (taxable when made)
+- **Roth Employer Contributions**: Now permitted if the plan allows (taxable when made; must be fully vested)
 - **No RMDs**: Roth 401(k) no longer subject to lifetime RMDs
-- **Catch-Up Contributions**: HCEs must make catch-ups as Roth (2026+)
+- **Catch-Up Contributions**: From 2026, catch-ups must be Roth for participants whose **prior-year FICA wages** (W-2 Box 3) from the employer were more than the threshold: $150,000 of 2025 wages for 2026, $155,000 of 2026 wages for 2027. This is not the HCE test. If the plan has no Roth feature, these participants cannot make catch-ups ([final regulations](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm))
 
 ### Advantages
 
@@ -397,14 +408,14 @@ Automatic enrollment plans enroll eligible employees automatically at a default 
 ### Required Features
 
 #### Default Deferral Rate
-- Usually 3-6% (higher for QACA)
-- SECURE 2.0 requires 3-10% for new plans (2025+)
+- Often 3-6%; a QACA must start at 3% or more
+- SECURE 2.0 requires 3-10% for plans established on or after December 29, 2022 (plan years beginning after 2024)
 
 #### Default Investment (QDIA)
 - Qualified Default Investment Alternative
 - Target-date funds most common
 - Balanced funds permitted
-- Stable value only for new participants
+- Capital preservation (stable value or money market) only for the first 120 days of participation
 
 #### Notice Requirements
 - Before automatic enrollment begins
@@ -413,10 +424,13 @@ Automatic enrollment plans enroll eligible employees automatically at a default 
 
 ### SECURE 2.0 Changes (Effective 2025)
 
-New 401(k) plans must include:
+401(k) plans established **on or after December 29, 2022** must, for plan years beginning after December 31, 2024, include:
 - Automatic enrollment at 3-10% default rate
-- Automatic escalation to at least 10%
-- Exceptions for small employers, new businesses, church plans
+- Automatic escalation of 1 point a year to at least 10%, and not more than 15%
+- A permissible withdrawal right for unintended early deferrals
+- Exceptions: employers with 10 or fewer employees, employers in business less than 3 years, church and governmental plans, and SIMPLE 401(k) plans. Older plans are grandfathered, subject to merger and MEP rules
+
+[Final regulations (T.D. 10061)](https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a) generally apply to plan years beginning after December 31, 2027. Until then a reasonable, good-faith standard applies, but the requirement itself is already in effect.
 
 ### Advantages
 
@@ -443,16 +457,17 @@ QACA combines automatic enrollment with safe harbor contributions to provide tes
 ### Requirements
 
 1. **Automatic Enrollment**
-   - Minimum 3% default deferral (SECURE 2.0: up to 10%)
+   - Minimum 3% default deferral, no more than 10% in the first period
    - Automatic escalation: 1% per year to at least 6%
-   - Maximum 10% for auto-escalation (15% for SECURE 2.0)
+   - Maximum 15% after the first period (raised from 10% by the 2019 SECURE Act)
+   - A plan subject to the SECURE 2.0 mandate must also escalate to at least 10%
 
 2. **Safe Harbor Contribution** (Choose One)
    - Match: 100% on first 1%, 50% on next 5% (3.5% max)
    - Non-elective: 3% to all eligible employees
 
 3. **Notice**
-   - 30-90 days before plan year
+   - 30-90 days before plan year (safe harbor notice generally not required if the nonelective contribution is used, but automatic enrollment and QDIA notices still apply)
    - Explain automatic enrollment
    - Explain contribution formula
 
@@ -505,7 +520,8 @@ EACA provides a framework for automatic enrollment with a permissible withdrawal
 
 3. **Permissible Withdrawal**
    - Employees may withdraw automatic contributions
-   - Within 90 days of first automatic contribution
+   - Plan sets an election window of 30 to 90 days after the first automatic contribution
+   - Any match on withdrawn amounts is forfeited
    - No 10% penalty on withdrawal
    - Included in taxable income
 
@@ -543,7 +559,6 @@ A single plan sponsored by two or more unrelated employers, sharing administrati
 1. **Association MEP**
    - Sponsored by bona fide employer association
    - Members share common interest
-   - Pre-SECURE Act requirements
 
 2. **PEO MEP**
    - Sponsored by Professional Employer Organization
@@ -560,7 +575,8 @@ A single plan sponsored by two or more unrelated employers, sharing administrati
 - Single Form 5500
 - Single plan audit (if required)
 - Shared administrative costs
-- "One Bad Apple" rule (pre-SECURE Act concern)
+- "One Bad Apple" risk, with relief under IRC 413(e) if the plan has the required terms
+- See the [MEP/PEP Audit Guide](401k-mep-pep-audits.md)
 
 ---
 
@@ -583,8 +599,8 @@ Created by SECURE Act, Pooled Employer Plans (PEPs) allow unrelated employers to
    - Open to any employer
 
 3. **Individual Employer Protection**
-   - "One Bad Apple" rule eliminated
-   - Non-compliant employer doesn't disqualify plan
+   - "One Bad Apple" relief under IRC 413(e), if the plan has the required terms
+   - A non-compliant employer then doesn't disqualify the plan for others
    - Separate employer responsibility
 
 ### PPP Responsibilities
@@ -597,7 +613,7 @@ Created by SECURE Act, Pooled Employer Plans (PEPs) allow unrelated employers to
 
 ### Employer Responsibilities
 
-- Select PPP
+- Prudently select **and monitor** the PPP and any other named fiduciary (this duty stays with the employer)
 - Provide participant data
 - Remit contributions
 - Maintain local fiduciary duties
@@ -628,19 +644,24 @@ Created by SECURE Act, Pooled Employer Plans (PEPs) allow unrelated employers to
 
 ## Comparison Chart
 
+*Dollar limits are for **2026** ([Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf)). For 2027 ([Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf)): deferral $25,500 (SIMPLE $17,500), catch-up $8,500 (SIMPLE $4,000), ages 60-63 $11,750 (SIMPLE $5,250), total additions $75,000.*
+
 | Feature | Traditional | Safe Harbor | SIMPLE | Solo | QACA |
 |---------|------------|-------------|--------|------|------|
-| **Max Employee Deferral** | $23,000 | $23,000 | $16,000 | $23,000 | $23,000 |
-| **Catch-Up (50+)** | $7,500 | $7,500 | $3,500 | $7,500 | $7,500 |
-| **Max Total Addition** | $69,000 | $69,000 | N/A | $69,000 | $69,000 |
-| **Testing Required** | Yes | No | No | No* | No |
+| **Max Employee Deferral** | $24,500 | $24,500 | $17,000 | $24,500 | $24,500 |
+| **Catch-Up (50+)** | $8,000 | $8,000 | $4,000 | $8,000 | $8,000 |
+| **Catch-Up (60-63, if plan allows)** | $11,250 | $11,250 | $5,250 | $11,250 | $11,250 |
+| **Max Total Addition (excl. catch-up)** | $72,000 | $72,000 | Capped by formula | $72,000 | $72,000 |
+| **ADP/ACP Testing Required** | Yes | No | No | No* | No |
 | **Employer Contribution** | Optional | Required | Required | Optional | Required |
-| **Vesting Schedule** | Flexible | Immediate | Immediate | Immediate | 2-yr cliff |
-| **Auto-Enrollment** | Optional | Optional | Optional | N/A | Required |
+| **Vesting Schedule** | Flexible | Immediate (safe harbor money) | Immediate | Usually immediate | Up to 2-yr cliff |
+| **Auto-Enrollment** | Optional** | Optional** | Optional | Usually exempt | Required |
 | **Size Restriction** | None | None | ≤100 EE | No EE | None |
 | **Complexity** | High | Medium | Low | Low | Medium |
 
-*Solo 401(k) has no testing because there's only one participant (or couple)
+\*Solo 401(k) has no testing because there's only one participant (or couple)
+
+\*\*Required for most plans established on or after December 29, 2022 (see [exceptions](#secure-20-changes-effective-2025))
 
 ---
 
@@ -663,7 +684,7 @@ Created by SECURE Act, Pooled Employer Plans (PEPs) allow unrelated employers to
 
 4. **Is automatic enrollment desired?**
    - Yes → QACA or EACA
-   - No → Other options
+   - No → Other options, but check first whether automatic enrollment is **mandatory** for your plan (most plans established on or after December 29, 2022)
 
 5. **Is testing administration acceptable?**
    - Yes → Traditional
@@ -681,7 +702,8 @@ Created by SECURE Act, Pooled Employer Plans (PEPs) allow unrelated employers to
 - [Contribution Rules & Limits](401k-contribution-rules.md)
 - [Compliance Testing](401k-compliance-testing.md)
 - [Safe Harbor Notice Requirements](401k-participant-communications.md)
+- [Limits Quick Reference](401k-limits-quick-reference.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

@@ -2,7 +2,9 @@
 
 ## Complete Guide to Evaluating Trustee/Custodian Certifications
 
-This comprehensive checklist provides detailed procedures for evaluating certifications under ERISA Section 103(a)(3)(C) and 29 CFR 2520.103-8. Proper evaluation of certifications is the most critical procedure in a limited scope audit.
+This comprehensive checklist provides detailed procedures for evaluating certifications under ERISA Section 103(a)(3)(C), 29 CFR 2520.103-8 and 29 CFR 2520.103-5. Evaluating the certification is a critical step in this type of audit.
+
+**Terminology:** "Limited scope audit" is the older name. Since SAS 136 (AU-C Section 703, periods ending on or after December 15, 2021) it is called an **ERISA Section 103(a)(3)(C) audit**. It is not treated as a scope limitation, and the auditor's report no longer ends in a disclaimer of opinion. This checklist keeps "limited scope" where readers still search for it.
 
 ---
 
@@ -25,26 +27,24 @@ This comprehensive checklist provides detailed procedures for evaluating certifi
 
 ### Legal Authority
 
-Under ERISA Section 103(a)(3)(C), a plan administrator may elect to have the annual audit exclude information:
-
-> "...prepared and certified by a bank or similar institution or by an insurance carrier which is regulated and supervised and subject to periodic examination by a State or Federal agency..."
+Under [ERISA Section 103(a)(3)(C)](https://www.govinfo.gov/link/uscode/29/1023?link-type=html), a plan administrator may elect to have the audit exclude investment information that has been prepared and certified by a bank or similar institution, or by an insurance carrier, that is regulated, supervised and periodically examined by a state or federal agency.
 
 ### DOL Regulations
 
-29 CFR 2520.103-8 provides detailed requirements:
-- Specifies who may certify
-- Specifies what must be certified
-- Specifies the form of certification
-- Establishes auditor responsibilities
+Two regulations work together:
+- [29 CFR 2520.103-8](https://www.law.cornell.edu/cfr/text/29/2520.103-8) permits the election and limits it to the certified information
+- [29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5) describes the information to be furnished (paragraph (c)) and the certification (paragraph (d)): in writing, signed by a person authorized to represent the institution, and certifying that the information is **both complete and accurate**
+
+The auditor's responsibilities come from the auditing standards (AU-C Section 703), not from these regulations. Plan management, not the auditor, must first determine that the election is permissible and that the certification is acceptable.
 
 ### Key Principle
 
-**The certification transfers responsibility for investment information from the auditor to the certifying institution.** However, the auditor must:
-- Verify the certification is valid
-- Verify the certifying institution qualifies
-- Verify the certification covers required information
-- Reconcile certified amounts to financial statements
-- Test any non-certified items fully
+**A valid certification lets the auditor omit most procedures on the certified investment information. It does not shift responsibility for the financial statements, which stays with plan management.** The auditor must still:
+- Evaluate management's assessment that the institution qualifies and the certification meets the regulation
+- Obtain and read the certification
+- Compare certified information to the financial statements and read the related disclosures
+- Audit any non-certified items fully
+- Audit contributions, distributions, participant data, loans and other non-investment areas in full
 
 ---
 
@@ -92,7 +92,6 @@ Under ERISA Section 103(a)(3)(C), a plan administrator may elect to have the ann
 | Licensed insurance company | ☐ Yes ☐ No | |
 | Regulated by state insurance department | ☐ Yes ☐ No | |
 | Subject to periodic examination | ☐ Yes ☐ No | |
-| Licensed in state where plan operates | ☐ Yes ☐ No | |
 
 ### Step 3: Document Qualifying Status
 
@@ -128,15 +127,15 @@ _______________________________________________________________
 | Recordkeepers | Same as above |
 | TPAs | Same as above |
 
-**Important:** Even if investments are held at a non-qualifying institution, if a qualifying bank or trust company serves as custodian and provides certification, the limited scope election may be available.
+**Important:** If a qualifying bank or trust company actually holds the assets as trustee or custodian and provides the certification, the election may be available even though a broker-dealer or recordkeeper services the plan. If an agent (such as a recordkeeper) signs for the institution, obtain evidence that it is authorized to represent the institution. See [DOL Information Letter 05-17-2002](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/05-17-2002).
 
 ---
 
 ## Certification Content Requirements
 
-### Required Information per 29 CFR 2520.103-8
+### Required Information per 29 CFR 2520.103-5
 
-The certification must cover the following information:
+Consider whether the certification covers the investment information that appears in the financial statements and schedules. Anything it does not cover must be audited in full:
 
 #### Investment Information Required
 
@@ -155,7 +154,8 @@ The certification must cover the following information:
 |-----------|-----------|
 | Information is complete | ☐ Yes ☐ No |
 | Information is accurate | ☐ Yes ☐ No |
-| Information prepared in accordance with GAAP | ☐ Yes ☐ No |
+
+*A statement that the information was "prepared in accordance with GAAP" is not part of the certification the regulation asks for, so its absence is not a defect. Management remains responsible for whether certified values are measured and disclosed in accordance with GAAP (for example, whether "current value" equals fair value at year-end).*
 
 ### Detailed Content Checklist
 
@@ -208,7 +208,6 @@ The certification must cover the following information:
 | **Specific date(s)** | ☐ Yes ☐ No | Year-end date clearly stated |
 | **Completeness statement** | ☐ Yes ☐ No | States information is complete |
 | **Accuracy statement** | ☐ Yes ☐ No | States information is accurate |
-| **GAAP statement** | ☐ Yes ☐ No | States prepared per GAAP |
 | **Authorized signature** | ☐ Yes ☐ No | Signed by authorized official |
 | **Signer's title** | ☐ Yes ☐ No | Title indicates authority |
 | **Certification date** | ☐ Yes ☐ No | Date of certification |
@@ -279,12 +278,19 @@ The certification must cover the following information:
 
 | Schedule H Line | Certification Amount | Schedule H Amount | Agrees? |
 |----------------|---------------------|-------------------|---------|
-| Line 1c(8) - Interest-bearing cash | $ | $ | ☐ |
-| Line 1c(9) - Investments | $ | $ | ☐ |
-| Line 2b(1) - Interest income | $ | $ | ☐ |
+| Line 1c(1) - Interest-bearing cash | $ | $ | ☐ |
+| Line 1c(9) - Common/collective trusts | $ | $ | ☐ |
+| Line 1c(13) - Registered investment companies (mutual funds) | $ | $ | ☐ |
+| Other line 1c investment lines, as applicable | $ | $ | ☐ |
+| Line 1c(8) - Participant loans (only if certified) | $ | $ | ☐ |
+| Line 2b(1) - Interest | $ | $ | ☐ |
 | Line 2b(2) - Dividends | $ | $ | ☐ |
 | Line 2b(3) - Rents | $ | $ | ☐ |
-| Line 2b(4) - Net gain/(loss) | $ | $ | ☐ |
+| Line 2b(4) - Net gain/(loss) on sale of assets | $ | $ | ☐ |
+| Line 2b(5) - Unrealized appreciation/(depreciation) | $ | $ | ☐ |
+| Lines 2b(6)-(10) - Net investment gain/(loss) from pooled vehicles and mutual funds | $ | $ | ☐ |
+
+*Confirm line numbers against the Schedule H for the plan year being audited ([Form 5500 page](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500)).*
 
 ### Step 4: Reconciliation Summary
 
@@ -314,7 +320,7 @@ ________________________________________________________________
 |-------|------------|
 | No completeness statement | Request amended certification |
 | No accuracy statement | Request amended certification |
-| No GAAP statement | Request amended certification |
+| Certifies only accuracy, or only completeness | Request amended certification; both are needed |
 | Missing investment categories | Request supplemental certification |
 
 ### Problem 2: Wrong Period Covered
@@ -322,7 +328,7 @@ ________________________________________________________________
 | Issue | Resolution |
 |-------|------------|
 | Covers wrong plan year | Obtain correct certification |
-| Covers partial year only | Full scope for uncovered period OR obtain supplemental certification |
+| Covers partial year only | Obtain a certification from each other institution that held assets during the year, for its own period; audit in full any period left uncertified ([Case Study 13](401k-case-studies.md#case-study-13-mid-year-tpa-change-with-partial-certification)) |
 | Fiscal year vs calendar year mismatch | Obtain certification for correct period |
 
 ### Problem 3: Unauthorized Signer
@@ -346,7 +352,7 @@ ________________________________________________________________
 |-------|------------|
 | Recordkeeper issued certification | Not valid - identify qualifying custodian |
 | Broker-dealer issued certification | Not valid - identify qualifying custodian |
-| No qualifying institution | Full scope audit required |
+| No qualifying institution | Audit of all investment information required (no 103(a)(3)(C) election) |
 
 ### Problem 6: Reconciliation Differences
 
@@ -463,6 +469,8 @@ Reviewed By: ______________________ Date: ______________________
 
 ## Sample Certification Letters
 
+*These are illustrations, not official DOL forms. The core of the regulation's own example is a one-sentence statement that the information furnished under 29 CFR 2520.103-5(c) is complete and accurate.*
+
 ### Sample 1: Complete Certification from Bank/Trust Company
 
 ```
@@ -480,7 +488,7 @@ Re: Certification for [Plan Name]
 Dear Plan Administrator:
 
 In our capacity as Trustee/Custodian for the [Plan Name], we hereby
-certify, in accordance with 29 CFR 2520.103-8, that the following
+certify, pursuant to 29 CFR 2520.103-5, that the following
 information concerning the above-referenced Plan for the year ended
 December 31, 20XX is complete and accurate as of the date of this
 certification:
@@ -498,10 +506,6 @@ certification:
    investments during the plan year;
 
 5. All purchases and sales of investments during the plan year.
-
-This information has been prepared in accordance with generally
-accepted accounting principles and is complete and accurate in all
-material respects.
 
 The attached schedules are an integral part of this certification:
 - Schedule of Assets (Held at End of Year)
@@ -559,9 +563,8 @@ Net Investment Income           $XXX,XXX
 Net Realized Gains/(Losses)     $XXX,XXX
 Net Unrealized Appreciation     $XXX,XXX
 
-The information set forth above has been prepared in accordance with
-generally accepted accounting principles and is complete and accurate
-in all material respects.
+The information set forth above is furnished pursuant to 29 CFR
+2520.103-5(c) and is complete and accurate.
 
 [Insurance Company Name] is regulated by the [State] Department of
 Insurance and is subject to periodic examination by that agency.
@@ -598,8 +601,7 @@ following information for the plan year ended December 31, 20XX:
 PART I - INVESTMENT INFORMATION
 
 We certify that the investment information provided in the attached
-schedules is complete and accurate and has been prepared in accordance
-with generally accepted accounting principles. This includes:
+schedules is complete and accurate. This includes:
 
 - Fair values of all investments as of December 31, 20XX
 - Investment income for the plan year
@@ -608,7 +610,8 @@ with generally accepted accounting principles. This includes:
 
 PART II - PARTICIPANT LOAN INFORMATION
 
-We also certify the following participant loan information:
+We also certify that the following participant loan information is
+complete and accurate:
 
 Participant Loans Outstanding at 12/31/XX    $XXX,XXX
   Beginning balance 01/01/XX                 $XXX,XXX
@@ -620,7 +623,7 @@ Participant Loans Outstanding at 12/31/XX    $XXX,XXX
 All participant loan amounts are stated at principal balance
 outstanding plus accrued interest.
 
-This certification is provided in accordance with 29 CFR 2520.103-8.
+This certification is provided pursuant to 29 CFR 2520.103-5.
 
 Sincerely,
 
@@ -685,11 +688,10 @@ Date of Certification: _________________________________________
 2. Plan year correctly identified             ☐ Y ☐ N   ☐ Y ☐ N
 3. Completeness statement included            ☐ Y ☐ N   ☐ Y ☐ N
 4. Accuracy statement included                ☐ Y ☐ N   ☐ Y ☐ N
-5. GAAP statement included                    ☐ Y ☐ N   ☐ Y ☐ N
-6. Signed by authorized official              ☐ Y ☐ N   ☐ Y ☐ N
-7. Signer's title indicated                   ☐ Y ☐ N   ☐ Y ☐ N
-8. Appropriately dated                        ☐ Y ☐ N   ☐ Y ☐ N
-9. In written form                            ☐ Y ☐ N   ☐ Y ☐ N
+5. Signed by authorized official              ☐ Y ☐ N   ☐ Y ☐ N
+6. Signer's title indicated                   ☐ Y ☐ N   ☐ Y ☐ N
+7. Appropriately dated                        ☐ Y ☐ N   ☐ Y ☐ N
+8. In written form                            ☐ Y ☐ N   ☐ Y ☐ N
 
 Signer Name: ___________________________________________________
 Signer Title: __________________________________________________
@@ -787,4 +789,4 @@ Partner/Manager Approval: ______________________ Date: __________
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

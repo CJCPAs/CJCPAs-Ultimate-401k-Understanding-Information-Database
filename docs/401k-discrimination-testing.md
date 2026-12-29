@@ -33,7 +33,7 @@ The fundamental purpose is to ensure that:
 
 | Concept | Definition |
 |---------|------------|
-| HCE | Highly Compensated Employee - those with compensation above threshold or 5%+ owners |
+| HCE | Highly Compensated Employee - those with prior-year compensation above threshold, or more-than-5% owners |
 | NHCE | Non-Highly Compensated Employee - everyone else |
 | Key Employee | For top-heavy testing - officers, owners meeting specific thresholds |
 | Excludable Employee | Employees who may be excluded from testing |
@@ -54,9 +54,9 @@ The fundamental purpose is to ensure that:
 
 | Test | Determination Date | Correction Deadline |
 |------|-------------------|---------------------|
-| ADP/ACP | Plan year end | 2.5 months (QNEC) / 12 months |
+| ADP/ACP | Plan year end | Refunds: 2.5 months without excise tax, 12 months with it. QNEC/QMAC: 12 months |
 | Top-Heavy | Prior plan year end | Following plan year |
-| Coverage | Each day of plan year | Plan year end |
+| Coverage | Each day of plan year, or a permitted quarterly/snapshot date | Retroactive amendment by 15th day of 10th month after plan year end |
 
 ---
 
@@ -64,15 +64,15 @@ The fundamental purpose is to ensure that:
 
 ### HCE Definition
 
-An employee is an HCE for the current plan year if during the current or preceding plan year they:
+An employee is an HCE for the current plan year if they meet either test:
 
 **5% Owner Test:**
-- Own more than 5% of the employer
+- Owned more than 5% of the employer at any time in the current or preceding plan year
 - Attribution rules apply (family, partnerships, etc.)
 - Includes direct and indirect ownership
 
 **Compensation Test:**
-- Received compensation exceeding $155,000 (2024) in the prior year
+- Received compensation in the preceding (lookback) year of *more than* the threshold for that year (see table)
 - Optional: Limited to top 20% by compensation (top-paid group election)
 
 ### Determination Timeline
@@ -80,19 +80,26 @@ An employee is an HCE for the current plan year if during the current or precedi
 ```
 HCE Status for 2024 Testing:
 - Based on 2023 compensation and 2023/2024 ownership
-- Compensation threshold: >$155,000 in 2023
+- Compensation threshold: >$150,000 in 2023
 - 5% owner: At any time in 2023 or 2024
 ```
 
-### HCE Compensation Thresholds (Historical)
+### HCE Compensation Thresholds
 
-| Year | Threshold |
-|------|-----------|
-| 2024 | $155,000 |
-| 2023 | $150,000 |
-| 2022 | $135,000 |
-| 2021 | $130,000 |
-| 2020 | $130,000 |
+The IRS publishes a threshold each year. It is applied to pay earned **in that year** to decide who is an HCE in the **following** testing year. Using the wrong row is a common error.
+
+| Testing Year | Lookback Pay Year | Compensation More Than |
+|--------------|-------------------|------------------------|
+| 2028 | 2027 | $170,000 |
+| 2027 | 2026 | $160,000 |
+| 2026 | 2025 | $160,000 |
+| 2025 | 2024 | $155,000 |
+| 2024 | 2023 | $150,000 |
+| 2023 | 2022 | $135,000 |
+| 2022 | 2021 | $130,000 |
+| 2021 | 2020 | $130,000 |
+
+Sources: [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions); [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf) for the 2027 amount.
 
 ### Top-Paid Group Election
 
@@ -111,7 +118,7 @@ Plan may elect to limit HCEs to the top 20% by compensation:
 Employee Analysis for 2024 Testing:
 
 John Smith:
-- 2023 Compensation: $160,000 ✓ (exceeds $155,000)
+- 2023 Compensation: $160,000 ✓ (exceeds $150,000)
 - Ownership: 0%
 - HCE Status: YES (compensation)
 
@@ -135,8 +142,10 @@ Ownership is attributed among family members:
 | Spouse | Full attribution |
 | Children | Full attribution |
 | Grandchildren | Full attribution |
-| Parents | Full attribution (if 50%+ owner) |
+| Parents | Full attribution |
 | Siblings | No attribution |
+
+These are the IRC 318 rules used for HCE and key employee status. An individual is treated as owning what the listed relatives own (but a grandchild is not treated as owning a grandparent's shares). Controlled group testing uses different rules (IRC 1563).
 
 ---
 
@@ -150,7 +159,7 @@ The ADP test compares the average deferral rates of HCEs to NHCEs:
 |----------|----------|
 | Pre-tax elective deferrals | Catch-up contributions |
 | Roth deferrals | QNECs (unless used) |
-| Deemed 401(k) contributions | QMACs (unless used) |
+| Deferrals of eligible employees who defer 0% (counted as 0%) | QMACs (unless used) |
 
 ### Calculating Individual ADP
 
@@ -226,15 +235,17 @@ Election requirements:
 #### Disaggregation
 
 Must disaggregate testing for:
-- Otherwise excludable employees
-- Employees under different allocation formulas
+- Collectively bargained and non-collectively bargained employees
+- Unrelated employers in a multiple employer plan
+
+May separately test (optional):
+- Otherwise excludable employees (under age 21 or less than 1 year of service)
 
 #### Early Participation
 
-Plans may have special rules for:
-- Employees with less than 2 years of eligibility service
-- May test separately
-- NHCE ADP cannot exceed HCE ADP
+If the plan lets employees in before age 21 or 1 year of service, it may:
+- Test the otherwise excludable employees as a separate group, or
+- Leave otherwise excludable **NHCEs** out of the ADP test entirely while keeping any such HCEs in, if the plan passes coverage separately for the excludable group
 
 #### ESOP Rules
 
@@ -280,17 +291,7 @@ Same structure as ADP:
 
 ### Aggregate Limit Test
 
-When both ADP and ACP tests are run:
-
-```
-If HCE ADP and HCE ACP each individually pass, must also satisfy:
-(HCE ADP + HCE ACP) ≤ Aggregate Limit
-
-Aggregate Limit = Greater of:
-- (NHCE ADP + NHCE ACP) × 2 + 2%
-- (NHCE ADP × 2) + (NHCE ACP + 2%)
-- (NHCE ADP + 2%) + (NHCE ACP × 2)
-```
+**No longer applies.** The combined ADP/ACP "multiple use" test was [repealed by EGTRRA](https://www.federalregister.gov/documents/2004/12/29/04-28011/retirement-plans-cash-or-deferred-arrangements-under-section-401k-and-matching-contributions-or) for plan years beginning after December 31, 2001. A plan that passes ADP and ACP separately needs no further combined test.
 
 ### ACP Test Example
 
@@ -320,7 +321,7 @@ Excess: 4.80% - 4.50% = 0.30%
 | Enhanced match | Included in ACP |
 | Discretionary match | Included in ACP |
 | True-up match | Included in ACP |
-| Safe harbor match | May be excluded from ACP |
+| Safe harbor match | Exempt from ACP if match limits are met |
 
 ---
 
@@ -332,11 +333,11 @@ Top-heavy testing ensures that key employees don't hold a disproportionate share
 
 ### Key Employee Definition
 
-An employee is a Key Employee if, at any time during the plan year:
+An employee is a Key Employee if, at any time during the plan year containing the determination date:
 
 | Category | Threshold |
 |----------|-----------|
-| Officer | Compensation > $220,000 (2024) |
+| Officer | Compensation more than $220,000 (2024), $230,000 (2025), $235,000 (2026), $245,000 (2027) |
 | 5% owner | More than 5% ownership |
 | 1% owner | More than 1% ownership AND compensation > $150,000 |
 
@@ -348,16 +349,22 @@ A plan is top-heavy if:
 Key Employee Account Balances / Total Account Balances > 60%
 
 Determination Date: Last day of preceding plan year
+(first plan year: last day of that year)
 ```
 
 ### Account Balances Included
 
 | Included | Adjustments |
 |----------|-------------|
-| Current account balances | Add distributions in past 5 years |
-| Former key employees | Include if key in past 5 years |
+| Current account balances | Add distributions in the 1-year period ending on the determination date (5 years for in-service distributions) |
 | Beneficiary accounts | Include beneficiaries of key employees |
-| Rollovers | Include rollover contributions |
+| Related rollovers | Include rollovers between plans of the same employer |
+
+| Excluded | Why |
+|----------|-----|
+| Former key employees | Someone who used to be key but is not now is left out of both parts of the ratio |
+| People with no service in the 1-year period | Left out of both parts |
+| Unrelated rollovers | Employee-initiated rollovers from another employer's plan are not counted |
 
 ### Top-Heavy Consequences
 
@@ -366,14 +373,15 @@ If plan is top-heavy:
 | Requirement | Description |
 |-------------|-------------|
 | Minimum contribution | 3% of compensation for non-key employees |
-| Accelerated vesting | 3-year cliff or 6-year graded |
-| Reduced compensation limit | $345,000 (2024) |
+| Vesting | 3-year cliff or 6-year graded (now the general minimum for all defined contribution plans) |
+
+The 401(a)(17) compensation cap applies to all plans, not only top-heavy ones.
 
 ### Top-Heavy Minimum Contribution
 
 ```
 Minimum Contribution = 3% × Compensation
-(or highest key employee contribution rate if less than 3%)
+(or highest key employee contribution rate, counting deferrals, if less than 3%)
 
 Example:
 Non-key employee compensation: $60,000
@@ -399,10 +407,10 @@ RESULT: NOT TOP-HEAVY (41.67% ≤ 60%)
 
 ### Top-Heavy Exemptions
 
-Plans may be exempt if:
-- Safe harbor contributions meet minimum
-- Plan is part of required aggregation group that is not top-heavy
-- All accrued benefits are fully vested
+Special cases:
+- A safe harbor plan is exempt only if it receives nothing except elective deferrals and safe harbor contributions ([IRS](https://www.irs.gov/retirement-plans/is-my-401k-top-heavy))
+- A plan in a required aggregation group is not top-heavy if the group as a whole is not top-heavy
+- Being fully vested does **not** exempt a plan from the minimum contribution
 
 ---
 
@@ -417,7 +425,8 @@ Coverage testing ensures the plan covers a sufficient percentage of employees.
 Most common coverage test:
 
 ```
-Ratio = (% of NHCEs benefiting) / (% of HCEs benefiting)
+Ratio = (% of nonexcludable NHCEs benefiting)
+        / (% of nonexcludable HCEs benefiting)
 
 Must be at least 70%
 ```
@@ -526,7 +535,7 @@ Converts contributions to equivalent benefit accruals:
 
 ### Safe Harbor 401(k) Plans
 
-Exempt from ADP/ACP testing with:
+Exempt from ADP testing (and from ACP testing of the match, within limits) with:
 
 | Type | Contribution |
 |------|--------------|
@@ -540,8 +549,8 @@ Exempt from ADP/ACP testing with:
 | Requirement | Description |
 |-------------|-------------|
 | Vesting | 100% immediate (2-year cliff for QACA) |
-| Notice | 30-90 days before plan year |
-| Consistency | Generally cannot reduce mid-year |
+| Notice | 30-90 days before plan year for match-based safe harbors. Not required for nonelective (3%) safe harbors for plan years beginning after 2019 (SECURE Act section 103) |
+| Consistency | Mid-year reduction or suspension only under limited conditions, including advance notice; ADP/ACP testing then applies |
 | Eligibility | Same as deferrals |
 
 ### QACA Safe Harbor
@@ -550,14 +559,14 @@ Qualified Automatic Contribution Arrangement:
 
 | Feature | Requirement |
 |---------|-------------|
-| Auto-enrollment | 3% minimum default rate |
-| Escalation | Up to 10% (6% minimum for testing exemption) |
+| Auto-enrollment | Default of at least 3% in the first period |
+| Escalation | At least 4%, 5%, then 6% in later years; default may not exceed 10% in the first year or 15% after that |
 | Vesting | 2-year cliff vesting permitted |
 | Match | Reduced match formula permitted |
 
 ### Safe Harbor Notice Requirements
 
-Must provide to each eligible employee:
+Where a notice is required (see above), it must be given to each eligible employee:
 
 | Content | Description |
 |---------|-------------|
@@ -579,11 +588,13 @@ Distribute excess contributions to HCEs:
 
 | Deadline | Consequence |
 |----------|-------------|
-| 2.5 months after plan year | No excise tax |
-| 12 months after plan year | 10% excise tax on employer |
-| After 12 months | Plan disqualification risk |
+| Within 2.5 months after plan year (6 months for some EACA plans) | No excise tax |
+| Later, but within 12 months after plan year | 10% excise tax on employer (Form 5330) |
+| After 12 months | Plan disqualification risk; correct under EPCRS |
 
 #### Leveling Method
+
+Use this first to find the **total** excess. It does not decide who gets the refund.
 
 ```
 Step 1: Identify HCE with highest ADP
@@ -595,18 +606,20 @@ Step 5: Continue until test passes
 
 #### Dollar Leveling Method
 
+Then use this to decide **who** receives the total found above.
+
 ```
-Step 1: Identify HCE with highest dollar amount
-Step 2: Reduce to next highest dollar amount
-Step 3: Retest
-Step 4: Continue until test passes
+Step 1: Identify HCE with highest dollar amount of deferrals
+Step 2: Refund down to the next highest dollar amount
+Step 3: Continue until the full total excess has been allocated
+(The test is not rerun after refunds)
 ```
 
 #### Gap Period Earnings
 
-Corrective distributions must include:
-- Earnings through distribution date
-- Gap period = plan year end to distribution date
+- Corrective distributions must include earnings through the **end of the plan year** being tested
+- "Gap period" earnings (plan year end to distribution date) have not been required for plan years beginning after 2007 when the refund is made within the 12-month period. Follow the plan document
+- Corrections made later under EPCRS do include earnings through the correction date
 
 ### QNEC/QMAC Corrections
 
@@ -620,19 +633,20 @@ Make additional contributions to NHCEs:
 Requirements:
 - 100% immediately vested
 - Subject to distribution restrictions
-- Must be deposited by correction deadline
+- Must be deposited within 12 months after the plan year end
+- Helps the test only when it uses current-year NHCE percentages
 
 ### Recharacterization
 
 Recharacterize HCE deferrals as after-tax:
-- Rare correction method
+- Rare correction method; must be done within 2.5 months after plan year end
 - Complex tax implications
 - Must be permitted by plan
 
 ### Top-Heavy Corrections
 
 If minimum contribution not made:
-- Make contribution by tax filing deadline (with extensions)
+- Make contribution by the end of the following plan year (sooner to deduct it for the prior year)
 - Correct under EPCRS if late
 
 ### Coverage Corrections
@@ -640,7 +654,7 @@ If minimum contribution not made:
 Options include:
 - Expand eligibility
 - Make QNEC to excluded NHCEs
-- Amend plan retroactively (limited)
+- Amend plan retroactively by the 15th day of the 10th month after plan year end (October 15 for calendar-year plans), 26 CFR 1.401(a)(4)-11(g)
 - EPCRS correction
 
 ---
@@ -692,13 +706,13 @@ Gather Data (January - February)
          ↓
 Run Initial Tests (February)
          ↓
-Correction Deadline - QNEC (March 15)
+Refunds to HCEs without excise tax (March 15)
          ↓
-Correction Deadline - No Tax (March 15)
+Form 5500 Filing (July 31, or October 15 if extended)
          ↓
-Correction Deadline - 10% Tax (December 31)
+Retroactive coverage amendment (October 15)
          ↓
-Form 5500 Filing (July 31 or extended)
+Last day for QNEC/QMAC, or refunds with 10% excise tax (December 31)
 ```
 
 ---
@@ -709,10 +723,11 @@ Form 5500 Filing (July 31 or extended)
 
 | Line | Content |
 |------|---------|
-| Schedule H/I | Financial information |
-| Line 4a | Participant count |
-| Line 4b-4g | Contribution information |
-| Schedule R | Retirement plan information |
+| Schedule H/I | Financial information. Corrective distributions are reported here (Schedule H line 2f) |
+| Schedule H/I line 4a | Late deposits of participant contributions (not a testing line) |
+| Schedule R, Part VII | IRS compliance questions on coverage/nondiscrimination, the ADP testing method and pre-approved plan letters, added for 2023 and later plan years |
+
+Confirm line numbers in the [instructions](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500) for the year being filed.
 
 ### Testing Documentation
 
@@ -735,4 +750,4 @@ Maintain for 6+ years:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

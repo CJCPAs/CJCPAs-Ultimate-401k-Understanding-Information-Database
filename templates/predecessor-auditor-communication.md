@@ -4,16 +4,16 @@
 
 ### Professional Standards Reference
 
-This communication template complies with:
-- AU-C Section 210, *Terms of Engagement*
+This template is an original draft based on the standards below. It is not AICPA text; compare it with the current standards before use:
+- AU-C Section 210, *Terms of Engagement*, as amended by SAS No. 147 (inquiries of the predecessor auditor about fraud and noncompliance with laws and regulations)
 - AU-C Section 510, *Opening Balances—Initial Audit Engagements, Including Reaudit Engagements*
-- AU-C Section 900, *Audits of Financial Statements of Employee Benefit Plans Subject to ERISA*
+- AU-C Section 703 (SAS No. 136), *Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA*
 
 ---
 
 ## Overview
 
-When a change in auditors occurs, professional standards require the successor auditor to communicate with the predecessor auditor. This process involves:
+When a change in auditors occurs, professional standards require the successor auditor to request that management authorize the predecessor to respond, and to make the inquiries **before accepting the engagement**. If management refuses or limits the authorization, the successor must ask why and consider that in deciding whether to accept. This process involves:
 
 1. **Successor auditor** requests permission from client to contact predecessor
 2. **Client** authorizes predecessor to respond to successor inquiries
@@ -44,7 +44,8 @@ Re: Authorization to Communicate with Successor Auditor
 
 Dear [Predecessor Partner Name]:
 
-We have engaged [SUCCESSOR FIRM NAME] to audit the financial statements
+We intend to engage [SUCCESSOR FIRM NAME], subject to its acceptance
+procedures, to audit the financial statements
 of the [PLAN NAME] for the year ended December 31, [YEAR].
 
 This letter authorizes you to respond fully to inquiries from
@@ -60,7 +61,8 @@ permission to discuss:
 - Information regarding disagreements with management
 - Information regarding the integrity of management
 - Information regarding the quality of the Plan's accounting policies
-- Any fraud, illegal acts, or violations of laws and regulations
+- Any identified or suspected fraud, and any matters involving
+  noncompliance or suspected noncompliance with laws and regulations
 - Internal control matters
 - Any other matters you believe the successor auditor should be aware of
 
@@ -103,7 +105,8 @@ Re: Inquiry Regarding [PLAN NAME]
 
 Dear [Predecessor Partner Name]:
 
-We have been engaged to audit the financial statements of the [PLAN NAME]
+We are considering whether to accept an engagement to audit the financial
+statements of the [PLAN NAME]
 (the "Plan") for the year ended December 31, [YEAR]. The Plan was
 previously audited by your firm. The Plan Sponsor has authorized you to
 respond to our inquiries (see attached authorization letter).
@@ -127,11 +130,14 @@ PART 1: GENERAL INQUIRIES
 3. Were there any significant communications with management or those
    charged with governance regarding:
    - Significant deficiencies or material weaknesses in internal control?
-   - Fraud or illegal acts?
+   - Identified or suspected fraud?
    - Noncompliance with laws and regulations?
    - Plan document operational failures?
 
-4. Are you aware of any reasons we should not accept this engagement?
+4. Are you aware of any identified or suspected fraud, or any
+   noncompliance or suspected noncompliance with laws or regulations,
+   involving the Plan? Are there other reasons we should not accept
+   this engagement?
 
 5. What were the reasons for the change in auditors, to the extent
    you are aware?
@@ -158,8 +164,9 @@ PART 2: PLAN-SPECIFIC INQUIRIES
 10. Did the Plan undergo any correction programs (EPCRS, VFCP, DFVCP)?
     If so, please describe.
 
-11. Were there any issues with the certification from the custodian/
-    trustee for the limited scope audit?
+11. If the audit was performed under ERISA Section 103(a)(3)(C) (formerly
+    called "limited scope"), were there any issues with the certification
+    from the custodian/trustee?
 
 12. Were there any significant or unusual transactions during the
     audit period(s) that required special audit consideration?
@@ -190,7 +197,9 @@ PART 4: OTHER INFORMATION
 16. Is there any other information that you believe we should be aware
     of in connection with our audit of the Plan?
 
-17. Were there any scope limitations in your audit? If so, please describe.
+17. Were there any scope limitations in your audit, or was your opinion
+    modified? If so, please describe. (An ERISA Section 103(a)(3)(C)
+    election is not a scope limitation.)
 
 18. If applicable, please provide a copy of your management letter or
     communication with those charged with governance.
@@ -255,7 +264,7 @@ PART 1: GENERAL INQUIRIES
 
 3. Significant communications:
    [Describe any significant communications regarding internal
-   control deficiencies, fraud, illegal acts, or noncompliance,
+   control deficiencies, fraud, or noncompliance with laws,
    OR state "None"]
 
 4. Engagement acceptance:
@@ -327,9 +336,9 @@ PART 4: OTHER INFORMATION
     other matters that should be brought to your attention"]
 
 17. Scope limitations:
-    [Describe any scope limitations OR state "There were no scope
-    limitations in our audit beyond the limited scope election under
-    29 CFR 2520.103-8"]
+    [Describe any scope limitations or modification of the opinion OR
+    state "There were no scope limitations in our audit. Management
+    elected an ERISA Section 103(a)(3)(C) audit."]
 
 18. Management letter:
     [Respond: "Attached is a copy of our management letter dated
@@ -390,7 +399,8 @@ the predecessor auditor's working papers:
 
 5. The successor auditor acknowledges that the predecessor auditor's
    work was performed for the predecessor's own purposes and may
-   not be relied upon by the successor auditor.
+   not be relied upon by the successor auditor. The successor auditor
+   is solely responsible for its own procedures and conclusions.
 
 6. The successor auditor will maintain the confidentiality of all
    information obtained through this review.
@@ -449,7 +459,7 @@ Date: _______________________________________________________
 |-------|-------------|---------------|
 | Integrity concerns | ☐ | |
 | Disagreements with management | ☐ | |
-| Fraud or illegal acts | ☐ | |
+| Fraud or noncompliance (identified or suspected) | ☐ | |
 | Material weaknesses | ☐ | |
 | Going concern issues | ☐ | |
 | Litigation/claims | ☐ | |
@@ -484,4 +494,4 @@ Date: _______________________________________________________
 
 ---
 
-*Template Version: 2024*
+*Template Version: December 2026*

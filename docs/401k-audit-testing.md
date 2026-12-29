@@ -38,11 +38,12 @@ This document provides detailed, step-by-step audit testing procedures for each 
 | 3 | Calculate expected deferral based on compensation | Compensation records |
 | 4 | Compare calculated amount to actual deduction | Pay stubs |
 | 5 | Trace deferral to bank deposit | Bank statements |
-| 6 | Calculate business days to deposit | Payroll and deposit dates |
+| 6 | Calculate business days to deposit; compare to how quickly the employer has shown it can deposit (7-business-day safe harbor only for plans under 100 participants) | Payroll and deposit dates |
 | 7 | Trace deposit to participant account | Participant statements |
 | 8 | Verify proper money source coding | Recordkeeper reports |
 | 9 | Test deferral changes during year | Changed elections |
 | 10 | Verify 402(g) limit monitoring | Limit reports |
+| 11 | For 2026 and later, test that catch-up contributions of participants whose prior-year FICA wages from the sponsoring employer exceeded the threshold ($150,000 of 2025 wages for 2026; $155,000 of 2026 wages for 2027) were made as Roth ([final regulations](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm)) | Prior-year W-2 Box 3, contribution source report |
 
 #### Sample Deferral Test Workpaper
 
@@ -190,21 +191,21 @@ Distribution:
 - Verify immediate and heavy financial need
 - Confirm amount limited to need
 - Verify proper documentation
-- Confirm suspension of deferrals (if required by plan)
+- Confirm deferrals were **not** suspended because of the hardship (suspensions have been [prohibited since January 1, 2020](https://www.irs.gov/retirement-plans/correct-common-hardship-distribution-errors))
 
 #### Detailed Procedures
 
 | Step | Procedure | Documentation |
 |------|-----------|---------------|
 | 1 | Select sample of hardship withdrawals | Hardship report |
-| 2 | Verify reason qualifies as safe harbor hardship | Hardship request |
-| 3 | Review supporting documentation | Medical bills, etc. |
+| 2 | Verify reason qualifies as a hardship under the plan (safe harbor list or facts and circumstances) | Hardship request |
+| 3 | Review supporting documentation, or the participant's written self-certification if the plan relies on it | Medical bills, self-certification, etc. |
 | 4 | Verify amount does not exceed need | Amount verification |
 | 5 | Verify proper authorization | Approval documentation |
 | 6 | Confirm distribution is from permitted sources | Account breakdown |
 | 7 | Verify no rollover option provided | Distribution form |
 | 8 | Verify 1099-R properly coded | Tax form |
-| 9 | Test suspension of deferrals (if applicable) | Payroll records |
+| 9 | Verify deferrals continued after the withdrawal (no hardship suspension) | Payroll records |
 
 ---
 
@@ -320,7 +321,7 @@ Per Year-End Statement:                       $164,225 ✓
 | 7 | Verify gain/loss calculation | Gain/loss report |
 | 8 | Test dividend/interest income | Income statements |
 
-### Limited Scope Investment Testing
+### Limited Scope Investment Testing (ERISA Section 103(a)(3)(C))
 
 #### Objectives
 - Obtain proper certification
@@ -331,13 +332,13 @@ Per Year-End Statement:                       $164,225 ✓
 
 | Step | Procedure | Documentation |
 |------|-----------|---------------|
-| 1 | Identify certifying institution | Plan records |
+| 1 | Identify certifying institution and evaluate management's assessment that it qualifies (bank, trust company or insurance carrier; not a broker-dealer) | Plan records |
 | 2 | Obtain certification letter | Certification |
 | 3 | Verify certification meets requirements | Checklist |
 | 4 | Verify certification is signed | Signature verification |
 | 5 | Verify certification date is appropriate | Date check |
 | 6 | Trace certified amounts to financial statements | Reconciliation |
-| 7 | Identify any non-certified investments | Investment analysis |
+| 7 | Identify any non-certified investments or periods (including a mid-year custodian change) | Investment analysis |
 | 8 | Test non-certified investments fully | Testing workpapers |
 
 #### Certification Requirements Checklist
@@ -348,7 +349,6 @@ Per Year-End Statement:                       $164,225 ✓
 ☐ Dated appropriately
 ☐ Confirms accuracy of information
 ☐ Confirms completeness of information
-☐ States information prepared in accordance with GAAP
 ☐ Covers all required investment information:
   ☐ Fair value of investments
   ☐ Investment income
@@ -356,6 +356,8 @@ Per Year-End Statement:                       $164,225 ✓
   ☐ Investment expenses
   ☐ Investment transactions
 ```
+
+The regulation ([29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5)) asks for certification of accuracy and completeness. It does not require a statement about GAAP. Whether certified values are fair value under GAAP is management's responsibility.
 
 ---
 
@@ -376,8 +378,8 @@ Per Year-End Statement:                       $164,225 ✓
 | 1 | Obtain loan register | Loan report |
 | 2 | Select sample of outstanding loans | Selection documentation |
 | 3 | Obtain loan documentation | Loan agreement |
-| 4 | Verify loan does not exceed 50% of vested balance | Balance verification |
-| 5 | Verify loan does not exceed $50,000 | Amount verification |
+| 4 | Verify loan does not exceed 50% of vested balance (or $10,000 if greater and the plan allows) | Balance verification |
+| 5 | Verify loan does not exceed $50,000, less the highest outstanding balance in the prior 12 months | Amount verification |
 | 6 | Verify repayment term ≤ 5 years (or 15 for residence) | Loan terms |
 | 7 | Verify level amortization | Amortization schedule |
 | 8 | Verify reasonable interest rate | Rate documentation |
@@ -400,6 +402,7 @@ Compliance Tests:
    - Loan amount: $25,000 ✓ (below maximum)
 
 2. $50,000 Maximum:
+   - Highest loan balance, prior 12 months: $0
    - Loan amount: $25,000 ✓ (below $50,000)
 
 3. Repayment Term:
@@ -408,7 +411,7 @@ Compliance Tests:
    - Actual term: 48 months ✓
 
 4. Amortization:
-   - Monthly payment: $573.51
+   - Monthly payment: $587.13
    - Interest rate: 6%
    - Level amortization: Yes ✓
 
@@ -442,6 +445,7 @@ Compliance Tests:
 | 7 | Verify proper timing of forfeiture | Plan terms |
 | 8 | Trace forfeiture use | Forfeiture allocation |
 | 9 | Verify use per plan document | Plan document |
+| 10 | Verify forfeitures were used on time (plan terms; proposed IRS regulations would allow 12 months after the plan year of forfeiture) | Forfeiture account roll-forward |
 
 #### Sample Forfeiture Calculation
 
@@ -503,7 +507,7 @@ Per plan document: Applied to reduce employer contributions ✓
 
 | Area | Procedures |
 |------|------------|
-| Fidelity bond | Verify bond in place, adequate amount, proper coverage |
+| Fidelity bond | Verify bond in place, proper coverage, and amount of at least 10% of funds handled (minimum $1,000; maximum $500,000, or $1,000,000 for plans holding employer securities and pooled employer plans) |
 | SPD distribution | Sample test for timely distribution |
 | SAR distribution | Verify timely distribution |
 | QDIA notice | Verify proper notice provided |
@@ -598,7 +602,8 @@ Each testing area should conclude with:
 - [Audit Process](401k-audit-process.md)
 - [Internal Controls Testing](401k-internal-controls.md)
 - [Audit Findings](401k-audit-findings.md)
+- [Limits Quick Reference](401k-limits-quick-reference.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

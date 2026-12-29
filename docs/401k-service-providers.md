@@ -73,26 +73,29 @@ Selecting and monitoring service providers is a critical fiduciary responsibilit
 **Types:**
 | Type | ERISA Section | Responsibility |
 |------|---------------|----------------|
-| 3(21) Advisor | 3(21)(A)(ii) | Shares fiduciary duty |
-| 3(38) Manager | 3(38) | Assumes fiduciary duty |
+| 3(21) Advisor | 3(21)(A)(ii) | Fiduciary for its advice; the plan fiduciary still decides |
+| 3(38) Manager | 3(38) | Takes on investment decisions; the plan sponsor must still select and monitor the manager prudently |
+
+Get fiduciary status in writing. The DOL's 2024 Retirement Security Rule was vacated in March 2026, so the 1975 five-part test decides when advice is fiduciary advice ([DOL notice](https://www.federalregister.gov/documents/2026/03/20/2026-05492/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur)).
 
 ### Auditor
 
 **Role:**
-- Annual plan audit
-- Financial statement preparation
-- DOL/IRS compliance
+- Annual plan audit, when required
+- Opinion on the financial statements and supplemental schedules
+
+Management is responsible for the financial statements. An auditor may help draft them only as a nonattest service with independence safeguards, and does not certify DOL/IRS compliance.
 
 **Requirements:**
-- Independent CPA
+- Independent qualified public accountant (IQPA), under DOL independence rules
 - EBP experience
-- Peer reviewed
+- Peer reviewed, with employee benefit plan audits in the peer review scope
 
 ### Other Providers
 
 | Provider | Role |
 |----------|------|
-| Actuary | Defined benefit calculations |
+| Actuary | Defined benefit calculations (not usually needed for a 401(k)) |
 | Attorney | Legal matters |
 | Communication firm | Participant education |
 | Enrollment firm | Plan enrollment services |
@@ -212,10 +215,12 @@ Selecting and monitoring service providers is a critical fiduciary responsibilit
 | 401k Averages Book | Annual publication |
 | NEPC Survey | Investment consultant data |
 | Plan Sponsor Council | Industry surveys |
-| DOL lawsuit data | Fee litigation benchmarks |
+| Court filings in fee cases | Allegations, not benchmarks; useful for spotting issues to review |
 | Competitive bids | Direct market comparison |
 
 ### Total Cost Analysis Example
+
+The fee levels below are made up to show the math. They are not benchmarks.
 
 ```
 Plan Assets: $50,000,000
@@ -280,8 +285,11 @@ Paid by third parties:
 ### Timing
 
 - Initial disclosure before contract
-- Changes within 60 days
-- Annual disclosure may be required
+- Changes as soon as practicable, no later than 60 days after the provider learns of them
+- Changes to investment information at least annually
+- If a provider does not give the required information, the fiduciary should ask in writing, and generally notify DOL if it is not received within 90 days, to keep the prohibited transaction exemption for the plan fiduciary
+
+Source: [29 CFR 2550.408b-2(c)](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-F/part-2550/section-2550.408b-2)
 
 ### Fiduciary Duties
 
@@ -360,6 +368,8 @@ Plan fiduciary must:
 
 ### Service Level Agreements
 
+Illustrative targets to negotiate, not legal standards. Late deposit of participant contributions is a separate legal issue.
+
 | Service | Metric |
 |---------|--------|
 | Contribution processing | 1-2 business days |
@@ -422,8 +432,8 @@ Plan fiduciary must:
 
 ### Blackout Period Considerations
 
-If participant rights suspended:
-- 30+ days advance notice
+If participants' rights to direct investments, take loans or receive distributions are suspended for more than 3 consecutive business days:
+- At least 30, and no more than 60, days advance notice (limited exceptions)
 - Written notice required
 - Explain what's affected
 - Expected duration
@@ -437,7 +447,8 @@ If participant rights suspended:
 - [Fee Disclosures](401k-fee-disclosures.md)
 - [ERISA Requirements](401k-erisa.md)
 - [Prohibited Transactions](401k-prohibited-transactions.md)
+- [Choosing an Auditor](401k-choosing-an-auditor.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

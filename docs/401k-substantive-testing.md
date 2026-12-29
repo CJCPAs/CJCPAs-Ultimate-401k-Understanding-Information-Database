@@ -2,7 +2,7 @@
 
 ## Overview
 
-Substantive testing is a critical component of the 401(k) plan audit that involves detailed examination of transactions and account balances to detect material misstatements. Unlike internal control testing, which evaluates processes, substantive testing directly tests the dollar amounts in the financial statements. This comprehensive guide covers all aspects of substantive testing for 401(k) plan audits.
+Substantive testing is a critical component of the 401(k) plan audit that involves detailed examination of transactions and account balances to detect material misstatements. Unlike internal control testing, which evaluates processes, substantive testing directly tests the dollar amounts in the financial statements. This guide covers substantive testing for 401(k) plan audits. In an ERISA Section 103(a)(3)(C) audit (formerly "limited scope"), only the certified investment information is excluded; contributions, distributions, participant data and loans are tested in full.
 
 ## Table of Contents
 
@@ -53,7 +53,7 @@ Substantive testing provides evidence that:
 |--------|-----------|
 | Random | General testing |
 | Systematic | Large populations |
-| Haphazard | Specific characteristics |
+| Haphazard | Nonstatistical samples; choose without bias |
 | Stratified | Mixed population values |
 | Monetary unit | High-value focus |
 
@@ -63,7 +63,7 @@ Substantive testing provides evidence that:
 |--------|----------------------|
 | Control reliance | More reliance = smaller samples |
 | Tolerable misstatement | Higher tolerance = smaller samples |
-| Population size | Larger population = larger samples |
+| Population size | Little effect once the population is large |
 | Risk assessment | Higher risk = larger samples |
 | Expected errors | More expected = larger samples |
 
@@ -105,7 +105,7 @@ Participant: Sarah Thompson
 Employee ID: 45678
 Election: 8% pre-tax
 
-Pay Date: June 15, 2024
+Pay Date: June 14, 2024
 Gross Pay: $6,250.00 (bi-weekly)
 Expected Deferral: $6,250.00 × 8% = $500.00
 Actual Deferral: $500.00 ✓
@@ -225,15 +225,28 @@ Vested Amounts:
 - Total Vested: $77,000
 
 Distribution:
-- Direct rollover to IRA: $77,000
+- Direct rollovers: $65,000 to traditional IRA; $12,000 to Roth IRA
 - Withholding: $0 (direct rollover)
 
 Forfeiture: $88,000 - $77,000 = $11,000
 
 1099-R Verification:
-- Box 1 (Gross): $77,000 ✓
-- Box 2a (Taxable): $65,000 ✓ (pre-tax + match + PS)
-- Code: G (direct rollover) ✓
+Two forms are needed because a designated Roth account is reported
+separately.
+
+Form 1 - pre-tax, match and profit sharing to a traditional IRA:
+- Box 1 (Gross): $65,000 ✓ ($48,500 + $10,800 + $5,700)
+- Box 2a (Taxable): $0 ✓ (direct rollover, not taxable)
+- Box 7 Code: G ✓
+
+Form 2 - Roth deferrals to a Roth IRA:
+- Box 1 (Gross): $12,000 ✓
+- Box 2a (Taxable): $0 ✓
+- Box 5: Roth contribution basis agreed to records ✓
+- Box 7 Code: H ✓
+
+If pre-tax money had gone to a Roth IRA instead, Box 2a would show the
+taxable amount.
 
 Exception: None
 ```
@@ -257,12 +270,12 @@ Additional procedures:
 
 | Step | Procedure |
 |------|-----------|
-| 1 | Verify reason qualifies as safe harbor hardship |
-| 2 | Review supporting documentation |
+| 1 | Verify reason qualifies under the plan's hardship terms |
+| 2 | Review supporting documentation, or the participant's written self-certification if the plan uses it |
 | 3 | Verify amount does not exceed need |
-| 4 | Verify sources used (employee deferrals first) |
-| 5 | Verify suspension of deferrals (if required) |
-| 6 | Verify no rollover option offered |
+| 4 | Verify money sources used are allowed by the plan document |
+| 5 | Verify deferrals were **not** suspended (a six-month suspension has been prohibited since January 1, 2020: [IRS](https://www.irs.gov/retirement-plans/correct-common-hardship-distribution-errors)) |
+| 6 | Verify the withdrawal was not treated as rollover eligible (20% mandatory withholding does not apply) |
 
 ---
 
@@ -295,6 +308,8 @@ Additional procedures:
 SUBSTANTIVE TEST: Participant Account Roll-Forward
 Participant: Linda Martinez
 Account ID: 78901
+Age at year-end: 54 (deferrals of $24,000 include $1,000 of catch-up
+above the 2024 limit of $23,000)
 
 Beginning Balance (1/1/24):          $175,000.00
 
@@ -340,7 +355,7 @@ Exception: None
 | Step | Procedure | Documentation |
 |------|-----------|---------------|
 | 1 | Obtain year-end custodian statements | Custodian records |
-| 2 | Send positive confirmation to custodian | Confirmation letter |
+| 2 | Send positive confirmation to custodian (keep control of the confirmation process) | Confirmation letter |
 | 3 | Reconcile confirmation response | Reconciliation |
 | 4 | Investigate any differences | Analysis |
 | 5 | Verify security descriptions | Security detail |
@@ -352,7 +367,7 @@ Exception: None
 | Mutual funds | Compare NAV to independent source |
 | Collective trusts | Evaluate pricing methodology |
 | Common stock | Verify quoted market price |
-| Stable value | Evaluate contract value and wrap contracts |
+| Stable value | Collective trust: NAV. Directly held benefit-responsive contracts: contract value and wrap terms |
 | Company stock | Verify quoted price or valuation |
 | Real estate | Evaluate appraisal |
 
@@ -379,7 +394,7 @@ Variance: $0.00
 Exception: None
 ```
 
-### Limited Scope Investment Testing
+### Limited Scope Investment Testing (ERISA Section 103(a)(3)(C))
 
 #### Certification Procedures
 
@@ -387,8 +402,8 @@ Exception: None
 |------|-----------|---------------|
 | 1 | Identify certifying institution | Plan records |
 | 2 | Obtain certification letter | Certification |
-| 3 | Verify certification requirements met | Checklist |
-| 4 | Verify amounts agree to statements | Reconciliation |
+| 3 | Evaluate management's assessment that the institution qualifies and the certification meets 29 CFR 2520.103-5 | Checklist, management acknowledgment |
+| 4 | Compare certified information to statements and read related disclosures | Reconciliation |
 | 5 | Identify non-certified investments | Analysis |
 | 6 | Test non-certified investments fully | Testing workpapers |
 
@@ -396,11 +411,13 @@ Exception: None
 
 ```
 ☐ Certification in writing
-☐ Signed by authorized official
-☐ Dated appropriately (as of year-end)
+☐ Issued by a bank, similar institution or insurance carrier that is
+  regulated and periodically examined (broker-dealers do not qualify)
+☐ Signed by a person authorized to represent the institution
+☐ Covers the plan's full year and year-end
 ☐ Certifies accuracy of information
 ☐ Certifies completeness of information
-☐ States information prepared per GAAP
+  (A GAAP statement is not required by the regulation)
 
 Certified Information:
 ☐ Beginning value
@@ -469,7 +486,7 @@ Maximum Amount Tests:
 - Loan amount: $35,000 ✓ (below maximum)
 
 Highest Outstanding Balance (12 months):
-- 12-month lookback: $20,000 prior loan
+- 12-month lookback: $20,000 prior loan, fully repaid before May 15, 2024
 - Remaining of $50,000 limit: $50,000 - $20,000 = $30,000
 - Issue: $35,000 exceeds $30,000 ✗
 
@@ -479,14 +496,14 @@ Repayment Terms:
 - Actual term: 48 months ✓
 
 Amortization:
-- Monthly payment: $811.49
+- Monthly payment: $846.26
 - Interest rate: 7.5%
 - Level amortization: Yes ✓
 
 Exception Identified: Loan exceeded $50,000 reduced limit
 
 Resolution Required:
-- Excess amount ($5,000) may be treated as deemed distribution
+- Excess amount ($5,000) is generally a deemed distribution unless corrected
 - Plan sponsor should consult EPCRS for correction options
 - Document correction in audit workpapers
 - Monitor for similar issues in loan processing controls
@@ -499,7 +516,7 @@ For loans in default:
 | Step | Procedure | Documentation |
 |------|-----------|---------------|
 | 1 | Identify defaulted loans | Default report |
-| 2 | Determine default date | Payment history |
+| 2 | Determine default date, including any cure period in the plan (no later than the end of the quarter after the quarter of the missed payment) | Payment history |
 | 3 | Calculate deemed distribution amount | Calculation |
 | 4 | Verify proper 1099-R reporting | Tax forms |
 | 5 | Verify continued repayment (if applicable) | Payment records |
@@ -670,8 +687,10 @@ Expected Change:
 - Expenses: $150,000
 = Expected change: $7,350,000 (16.3%)
 
-Variance: $150,000 (0.4%)
-Conclusion: Reasonable, no further testing
+Variance: $150,000 (0.3% of beginning net assets)
+Threshold set before the comparison: $___________
+Conclusion: No further testing only if the variance is below the
+threshold; otherwise investigate and corroborate the explanation
 
 Contribution Analysis:
 - Employee deferrals: $3,200,000
@@ -733,7 +752,7 @@ Projected error: Not significant
 Conclusion: Satisfactory
 
 Area: Investments
-Procedures: Limited scope - certification obtained
+Procedures: ERISA 103(a)(3)(C) - certification obtained and evaluated
 Non-certified items: Self-directed brokerage ($2.1M)
 Testing: Fully tested, no exceptions
 Conclusion: Satisfactory
@@ -744,20 +763,20 @@ Exceptions: 1 potential excess loan
 Disposition: Under review by plan sponsor
 Conclusion: Pending resolution
 
-Overall Conclusion: Substantive testing complete.
-One unresolved item (loan). Financial statements 
-appear fairly stated in all material respects.
+Overall Conclusion: OPEN. The potential excess loan must be
+resolved and evaluated, with projected errors, before concluding
+that the statements are free of material misstatement.
 ```
 
 ### Effect on Audit Opinion
 
 | Finding | Potential Effect |
 |---------|------------------|
-| No exceptions | Support unqualified opinion |
+| No exceptions | Supports an unmodified opinion |
 | Minor exceptions | Document, may not affect opinion |
 | Significant exceptions | May require adjustment |
 | Material misstatement | May affect opinion |
-| Scope limitations | May affect opinion |
+| Scope limitations | May require a qualified opinion or disclaimer. An ERISA Section 103(a)(3)(C) election is **not** a scope limitation |
 
 ---
 
@@ -771,4 +790,4 @@ appear fairly stated in all material respects.
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

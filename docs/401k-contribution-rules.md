@@ -6,7 +6,7 @@ Understanding contribution limits and rules is essential for maximizing retireme
 
 ## Table of Contents
 
-1. [2024 Contribution Limits](#2024-contribution-limits)
+1. [Contribution Limits by Year](#contribution-limits-by-year)
 2. [Types of Contributions](#types-of-contributions)
 3. [Employee Deferrals](#employee-deferrals)
 4. [Catch-Up Contributions](#catch-up-contributions)
@@ -21,25 +21,33 @@ Understanding contribution limits and rules is essential for maximizing retireme
 
 ---
 
-## 2024 Contribution Limits
+<a id="2024-contribution-limits"></a>
+## Contribution Limits by Year
 
 ### Summary Table
 
-| Limit Type | 2024 Amount |
-|-----------|-------------|
-| Employee Deferral Limit (402(g)) | $23,000 |
-| Catch-Up Contribution (50+) | $7,500 |
-| Total Deferral with Catch-Up | $30,500 |
-| Annual Additions Limit (415(c)) | $69,000 |
-| Total with Catch-Up | $76,500 |
-| Compensation Limit (401(a)(17)) | $345,000 |
-| HCE Threshold | $155,000 |
-| Key Employee (Officer) | $220,000 |
+**All limits on one page:** [Limits Quick Reference (2024-2027)](401k-limits-quick-reference.md), including which year's number applies.
+
+| Limit Type | 2024 | 2025 | 2026 | 2027 |
+|-----------|------|------|------|------|
+| Employee Deferral Limit (402(g)) | $23,000 | $23,500 | $24,500 | $25,500 |
+| Catch-Up Contribution (50+) | $7,500 | $7,500 | $8,000 | $8,500 |
+| Catch-Up Contribution (ages 60-63, if plan allows) | N/A | $11,250 | $11,250 | $11,750 |
+| Total Deferral with 50+ Catch-Up | $30,500 | $31,000 | $32,500 | $34,000 |
+| Total Deferral with 60-63 Catch-Up | N/A | $34,750 | $35,750 | $37,250 |
+| Annual Additions Limit (415(c)) | $69,000 | $70,000 | $72,000 | $75,000 |
+| 415(c) plus 50+ Catch-Up | $76,500 | $77,500 | $80,000 | $83,500 |
+| 415(c) plus 60-63 Catch-Up | N/A | $81,250 | $83,250 | $86,750 |
+| Compensation Limit (401(a)(17)) | $345,000 | $350,000 | $360,000 | $375,000 |
+| HCE Threshold (pay in this year sets **next** year's status) | $155,000 | $160,000 | $160,000 | $170,000 |
+| Key Employee (Officer) | $220,000 | $230,000 | $235,000 | $245,000 |
+
+Sources: [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf) (2027), [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf) (2026), and the [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions) (earlier years). Your plan may set lower limits. Examples below use 2026 amounts unless another year is stated.
 
 ### Cost-of-Living Adjustments (COLA)
 
 IRS adjusts limits annually based on inflation:
-- Round to nearest $500 or $1,000 depending on limit
+- Rounded **down** to a multiple set by law: $500 for deferrals and catch-up, $1,000 for 415(c), $5,000 for compensation
 - Published in fall for following year
 - Effective January 1 of new year
 
@@ -99,21 +107,23 @@ IRS adjusts limits annually based on inflation:
 
 The basic limit on elective deferrals:
 
-- **2024 Limit**: $23,000
+- **Limit**: $24,500 for 2026; $25,500 for 2027
 - **Applies to**: Pre-tax + Roth combined
-- **Per Individual**: Not per plan
+- **Per Individual**: Not per plan or per employer
 
 ### Pre-Tax Deferrals
 
 #### How They Work
 ```
 Gross Salary:                    $100,000
-Pre-Tax 401(k) Deferral:        -$23,000
-Taxable Income (W-2 Box 1):      $77,000
+Pre-Tax 401(k) Deferral:        -$24,500
+Taxable Income (W-2 Box 1):      $75,500
+
+(Social Security and Medicare tax still apply to the full $100,000.)
 ```
 
 #### Tax Impact Example (24% bracket)
-- $23,000 deferral × 24% = $5,520 tax savings
+- $24,500 deferral × 24% = $5,880 federal income tax deferred (not eliminated), if the whole deferral falls in the 24% bracket
 - Plus tax-deferred growth over time
 
 ### Roth Deferrals
@@ -121,19 +131,19 @@ Taxable Income (W-2 Box 1):      $77,000
 #### How They Work
 ```
 Gross Salary:                    $100,000
-Roth 401(k) Deferral:           -$23,000
+Roth 401(k) Deferral:           -$24,500
 Taxable Income (W-2 Box 1):      $100,000 (no reduction)
-But: Tax-free at withdrawal
+But: Qualified withdrawals are tax-free
 ```
 
 ### Combining Pre-Tax and Roth
 
-- Combined limit: $23,000 (2024)
+- Combined limit: $24,500 (2026)
 - Can split any way between pre-tax and Roth
 - Examples:
-  - $23,000 pre-tax, $0 Roth
-  - $15,000 pre-tax, $8,000 Roth
-  - $0 pre-tax, $23,000 Roth
+  - $24,500 pre-tax, $0 Roth
+  - $15,000 pre-tax, $9,500 Roth
+  - $0 pre-tax, $24,500 Roth
 
 ### After-Tax (Non-Roth) Contributions
 
@@ -153,19 +163,23 @@ Additional contributions for participants turning 50 or older during the year:
 | Year | Standard Catch-Up |
 |------|------------------|
 | 2024 | $7,500 |
-| 2025 | $7,500 (projected) |
+| 2025 | $7,500 |
+| 2026 | $8,000 |
+| 2027 | $8,500 |
 
 ### SECURE 2.0 Enhanced Catch-Up (Starting 2025)
 
 For participants ages 60-63:
-- **Higher catch-up**: $10,000 or 150% of standard (whichever greater)
+- **Higher catch-up**: $11,250 for 2025 and 2026; $11,750 for 2027 (this replaces the standard catch-up, it is not added to it)
+- Optional: the plan must offer it
 - **Indexed for inflation**
-- Only for ages 60, 61, 62, and 63
+- Only if you are age 60, 61, 62, or 63 on December 31 of the year. In the year you turn 64 the standard catch-up applies again
 
 ### Catch-Up Eligibility
 
 - Must turn 50 (or 60-63 for enhanced) by December 31
-- Only after reaching regular deferral limit
+- Applies only to deferrals above a limit: the 402(g) limit, a plan-imposed limit, the 415(c) limit, or the ADP test limit
+- Plan must permit catch-up contributions
 - Available regardless of compensation level
 
 ### Catch-Up Contribution Example
@@ -173,17 +187,21 @@ For participants ages 60-63:
 ```
 Participant Age 55, Salary $150,000
 
-Regular Deferral Limit:          $23,000
-Catch-Up Contribution:           +$7,500
-Total Possible Deferrals:        $30,500
+Regular Deferral Limit (2026):   $24,500
+Catch-Up Contribution (2026):    +$8,000
+Total Possible Deferrals:        $32,500
 ```
 
 ### Roth Catch-Up Requirement (2026+)
 
-Under SECURE 2.0, starting in 2026:
-- HCEs earning $145,000+ must make catch-ups as Roth
-- Cannot choose pre-tax for catch-up
+Under SECURE 2.0 section 603 (IRC 414(v)(7)), in effect since January 1, 2026:
+- Applies to participants whose **prior-year FICA (Social Security, Form W-2 Box 3) wages** from the employer sponsoring the plan were more than the threshold: **$150,000** of 2025 wages for 2026 catch-ups; **$155,000** of 2026 wages for 2027 catch-ups
+- Those participants' catch-ups must be Roth; they cannot be pre-tax
+- If the plan has no Roth feature, those participants cannot make catch-ups at all. Others still can
 - Applies to catch-up only, not regular deferrals
+- **This is not the HCE test.** An owner who is an HCE by ownership but had lower FICA wages is not covered
+
+The [final regulations](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm) apply to tax years beginning after December 31, 2026. For 2026 a reasonable, good-faith standard applies, but the requirement itself was not delayed.
 
 ---
 
@@ -259,7 +277,9 @@ Non-vested amounts from terminated participants can be:
 
 The total amount that can be contributed to a participant's account annually:
 
-**2024 Limit: $69,000** (excluding catch-up)
+The limit is the **lesser** of 100% of the participant's compensation or:
+
+**$72,000 for 2026; $75,000 for 2027** ($70,000 for 2025; $69,000 for 2024), excluding catch-up
 
 ### What Counts Toward 415(c)
 
@@ -283,14 +303,17 @@ The total amount that can be contributed to a participant's account annually:
 ```
 Participant Age 55, Salary $400,000
 
-Standard Deferral:               $23,000
-Employer Match (3%):             $10,350 (limited to $345,000 comp)
-Employer Profit Sharing:         $35,650
-Subtotal (415 limit):            $69,000
+(2026 limits)
+Standard Deferral:               $24,500
+Employer Match (3%):             $10,800 (limited to $360,000 comp)
+Employer Profit Sharing:         $36,700
+Subtotal (415 limit):            $72,000
 
-Plus Catch-Up:                   +$7,500
-Total Contributions:             $76,500
+Plus Catch-Up:                   +$8,000
+Total Contributions:             $80,000
 ```
+
+At this pay level the $8,000 catch-up must be Roth if prior-year FICA wages exceeded $150,000. The profit sharing amount depends on the plan's formula and nondiscrimination testing.
 
 ---
 
@@ -300,17 +323,17 @@ Total Contributions:             $76,500
 
 Only compensation up to a limit can be considered for contributions:
 
-**2024 Limit: $345,000**
+**$360,000 for 2026; $375,000 for 2027** ($350,000 for 2025; $345,000 for 2024)
 
 ### Impact on Contributions
 
 ```
 Employee Salary: $500,000
-Compensation Limit: $345,000
+Compensation Limit: $360,000 (2026)
 
 3% Match Calculation:
 Actual: $500,000 × 3% = $15,000
-Limited to: $345,000 × 3% = $10,350
+Limited to: $360,000 × 3% = $10,800
 ```
 
 ### Definition of Compensation
@@ -342,8 +365,16 @@ May exclude:
 
 An employee is highly compensated if:
 
-1. **5% Owner**: Any time during current or prior year, OR
-2. **Prior Year Compensation**: Earned more than threshold ($155,000 for 2024 based on 2023 earnings)
+1. **5% Owner**: Owned more than 5% any time during current or prior year, regardless of pay, OR
+2. **Prior Year Compensation**: Earned *more than* the threshold for the prior (lookback) year
+
+| Testing Year | Lookback Pay Year | Compensation More Than |
+|--------------|-------------------|------------------------|
+| 2024 | 2023 | $150,000 |
+| 2025 | 2024 | $155,000 |
+| 2026 | 2025 | $160,000 |
+| 2027 | 2026 | $160,000 |
+| 2028 | 2027 | $170,000 |
 
 ### Top-Paid Group Election
 
@@ -359,9 +390,9 @@ HCEs vs NHCEs comparison for:
 ### Key Employee Definition (Different from HCE)
 
 Key employees for top-heavy testing:
-- Officers earning > $220,000 (2024)
-- 5% owners
-- 1% owners earning > $150,000
+- Officers earning more than $235,000 (2026) or $245,000 (2027)
+- More-than-5% owners
+- More-than-1% owners earning > $150,000
 
 ---
 
@@ -373,11 +404,13 @@ The 402(g) limit applies across ALL plans:
 
 ```
 Job 1 - Traditional 401(k):      $15,000
-Job 2 - 403(b):                  $10,000
-Total:                           $25,000
-Limit:                           $23,000
-EXCESS:                          $2,000 (must be corrected)
+Job 2 - 403(b):                  $12,000
+Total:                           $27,000
+Limit (2026, under age 50):      $24,500
+EXCESS:                          $2,500 (must be corrected)
 ```
+
+The two employers will not know about each other. It is up to you to notify one of the plans and ask for the excess back in time to be paid by April 15 of the following year. (Governmental 457(b) deferrals have their own separate limit.)
 
 ### 415 Controlled Group Rules
 
@@ -390,7 +423,7 @@ For 415 limit, aggregate contributions from:
 
 If employer sponsors multiple plans:
 - 415 limit applies across all plans combined
-- But deferrals to each 401(k) plan have individual 402(g) limit
+- The 402(g) limit is **also** shared: one limit covers all your 401(k), 403(b), SARSEP and SIMPLE deferrals for the year. A second plan does not give you a second deferral limit
 
 ---
 
@@ -404,8 +437,10 @@ Deferrals must be deposited as soon as reasonably possible:
 
 | Plan Size | Deadline |
 |-----------|----------|
-| Large plans (100+ participants) | As soon as practicable, but no later than 15th business day of following month |
-| Small plans (<100) | Safe harbor: 7 business days after payroll |
+| All plans | As soon as the money can reasonably be separated from the employer's general assets. The 15th business day of the following month is an outer limit, **not** a safe harbor |
+| Small plans (<100 participants at start of plan year) | Safe harbor: deposited within 7 business days after withholding |
+
+Source: 29 CFR 2510.3-102; [75 FR 2068](https://www.govinfo.gov/content/pkg/FR-2010-01-14/html/2010-430.htm)
 
 #### Best Practice
 - Same day as payroll or next business day
@@ -416,8 +451,8 @@ Deferrals must be deposited as soon as reasonably possible:
 
 | Contribution Type | Deadline |
 |------------------|----------|
-| Matching Contributions | Tax filing deadline + extensions |
-| Profit Sharing | Tax filing deadline + extensions |
+| Matching Contributions | For the deduction: tax return due date + extensions (plan document may require sooner) |
+| Profit Sharing | For the deduction: tax return due date + extensions |
 | Safe Harbor | Within 12 months of plan year end (for prior year) |
 | QNEC/QMAC | End of following plan year (for corrective) |
 
@@ -426,7 +461,8 @@ Deferrals must be deposited as soon as reasonably possible:
 Late employee deferrals:
 - Lost earnings must be calculated and contributed
 - Reported on Form 5500
-- May require VFCP filing
+- Are a prohibited transaction; the employer generally owes excise tax on Form 5330 unless exemption conditions are met
+- May be corrected through DOL's VFCP, including its Self-Correction Component for smaller amounts (see [Correction Programs](401k-correction-programs.md))
 - Can result in penalties
 
 ---
@@ -457,14 +493,14 @@ Late employee deferrals:
 
 | Timing | Treatment |
 |--------|-----------|
-| By April 15 | Distributed plus earnings; included in taxable income for deferral year |
-| After April 15 | Double taxation: taxable when deferred AND when distributed |
+| By April 15 | Excess (if pre-tax) is taxed in the year deferred; earnings are taxed in the year distributed |
+| After April 15 | Double taxation: taxable when deferred AND again when distributed |
 
 #### ADP/ACP Failures
 
 | Correction | Deadline | Method |
 |------------|----------|--------|
-| Refunds | 2½ months | Distribute excess to HCEs |
+| Refunds | 2½ months (6 months for some EACA plans) | Distribute excess to HCEs |
 | Extended | 12 months | Distribute but 10% excise tax |
 | QNEC/QMAC | 12 months | Contribute to NHCEs |
 
@@ -476,6 +512,9 @@ Late employee deferrals:
 
 | Year | Standard | Catch-Up |
 |------|----------|----------|
+| 2027 | $25,500 | $8,500 ($11,750 ages 60-63) |
+| 2026 | $24,500 | $8,000 ($11,250 ages 60-63) |
+| 2025 | $23,500 | $7,500 ($11,250 ages 60-63) |
 | 2024 | $23,000 | $7,500 |
 | 2023 | $22,500 | $7,500 |
 | 2022 | $20,500 | $6,500 |
@@ -491,6 +530,9 @@ Late employee deferrals:
 
 | Year | Limit |
 |------|-------|
+| 2027 | $75,000 |
+| 2026 | $72,000 |
+| 2025 | $70,000 |
 | 2024 | $69,000 |
 | 2023 | $66,000 |
 | 2022 | $61,000 |
@@ -502,6 +544,9 @@ Late employee deferrals:
 
 | Year | Limit |
 |------|-------|
+| 2027 | $375,000 |
+| 2026 | $360,000 |
+| 2025 | $350,000 |
 | 2024 | $345,000 |
 | 2023 | $330,000 |
 | 2022 | $305,000 |
@@ -517,13 +562,13 @@ Late employee deferrals:
 
 - Full 402(g) limit available regardless of entry date
 - 415 limit not prorated for participant's short year
-- But compensation only counted while participating
+- Plan document may count only compensation earned while a participant
 
 ### Part-Time Employees
 
 - Same 402(g) limit applies
 - 415 limit may be less if compensation lower
-- May be excluded from testing if under hours threshold
+- Long-term part-time employees (500+ hours in 2 consecutive years, age 21) must be allowed to defer for plan years beginning after 2024, but may be left out of nondiscrimination testing and employer contributions
 
 ### Multiple Employer Controlled Groups
 
@@ -545,8 +590,8 @@ Late employee deferrals:
 ### For Participants
 
 1. **At Minimum**: Contribute enough to get full employer match
-2. **Standard Goal**: Max out 402(g) limit ($23,000)
-3. **Age 50+**: Add catch-up contribution ($7,500)
+2. **Standard Goal**: Max out 402(g) limit ($24,500 for 2026; $25,500 for 2027)
+3. **Age 50+**: Add catch-up contribution ($8,000 for 2026; $8,500 for 2027; more at ages 60-63)
 4. **Mega Backdoor**: After-tax contributions if plan allows
 
 ### For Business Owners
@@ -561,14 +606,17 @@ Late employee deferrals:
 If plan allows after-tax contributions and in-service conversions:
 
 ```
-Pre-Tax or Roth Deferral:        $23,000
+(2026, under age 50)
+Roth Deferral:                   $24,500
 Employer Contributions:          $10,000
-After-Tax Contributions:         $36,000
-Total:                           $69,000 (415 limit)
+After-Tax Contributions:         $37,500
+Total:                           $72,000 (415 limit)
 
 Convert after-tax to Roth 401(k) or Roth IRA
-Result: Up to $69,000 in Roth accounts annually
+Result: $62,000 in Roth accounts ($24,500 + $37,500)
 ```
+
+Earnings on the after-tax money before conversion are taxable when converted. After-tax contributions are ACP tested, so in many plans HCEs cannot contribute this much or may have amounts refunded.
 
 ---
 
@@ -578,7 +626,8 @@ Result: Up to $69,000 in Roth accounts annually
 - [Types of 401(k) Plans](401k-plan-types.md)
 - [Compliance Testing](401k-compliance-testing.md)
 - [Distributions & Withdrawals](401k-distributions.md)
+- [Limits Quick Reference](401k-limits-quick-reference.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

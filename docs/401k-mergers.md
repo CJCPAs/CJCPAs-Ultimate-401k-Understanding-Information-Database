@@ -2,7 +2,7 @@
 
 ## Overview
 
-Corporate mergers, acquisitions, and other business combinations create complex challenges for 401(k) plan management. Proper handling of plan mergers, spin-offs, and asset transfers is essential to maintain qualified plan status and protect participant benefits. This comprehensive guide covers all aspects of 401(k) plans in M&A transactions.
+Corporate mergers, acquisitions, and other business combinations create complex challenges for 401(k) plan management. Proper handling of plan mergers, spin-offs, and asset transfers is essential to maintain qualified plan status and protect participant benefits. This guide covers the main aspects of 401(k) plans in M&A transactions.
 
 ## Table of Contents
 
@@ -57,6 +57,15 @@ Consider:
 - Compliance requirements
 ```
 
+### Decide Before Closing: Terminate or Merge
+
+This is often the most time-critical 401(k) decision in a stock deal.
+
+- After closing, the buyer and the target are usually one controlled group. If the buyer has another defined contribution plan, it is generally an "alternative" (successor) plan, and the target's plan **cannot distribute elective deferrals** because of a termination ([IRS plan termination FAQs](https://www.irs.gov/Retirement-Plans/Retirement-Plans-FAQs-regarding-Plan-Terminations)).
+- Buyers who want the target's plan terminated therefore usually require the target's board to adopt the termination resolution **before** the closing date.
+- If that date is missed, the usual options are to merge the plan or keep it running.
+- See [Plan Termination](401k-plan-termination.md#successor-plan-limitations). Involve ERISA counsel early.
+
 ### Parties Involved
 
 | Party | Role |
@@ -81,8 +90,10 @@ Two or more plans combine into one:
 |---------|-------------|
 | Definition | Assets and liabilities of one plan transferred to another |
 | Surviving plan | Plan that continues after merger |
-| Merged plan | Plan that terminates upon merger |
+| Merged plan | Plan that ceases to exist as a separate plan upon merger |
 | Effective date | Date merger is complete |
+
+A plan **merger is not a plan termination**. A merger by itself does not require full vesting or create a distribution right. (Layoffs around the deal may separately cause a partial termination.)
 
 ### Plan Spin-Off
 
@@ -113,7 +124,7 @@ Complete termination of plan:
 |---------|-------------|
 | Full vesting | All participants become 100% vested |
 | Distribution | All assets distributed to participants |
-| IRS filing | May need to request determination letter |
+| IRS filing | May request determination letter (optional) |
 | DOL filing | Final Form 5500 |
 
 ---
@@ -151,11 +162,15 @@ Eligibility age           21            18            Use 18
 Service requirement       1 year        6 months      Use 6 months
 Entry dates               Semi-annual   Quarterly     Use quarterly
 Match formula             50% to 6%     100% to 4%    Evaluate
-Vesting schedule          3-yr cliff    6-yr graded   Must protect
+Vesting schedule          3-yr cliff    6-yr graded   Must protect*
 Loan provisions           Yes           No            Add loans
 Hardship                  Yes           Yes           Maintain
 Auto-enrollment           No            Yes           Add auto
 ```
+
+\*Accrued vested percentages cannot be reduced, and participants with at least 3 years of service must be allowed to keep the old schedule (IRC 411(a)(10)).
+
+Check whether either plan is subject to mandatory automatic enrollment (generally plans established on or after December 29, 2022). Merging can affect a grandfathered plan's status; see [T.D. 10061](https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a).
 
 ### Protected Benefits
 
@@ -198,7 +213,7 @@ Benefits that must be preserved:
 | Section 414(l) | Benefit preservation |
 | Allocation of assets | Based on account balances |
 | Vesting protection | Maintain vesting service |
-| Nondiscrimination | Cannot discriminate in selection |
+| Nondiscrimination | Remaining and new plans must each satisfy coverage and nondiscrimination rules |
 
 ### Spin-Off Asset Allocation
 
@@ -441,9 +456,9 @@ Integration (Months 6-12):
 | Notice | When Required |
 |--------|---------------|
 | Summary of Material Modifications | Plan changes |
-| Blackout notice | If rights suspended 3+ days |
+| Blackout notice | If rights suspended more than 3 consecutive business days |
 | QDIA notice | If default investment changes |
-| Safe harbor notice | If safe harbor provisions change |
+| Safe harbor notice | If safe harbor provisions change (mid-year changes are restricted; get advice first) |
 | 404(a)-5 fee disclosure | If investment/fee changes |
 
 ### Communication Timeline
@@ -451,21 +466,21 @@ Integration (Months 6-12):
 | Timing | Communication |
 |--------|---------------|
 | 60+ days before | Intent to change plans |
-| 45-30 days before | Blackout notice (if applicable) |
+| 60-30 days before | Blackout notice (if applicable) |
 | 30 days before | QDIA notice (if applicable) |
 | At change | SMM, enrollment materials |
 | After change | Confirmation, new account info |
 
 ### Blackout Notice Requirements
 
-When required (rights suspended 3+ days):
+When required (rights to direct investments, or to get loans or distributions, suspended for more than 3 consecutive business days):
 
 | Element | Requirement |
 |---------|-------------|
-| Timing | 30-60 days before blackout |
-| Content | Reason, dates, affected rights |
+| Timing | At least 30, not more than 60, days before blackout (limited exceptions, including some mergers and acquisitions) |
+| Content | Reason, dates, affected rights, advice to evaluate current investments, contact |
 | Method | Written notice |
-| Delivery | To affected participants |
+| Delivery | To affected participants and beneficiaries (and the issuer, if employer stock is affected) |
 
 ### Sample Communication Plan
 
@@ -509,6 +524,10 @@ Phase 4: Post-Conversion
 | HCE determination | May change HCE status |
 | Top-heavy | May affect determination |
 
+### Coverage Transition Relief
+
+IRC 410(b)(6)(C) generally treats a plan that met coverage before an acquisition or disposition as still meeting it until the end of the plan year following the plan year of the transaction. The relief can be lost if the plan or its coverage changes significantly. It covers coverage testing; confirm how other tests are affected with the TPA.
+
 ### Testing Considerations
 
 | Test | M&A Impact |
@@ -530,7 +549,7 @@ Phase 4: Post-Conversion
 
 | Situation | Filing Requirement |
 |-----------|-------------------|
-| Merged plan | Final 5500 for terminated plan |
+| Merged plan | Final 5500 for the merged-out plan, showing assets transferred to the surviving plan. The due date runs from the end of its short final year, not the surviving plan's year-end |
 | Surviving plan | Report merged assets |
 | Spin-off | Both plans file |
 | Short year | File for short period |
@@ -545,7 +564,7 @@ Phase 4: Post-Conversion
 |-----------|----------|
 | Different match formulas | Harmonize over time or maintain |
 | Different vesting | Cannot reduce vesting |
-| Different eligibility | Use most favorable |
+| Different eligibility | Choose terms that satisfy coverage and count prior service as required |
 | Different investments | Map or maintain |
 
 ### Issue: Legacy Benefits
@@ -636,4 +655,4 @@ Phase 4: Post-Conversion
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

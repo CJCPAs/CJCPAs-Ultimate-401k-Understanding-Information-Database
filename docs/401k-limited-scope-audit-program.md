@@ -2,7 +2,9 @@
 
 ## Complete Step-by-Step Checklist for Traditional Limited Scope Audits
 
-This comprehensive audit program provides a complete, step-by-step checklist for performing a traditional limited scope 401(k) plan audit under ERISA Section 103(a)(3)(C). Each section includes specific procedures, documentation requirements, and sign-off checkpoints.
+This audit program provides a step-by-step checklist for performing what was traditionally called a limited scope 401(k) plan audit under ERISA Section 103(a)(3)(C). Each section includes specific procedures, documentation requirements, and sign-off checkpoints.
+
+> **Terminology and report form:** For periods ending on or after December 15, 2021, SAS 136 (AU-C 703) calls this an "ERISA Section 103(a)(3)(C) audit." It is no longer treated as a scope limitation, and the report no longer ends in a disclaimer of opinion because of the certification. "Limited scope" is kept in this document only because many readers still search for it. Tailor this program to your assessed risks and firm methodology. See the [AICPA SAS 136 resource center](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center).
 
 ---
 
@@ -53,7 +55,7 @@ This comprehensive audit program provides a complete, step-by-step checklist for
 | 1.11 | Inquire about management integrity | | | |
 | 1.12 | Inquire about disagreements with management | | | |
 | 1.13 | Inquire about reason for auditor change | | | |
-| 1.14 | Inquire about fraud or illegal acts | | | |
+| 1.14 | Inquire specifically about identified or suspected fraud and noncompliance with laws and regulations (SAS 147) | | | |
 | 1.15 | Inquire about internal control communications | | | |
 | 1.16 | Document predecessor's responses | | | |
 | 1.17 | Evaluate responses for acceptance decision | | | |
@@ -81,7 +83,7 @@ This comprehensive audit program provides a complete, step-by-step checklist for
 | 2.1a | - Objective and scope of audit | | | |
 | 2.1b | - Responsibilities of management | | | |
 | 2.1c | - Responsibilities of auditor | | | |
-| 2.1d | - Limited scope election statement | | | |
+| 2.1d | - ERISA Section 103(a)(3)(C) election, and management's responsibility for determining that it is permissible | | | |
 | 2.1e | - Financial statement framework (GAAP) | | | |
 | 2.1f | - Expected form and content of reports | | | |
 | 2.1g | - Statement on limitations of audit | | | |
@@ -145,8 +147,8 @@ This comprehensive audit program provides a complete, step-by-step checklist for
 
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
-| 5.1 | Determine planning materiality (typically 1-3% of net assets) | | | |
-| 5.2 | Determine performance materiality (typically 50-75% of planning materiality) | | | |
+| 5.1 | Determine planning materiality (1-3% of net assets is a common rule of thumb, not a requirement; use judgment and firm policy) | | | |
+| 5.2 | Determine performance materiality (50-75% of planning materiality is a common rule of thumb) | | | |
 | 5.3 | Determine clearly trivial threshold | | | |
 | 5.4 | Document materiality calculations and basis | | | |
 
@@ -352,7 +354,8 @@ Conclusion:
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
 | 11.1 | Obtain certification letter from qualifying institution | | | |
-| 11.2 | Verify institution is a qualifying institution under DOL regulations | | | |
+| 11.2 | Evaluate management's determination that the institution is a qualified institution (regulated bank, trust company or insurance carrier; not a broker-dealer) | | | |
+| 11.2a | Confirm the certification states that the information is both complete **and** accurate ([29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5)) | | | |
 | 11.3 | Verify certification is signed by authorized official | | | |
 | 11.4 | Verify certification date is appropriate | | | |
 | 11.5 | Verify certification covers entire plan year | | | |
@@ -360,7 +363,8 @@ Conclusion:
 | 11.7 | Agree certified amounts to financial statements | | | |
 | 11.8 | Agree certified amounts to Form 5500 Schedule H | | | |
 | 11.9 | Identify any investments NOT covered by certification | | | |
-| 11.10 | Plan full scope testing for non-certified investments | | | |
+| 11.10 | Plan full audit testing for non-certified investments | | | |
+| 11.10a | Read the disclosures about certified investments and evaluate whether they comply with GAAP | | | |
 | 11.11 | Document conclusion on certification adequacy | | | |
 
 ### Certification Requirements Checklist
@@ -386,10 +390,11 @@ See [401k-certification-evaluation-checklist.md](401k-certification-evaluation-c
 | 12.6 | Verify deferral calculated per election and plan terms | | | |
 | 12.7 | Verify compensation used is correct definition | | | |
 | 12.8 | Calculate business days between payroll and deposit | | | |
-| 12.9 | Identify any late deposits (more than 7 business days for small plan, or ASAP for large) | | | |
+| 12.9 | Identify any late deposits (due as soon as amounts can reasonably be segregated; 7-business-day safe harbor applies only to plans with fewer than 100 participants at the beginning of the plan year; [29 CFR 2510.3-102](https://www.govinfo.gov/content/pkg/FR-2010-01-14/html/2010-430.htm)) | | | |
 | 12.10 | Trace deferrals to participant accounts | | | |
-| 12.11 | Test 402(g) limit monitoring for HCEs and maximum deferrers | | | |
-| 12.12 | Test catch-up contribution eligibility and limits | | | |
+| 12.11 | Test 402(g) limit monitoring for maximum deferrers (limit by year: see [Contribution Rules](401k-contribution-rules.md)) | | | |
+| 12.12 | Test catch-up contribution eligibility and limits, including the higher age 60-63 limit if the plan offers it | | | |
+| 12.12a | For 2026 and later, test that catch-ups are Roth for participants whose prior-year FICA wages from the employer exceeded the threshold ($150,000 of 2025 wages for 2026; $155,000 of 2026 wages for 2027; [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf)). This is a FICA wage test, not the HCE test | | | |
 | 12.13 | Document exceptions and conclusions | | | |
 
 #### Deferral Testing Template
@@ -419,7 +424,7 @@ See [401k-certification-evaluation-checklist.md](401k-certification-evaluation-c
 | 13.6d | - Compare to actual allocation | | | |
 | 13.7 | For safe harbor contributions: | | | |
 | 13.7a | - Verify safe harbor type and formula | | | |
-| 13.7b | - Verify safe harbor notice provided timely | | | |
+| 13.7b | - Verify safe harbor notice provided timely (match-based safe harbors; generally not required for nonelective safe harbors) | | | |
 | 13.7c | - Test allocation accuracy | | | |
 | 13.8 | Verify employer contributions deposited timely (tax filing deadline) | | | |
 | 13.9 | Test 415 limits for participants with high contributions | | | |
@@ -518,8 +523,8 @@ Verifications:
 | 15.1 | Obtain list of hardship distributions | | | |
 | 15.2 | Select sample for testing | | | |
 | 15.3 | For each hardship: | | | |
-| 15.3a | - Verify reason qualifies as safe harbor hardship | | | |
-| 15.3b | - Review supporting documentation | | | |
+| 15.3a | - Verify reason meets the plan's hardship definition (safe harbor list or facts and circumstances) | | | |
+| 15.3b | - Review supporting documentation, or the participant's self-certification if the plan permits it | | | |
 | 15.3c | - Verify amount limited to financial need | | | |
 | 15.3d | - Verify distribution from permitted sources | | | |
 | 15.3e | - Verify rollover was NOT permitted | | | |
@@ -530,9 +535,9 @@ Verifications:
 
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
-| 16.1 | Identify participants age 73+ (or 72 if reached 72 before 2023) | | | |
-| 16.2 | For each, verify employment status | | | |
-| 16.3 | If terminated/retired, verify RMD was calculated and distributed | | | |
+| 16.1 | Identify participants who have reached their RMD age (73 if born 1951-1959; 75 if born 1960 or later; 72 or 70½ for those born before 1951) | | | |
+| 16.2 | For each, verify employment status and whether the participant is a more-than-5% owner (owners cannot defer RMDs until retirement) | | | |
+| 16.3 | If terminated/retired, verify RMD was calculated and distributed (no lifetime RMD from designated Roth accounts for 2024 and later) | | | |
 | 16.4 | Recalculate RMD using correct life expectancy table | | | |
 | 16.5 | Compare to actual distribution | | | |
 | 16.6 | Document exceptions and conclusions | | | |
@@ -593,9 +598,9 @@ Verifications:
 | 19.4 | Select sample of outstanding loans | | | |
 | 19.5 | For each sample loan: | | | |
 | 19.5a | - Obtain loan agreement/promissory note | | | |
-| 19.5b | - Verify loan amount did not exceed 50% of vested balance | | | |
-| 19.5c | - Verify loan amount did not exceed $50,000 (less highest balance in prior 12 months) | | | |
-| 19.5d | - Verify repayment term ≤ 5 years (or 15 for residence) | | | |
+| 19.5b | - Verify new loan plus existing loans did not exceed 50% of vested balance (or $10,000 if greater and the plan permits) | | | |
+| 19.5c | - Verify new loan plus existing loans did not exceed $50,000, reduced by the excess of the highest balance in the prior 12 months over the balance on the loan date ([IRC 72(p)(2)](https://www.law.cornell.edu/uscode/text/26/72)) | | | |
+| 19.5d | - Verify repayment term ≤ 5 years (longer if used to buy a principal residence and the plan allows it) | | | |
 | 19.5e | - Verify level amortization | | | |
 | 19.5f | - Verify interest rate is reasonable | | | |
 | 19.5g | - Trace repayments to participant account | | | |
@@ -611,13 +616,14 @@ Loan Date: ____________  Loan Amount: $____________
 50% of Vested Balance Test:
   Vested Balance at Loan Date:    $____________
   50% Maximum:                    $____________
-  Loan Amount:                    $____________
+  New Loan + Existing Loans:      $____________
   Test Result:                    ☐ Pass  ☐ Fail
 
 $50,000 Maximum Test:
-  Highest Outstanding Balance (prior 12 months): $____________
-  $50,000 less highest balance:                  $____________
-  Loan Amount:                                   $____________
+  A. Highest Outstanding Balance (prior 12 months): $____________
+  B. Outstanding Balance on New Loan Date:          $____________
+  C. Limit: $50,000 - (A - B):                      $____________
+  D. New Loan + B (must not exceed C):              $____________
   Test Result:                                   ☐ Pass  ☐ Fail
 
 Repayment Term:
@@ -704,13 +710,13 @@ Current Status:
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
 | 23.1 | Verify fidelity bond in place | | | |
-| 23.2 | Verify bond amount adequate (10% of plan assets, max $500K) | | | |
-| 23.3 | Verify bond covers all plan officials | | | |
+| 23.2 | Verify bond amount adequate (10% of funds handled in the prior year; minimum $1,000; maximum $500,000, or $1,000,000 if the plan holds employer securities or is a pooled employer plan; [FAB 2008-04](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2008-04)) | | | |
+| 23.3 | Verify bond covers every person who handles plan funds | | | |
 | 23.4 | Verify SPD distributed to new participants within 90 days | | | |
-| 23.5 | Verify SAR distributed within 9 months of year-end | | | |
+| 23.5 | Verify SAR distributed within 9 months of year-end (or within 2 months after an extended Form 5500 due date) | | | |
 | 23.6 | Verify 404a-5 fee disclosures provided | | | |
-| 23.7 | Verify quarterly participant statements provided | | | |
-| 23.8 | For safe harbor plans, verify notice provided 30-90 days before year | | | |
+| 23.7 | Verify quarterly participant statements provided (and, for plan years beginning after 2025, the annual paper statement or a valid exception) | | | |
+| 23.8 | For match-based safe harbor plans, verify notice provided 30-90 days before year | | | |
 | 23.9 | For auto-enrollment, verify QDIA notice provided | | | |
 | 23.10 | For blackout periods, verify blackout notice provided | | | |
 | 23.11 | Document exceptions and conclusions | | | |
@@ -742,7 +748,7 @@ Current Status:
 
 ## Financial Statement Preparation Review
 
-### Balance Sheet Review
+### Statement of Net Assets Review
 
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
@@ -763,7 +769,7 @@ Current Status:
 | 27.2 | Agree investment income to certification | | | |
 | 27.3 | Agree distributions to tested amounts | | | |
 | 27.4 | Agree expenses to tested amounts | | | |
-| 27.5 | Verify net change reconciles to balance sheet | | | |
+| 27.5 | Verify net change reconciles to statement of net assets | | | |
 | 27.6 | Compare to prior year - investigate significant changes | | | |
 | 27.7 | Document review | | | |
 
@@ -807,12 +813,12 @@ Current Status:
 |------|-----------|---------|---------|------|
 | 30.1 | If late deposits identified, verify reported on schedule | | | |
 | 30.2 | Verify all elements included: | | | |
-| 30.2a | - Participant contributions transferred late | | | |
-| 30.2b | - Date contributions were withheld | | | |
-| 30.2c | - Date transmitted to trust | | | |
-| 30.2d | - Amount of lost earnings | | | |
-| 30.2e | - Lost earnings deposited | | | |
-| 30.2f | - Interest on lost earnings | | | |
+| 30.2a | - Participant contributions (and loan repayments) transferred late | | | |
+| 30.2b | - Contributions not yet corrected | | | |
+| 30.2c | - Contributions corrected outside VFCP | | | |
+| 30.2d | - Contributions pending correction in VFCP | | | |
+| 30.2e | - Contributions fully corrected under VFCP and PTE 2002-51 | | | |
+| 30.2f | Separately agree withholding dates, deposit dates and lost earnings to support (workpaper detail, not schedule columns) | | | |
 | 30.3 | Document review | | | |
 
 ---
@@ -845,7 +851,7 @@ Current Status:
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
 | 33.1 | Prepare management representation letter | | | |
-| 33.2 | Include all required representations | | | |
+| 33.2 | Include all required representations (AU-C 580 and AU-C 703), including the Section 103(a)(3)(C) election | | | |
 | 33.3 | Include any specific representations for matters in audit | | | |
 | 33.4 | Obtain signed letter dated as of report date | | | |
 | 33.5 | File executed representation letter | | | |
@@ -869,6 +875,7 @@ Current Status:
 | 35.3 | Draft communication to those charged with governance | | | |
 | 35.4 | Draft management letter points | | | |
 | 35.5 | Communicate with governance | | | |
+| 35.6 | Communicate reportable findings in writing to those charged with governance (AU-C 703) | | | |
 
 ### Engagement Quality Review (if applicable)
 
@@ -886,21 +893,24 @@ Current Status:
 
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
-| 37.1 | Prepare limited scope audit report per SAS 136 | | | |
+| 37.1 | Prepare ERISA Section 103(a)(3)(C) audit report per SAS 136 (AU-C 703) | | | |
 | 37.2 | Include all required elements: | | | |
 | 37.2a | - Title with "Independent Auditor" | | | |
 | 37.2b | - Appropriate addressee | | | |
-| 37.2c | - Basis for Disclaimer of Opinion paragraph | | | |
-| 37.2d | - Disclaimer of Opinion paragraph | | | |
-| 37.2e | - Reference to certification and information excluded | | | |
-| 37.2f | - Opinion on supplemental schedules | | | |
-| 37.2g | - Auditor's signature | | | |
-| 37.2h | - Auditor's address | | | |
-| 37.2i | - Date of report | | | |
+| 37.2c | - Scope and nature of the ERISA Section 103(a)(3)(C) audit (election, certified information, certifying institution) | | | |
+| 37.2d | - Two-part opinion: (1) amounts and disclosures not covered by the certification are presented fairly under GAAP; (2) certified investment information agrees to, or is derived from, the certification in all material respects | | | |
+| 37.2e | - Basis for opinion | | | |
+| 37.2f | - Responsibilities of management, including the election | | | |
+| 37.2g | - Auditor's responsibilities | | | |
+| 37.2h | - Other-matter section on the ERISA-required supplemental schedules | | | |
+| 37.2i | - Auditor's signature, city and state, and date of report | | | |
+| 37.2j | - No disclaimer of opinion because of the certification (a disclaimer is for a real scope limitation) | | | |
 | 37.3 | Partner/manager review of report | | | |
 | 37.4 | Issue final report | | | |
 
 ### Form 5500 Review
+
+**Timing:** Obtain and read a draft Form 5500 **before** dating the auditor's report, even though this section appears last.
 
 | Step | Procedure | W/P Ref | Done By | Date |
 |------|-----------|---------|---------|------|
@@ -936,4 +946,4 @@ Current Status:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

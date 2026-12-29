@@ -2,7 +2,9 @@
 
 ## Overview
 
-A limited scope audit is an audit of a 401(k) plan in which the auditor relies on a certification from a qualified institution (bank, trust company, or insurance carrier) for investment information. This is the most common type of 401(k) audit.
+A limited scope audit is an audit of a 401(k) plan in which the auditor relies on a certification from a qualified institution (bank, trust company, or insurance carrier) for investment information. It is a very common type of 401(k) audit.
+
+> **Current name:** Since SAS 136 (AU-C 703, periods ending on or after December 15, 2021), this is called an **ERISA Section 103(a)(3)(C) audit**. It is no longer reported as a scope limitation, and the auditor no longer disclaims an opinion because of the certification. This page keeps "limited scope" where readers are likely to search for it.
 
 ## Table of Contents
 
@@ -25,6 +27,7 @@ A limited scope audit is permitted under ERISA when:
 - Plan assets are held by a qualified institution
 - The institution provides certification
 - The certification meets DOL requirements
+- Management determines that the election is permissible and documents that determination
 
 ### How It Differs from Full Scope
 
@@ -34,13 +37,13 @@ A limited scope audit is permitted under ERISA when:
 | Investment existence | Verified by auditor | Certified by institution |
 | Investment valuation | Tested by auditor | Certified by institution |
 | Investment transactions | Tested by auditor | Certified (partially) |
-| Audit opinion | Unqualified possible | Disclaimer on certified items |
+| Audit opinion | One opinion on the financial statements | Two-part opinion (see [Auditor's Report](#auditors-report)); no disclaimer |
 | Cost | Higher | Lower |
 | Time | More | Less |
 
 ### Prevalence
 
-Approximately 95% of 401(k) plan audits are limited scope audits.
+This election is widely used where a qualified institution can certify the investments. No current, sourced percentage for 401(k) plans was found for this page, so none is given.
 
 ---
 
@@ -55,10 +58,8 @@ The plan administrator may elect to have the audit not extend to:
 
 ### DOL Regulations
 
-29 CFR 2520.103-8 specifies:
-- Who may certify
-- What must be certified
-- Form of certification
+- [29 CFR 2520.103-8](https://www.law.cornell.edu/cfr/text/29/2520.103-8) permits the election and describes the institutions and information it covers
+- [29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5) covers the certification itself: a written declaration, signed by an authorized person, that the information is complete and accurate
 
 ### Qualifying Institutions
 
@@ -68,7 +69,7 @@ The plan administrator may elect to have the audit not extend to:
 | Trust company | Regulated and examined |
 | Insurance carrier | Regulated and examined |
 | Broker-dealer | Generally not qualifying |
-| Mutual fund company | If through bank custodian |
+| Mutual fund company | Not on its own; a bank or trust company custodian must certify |
 
 ---
 
@@ -88,8 +89,9 @@ Must be:
 The certification must cover:
 - Accuracy of information
 - Completeness of information
-- Information prepared in accordance with GAAP
 - Specific investments held
+
+A certification covering only accuracy, or only completeness, is not enough. The regulation does not require the institution to state that the information was prepared in accordance with GAAP. Management remains responsible for whether certified amounts are measured, presented and disclosed under GAAP.
 
 ### Required Information
 
@@ -114,23 +116,19 @@ The certification should be:
 
 ### Sample Certification Language
 
-```
-We hereby certify that the following information concerning 
-[Plan Name] for the year ended December 31, 20XX is complete 
-and accurate as of the certification date:
+*Illustration only. The institution writes its own certification; have counsel or the auditor confirm it meets the regulation.*
 
-- The investment information shown on the attached statements
-- Such information was prepared in accordance with generally 
-  accepted accounting principles
-- The information includes:
-  - Fair value of investments as of December 31, 20XX
+```
+[Institution Name] hereby certifies, pursuant to 29 CFR 2520.103-5,
+that the attached statements for [Plan Name] for the year ended
+December 31, 20XX are complete and accurate. The statements include:
+
+  - Investments held and their values as of December 31, 20XX
   - Investment income for the year
   - Realized and unrealized gains and losses
   - Investment transactions during the year
 
-This certification is provided in accordance with 29 CFR 2520.103-8.
-
-[Signature]
+[Signature of person authorized to represent the institution]
 [Title]
 [Date]
 ```
@@ -141,7 +139,7 @@ This certification is provided in accordance with 29 CFR 2520.103-8.
 
 ### What Auditor Does NOT Test
 
-With valid certification:
+With a valid certification, for certified investments only:
 - Existence of investments
 - Valuation of investments
 - Investment income accuracy
@@ -170,7 +168,8 @@ Auditor must still:
 - Verify information agrees to records
 - Trace certified amounts to financial statements
 - Verify certification covers correct period
-- Ensure certification is from qualifying institution
+- Evaluate management's determination that the institution qualifies and the election is permissible
+- Read the investment disclosures and evaluate whether they comply with GAAP
 
 ### Testing Non-Certified Items
 
@@ -188,42 +187,50 @@ Items not covered by certification:
 
 ### Limited Scope Report Format
 
-Per SAS 136, the report includes:
+Under SAS 136 (AU-C 703), the report for a Section 103(a)(3)(C) audit is organized as follows:
 
-1. **Basis for Disclaimer paragraph**
-   - Describes the scope limitation
-   - References certification
+1. **Scope and nature of the ERISA Section 103(a)(3)(C) audit** - management elected this type of audit; identifies the certified information and the certifying institution
+2. **Opinion, in two parts**
+   - Amounts and disclosures *not* covered by the certification are presented fairly, in all material respects, in accordance with GAAP
+   - Certified investment information in the financial statements agrees to, or is derived from, in all material respects, the information the institution certified
+3. **Basis for opinion**
+4. **Responsibilities of management**, including the election and administering the plan
+5. **Auditor's responsibilities** for the audit
+6. **Other matter** - supplemental schedules required by ERISA
 
-2. **Disclaimer of Opinion**
-   - States auditor cannot express opinion
-   - Due to significance of certified information
+There is **no Basis for Disclaimer or Disclaimer of Opinion** because of the certification. That was the pre-SAS 136 format. A qualified opinion or disclaimer is still possible if there is a real scope limitation, such as missing contribution or participant records.
 
-3. **Opinion on Form and Content**
-   - Of supplemental schedules
-   - In relation to financial statements
+Sources: [AICPA SAS 136 resource center](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center); [BDO summary of SAS 136](https://www.bdo.com/insights/assurance/sas-136-what-plan-sponsors-need-to-know-about-upcoming-changes-to-erisa-plan-audits).
 
 ### Sample Limited Scope Language
 
+*Simplified paraphrase to show the structure. It is not AICPA text and is not complete. Use the illustrative reports in the current AU-C 703 and the AICPA Employee Benefit Plans guide when issuing a report.*
+
 ```
-Basis for Disclaimer of Opinion
+Scope and Nature of the ERISA Section 103(a)(3)(C) Audit
 
-As permitted by 29 CFR 2520.103-8 of the Department of Labor's 
-Rules and Regulations for Reporting and Disclosure under ERISA, 
-the plan administrator instructed us not to perform, and we did 
-not perform, any auditing procedures with respect to the 
-information summarized in Note X, which was certified by 
-[Institution Name], the trustee of the Plan, except for 
-comparing the information with the related financial statements 
-and supplemental schedules.
+We audited the financial statements of [Plan Name], subject to ERISA.
+As ERISA Section 103(a)(3)(C) permits, management elected that our
+audit need not extend to investment information certified as complete
+and accurate by [Institution Name], a qualified institution.
 
-Disclaimer of Opinion
+Opinion
 
-Because of the significance of the matter described in the 
-Basis for Disclaimer of Opinion section, we are unable to 
-obtain sufficient appropriate audit evidence to provide a 
-basis for an audit opinion on the financial statements as 
-a whole. Accordingly, we do not express an opinion on these 
-financial statements.
+Based on our audit and the procedures we performed on the certified
+information, in our opinion:
+
+  - the amounts and disclosures in the financial statements, other
+    than those agreed to or derived from the certified information,
+    are presented fairly, in all material respects, in accordance
+    with GAAP; and
+
+  - the information in the financial statements about assets held by
+    and certified by [Institution Name] agrees to, or is derived
+    from, in all material respects, the information the institution
+    prepared and certified.
+
+[Followed by: Basis for Opinion; Responsibilities of Management;
+Auditor's Responsibilities; Other Matter - Supplemental Schedules]
 ```
 
 ---
@@ -235,8 +242,10 @@ financial statements.
 Full scope audit required when:
 - No qualifying institution holds assets
 - Certification not obtained
-- Plan holds non-certifiable investments
+- The plan files Form 11-K with the SEC (the election is not acceptable for that filing)
 - Plan administrator doesn't elect limited scope
+
+If only some investments are uncertified, the election can still cover the certified ones. The auditor fully tests the rest.
 
 ### Reasons to Choose Full Scope
 
@@ -248,6 +257,8 @@ Even when limited scope available:
 - Regulatory pressure
 
 ### Cost Comparison
+
+*Rough illustrative ranges only. They are unsourced estimates, not survey data; obtain current quotes.*
 
 | Plan Size | Limited Scope | Full Scope |
 |-----------|---------------|------------|
@@ -321,12 +332,12 @@ Maintain records of:
 
 | Gap | Handling |
 |-----|----------|
-| Partial year coverage | Full scope for uncovered period |
+| Partial year coverage (for example, a mid-year custodian change) | First ask each institution that held assets to certify its own period. Together they can cover the year. Audit in full any period or asset that stays uncertified |
 | Missing investments | Test uncertified investments |
 | Multiple custodians | Get multiple certifications |
 | Non-qualifying institution | Full scope for those assets |
 
-**See Also:** [Case Study 13: Mid-Year TPA Change with Partial Certification](401k-case-studies.md#case-study-13-mid-year-tpa-change-with-partial-certification) - Detailed guidance on handling a hybrid audit when certification is only available for part of the plan year due to a service provider change.
+**See Also:** [Case Study 13: Mid-Year TPA Change with Partial Certification](401k-case-studies.md#case-study-13-mid-year-tpa-change-with-partial-certification) - When two institutions can each certify their own part of the year, and how a hybrid audit works when one of them will not.
 
 ### Reconciliation Issues
 
@@ -343,7 +354,7 @@ Maintain records of:
 
 ### Key Changes
 
-SAS 136 (effective December 15, 2021) brought:
+SAS 136 (effective for periods ending on or after December 15, 2021) brought:
 - Enhanced reporting requirements
 - New procedures on certified information
 - Updated report format
@@ -353,9 +364,10 @@ SAS 136 (effective December 15, 2021) brought:
 
 | Change | Impact |
 |--------|--------|
-| Report format | New structure and language |
-| Procedures | Enhanced procedures on certification |
-| Communications | More governance communication |
+| Report format | Two-part opinion replaced the disclaimer |
+| Procedures | Evaluate management's assessment of the certification; read a draft Form 5500 before dating the report |
+| Management | Must determine and acknowledge that the election is permissible, the institution qualifies, the certification meets the regulation, and certified information is properly measured, presented and disclosed |
+| Communications | Reportable findings communicated in writing to governance |
 | Documentation | Additional requirements |
 
 ---
@@ -366,10 +378,10 @@ SAS 136 (effective December 15, 2021) brought:
 - [Audit Requirements](401k-audit-requirements.md)
 - [Audit Reports](401k-audit-reports.md)
 - [Audit Process](401k-audit-process.md)
-- [Case Studies](401k-case-studies.md) - Real-world scenarios including:
+- [Case Studies](401k-case-studies.md) - Illustrative scenarios including:
   - Case Study 2: Invalid Certification
   - Case Study 13: Mid-Year TPA Change with Partial Certification
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

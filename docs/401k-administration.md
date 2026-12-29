@@ -136,7 +136,7 @@ The Plan Administrator may delegate duties:
 | Step | Timeline | Responsibility |
 |------|----------|----------------|
 | Identify eligibility | Before entry date | HR/Administrator |
-| Provide SPD | Within 90 days of eligibility | Administrator |
+| Provide SPD | Within 90 days of becoming a participant | Administrator |
 | Provide enrollment materials | Before entry date | Administrator |
 | Process elections | By entry date | Recordkeeper |
 | Verify beneficiary designations | At enrollment | Administrator |
@@ -147,10 +147,10 @@ For plans with automatic enrollment:
 
 | Component | Requirement |
 |-----------|-------------|
-| Default deferral rate | As specified in plan (e.g., 3%) |
-| Auto-escalation | Annual increases (if applicable) |
+| Default deferral rate | As specified in plan (e.g., 3%). Plans established on or after December 29, 2022 are generally required to auto-enroll at 3%-10%, for plan years beginning after December 31, 2024 ([IRC 414A final regulations](https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a)); see [SECURE 2.0](401k-secure-2-0.md) for exemptions |
+| Auto-escalation | Annual increases (if applicable; required for plans subject to IRC 414A) |
 | QDIA | Qualified default investment |
-| Notice | 30+ days before each plan year |
+| Notice | Generally 30-90 days before each plan year (for a new hire, a reasonable period before the first deferral) |
 | Opt-out | Allow participant choice |
 
 ### Election Changes
@@ -192,16 +192,16 @@ When employees terminate:
 
 #### DOL Safe Harbor
 
-Contributions deposited within 7 business days:
-- Small plans (under 100 participants)
-- Creates rebuttable presumption of compliance
+Contributions deposited within 7 business days ([29 CFR 2510.3-102](https://www.govinfo.gov/content/pkg/FR-2010-01-14/html/2010-430.htm)):
+- Available only to small plans (fewer than 100 participants at the beginning of the plan year)
+- Deposits within the window are deemed timely
 
 #### Large Plans
 
-Contributions must be deposited:
-- As soon as administratively feasible
-- Generally within 1-3 business days
-- Same timeline used consistently
+The 7-business-day safe harbor does not apply. Contributions must be deposited:
+- As soon as they can reasonably be segregated from the employer's general assets
+- There is no fixed number of days in the rule. In practice, the DOL looks at how quickly the employer has shown it can deposit, often a few business days
+- One late payroll is still late, even if the others were on time
 
 #### Maximum Deadline
 
@@ -240,9 +240,9 @@ Monthly reconciliation should verify:
 | Error Type | Correction Method |
 |------------|-------------------|
 | Late deposit | Lost earnings calculation |
-| Missed deferral | Corrective contribution + earnings |
+| Missed deferral | Employer QNEC, generally 50% of the missed deferral (25% or 0% if an EPCRS safe harbor applies), plus the full missed match and earnings |
 | Incorrect match | Corrective contribution or refund |
-| Over contribution | Refund with earnings |
+| Over contribution | Depends on the limit exceeded; 402(g) excesses are refunded with earnings by April 15 |
 | Wrong participant | Transfer with earnings |
 
 ---
@@ -253,12 +253,13 @@ Monthly reconciliation should verify:
 
 | Disclosure | Timing | Content |
 |------------|--------|---------|
-| SPD | Within 90 days of eligibility | Plan terms and rights |
+| SPD | Within 90 days of becoming a participant | Plan terms and rights |
 | SMM | 210 days after plan year of change | Material modifications |
 | SAR | 9 months after plan year end | Financial summary |
 | Fee disclosure (404a-5) | Initial and annual | Fees and expenses |
 | Benefit statement | Quarterly (participant-directed) | Account information |
-| QDIA notice | 30+ days before plan year | Default investment info |
+| QDIA notice | At least 30 days before the first default investment, and at least 30 days before each plan year | Default investment info |
+| Paper benefit statement | At least one per calendar year, plan years beginning after December 31, 2025, unless an e-delivery exception applies ([FAB 2026-02](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2026-02)) | Account information |
 
 ### Communication Best Practices
 
@@ -316,25 +317,25 @@ Monthly reconciliation should verify:
 |-------|---------------------|
 | January | Prior year close, begin testing |
 | February | Finalize testing data |
-| March | ADP/ACP correction deadline (QNEC) |
-| March 15 | ADP/ACP refund deadline (no tax) |
-| April | Top-heavy determination |
-| July 31 | Form 5500 due (or extension) |
-| September | SAR distribution deadline |
-| October | Safe harbor notice |
+| March 15 | ADP/ACP refund deadline without the 10% excise tax (June 30 for certain eligible automatic contribution arrangements) |
+| April | Top-heavy determination review |
+| April 15 | Refund of excess deferrals over the 402(g) limit |
+| July 31 | Form 5500 due (or file Form 5558). The 2026 plan year is due August 2, 2027 because July 31 is a Saturday |
+| September 30 | SAR distribution deadline (December 15 if the Form 5500 was extended) |
 | October 15 | Extended Form 5500 due |
-| November | 404a-5 annual notice |
-| December | Year-end contributions |
+| October-November | 404a-5 annual disclosure (at least once in any 14-month period) |
+| By December 1 | Safe harbor match, QDIA and automatic enrollment notices for next year (safe harbor nonelective plans generally no longer need the annual safe harbor notice) |
+| December 31 | Last day to correct a prior-year ADP/ACP failure (refund or QNEC) under the plan's 12-month correction period; RMDs due |
 
 ### Testing Requirements
 
 | Test | Frequency | Deadline |
 |------|-----------|----------|
-| ADP/ACP | Annual | 2.5 months for QNEC |
-| Top-Heavy | Annual | Prior year end |
-| Coverage (410(b)) | Annual | Plan year end |
-| 415 Limits | Per contribution | Ongoing |
-| 402(g) Limit | Annual | Prior year amounts |
+| ADP/ACP | Annual | Refunds within 2.5 months after plan year-end to avoid the 10% excise tax; final correction (refund or QNEC) within 12 months after plan year-end ([IRS Fix-It Guide](https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-the-plan-failed-the-401k-adp-and-acp-nondiscrimination-tests)) |
+| Top-Heavy | Annual | Measured on the last day of the prior plan year (last day of the first plan year for a new plan) |
+| Coverage (410(b)) | Annual | Tested for the plan year; corrective amendments within 9.5 months after year-end |
+| 415 Limits | Annual | Limitation year; monitor through the year |
+| 402(g) Limit | Annual | Participant's calendar tax year; excess refunded by April 15 |
 
 ### Monitoring Checklist
 
@@ -366,11 +367,13 @@ Annually:
 
 ### Document Retention
 
+ERISA section 107 requires records supporting the Form 5500 to be kept for at least 6 years after the filing date. Records needed to determine benefits (ERISA section 209) should be kept as long as they may be relevant. The periods below are common practice built on those rules.
+
 | Document Type | Retention Period |
 |---------------|------------------|
 | Plan document and amendments | Permanent |
 | Trust agreement | Permanent |
-| Form 5500 filings | 6 years |
+| Form 5500 filings and supporting records | At least 6 years after filing |
 | Participant records | 6 years after final distribution |
 | Investment records | 6 years |
 | Meeting minutes | 6 years |
@@ -436,7 +439,7 @@ Essential elements:
 
 | Area | Best Practice |
 |------|---------------|
-| Contributions | Same-day processing |
+| Contributions | Same-day or next-day processing |
 | Distributions | 3-5 business day turnaround |
 | Loan processing | 3-5 business days |
 | Elections | Next payroll effective |
@@ -534,10 +537,11 @@ Even with outsourcing, plan sponsor retains:
 
 | Failure | Correction Program |
 |---------|-------------------|
-| Operational error | Self-Correction (SCP) |
-| Plan document error | VCP |
-| Audit discovered | Audit CAP |
-| DOL error | VFCP |
+| Operational error | Self-Correction (SCP) if eligible, otherwise VCP |
+| Plan document error | SCP for many eligible inadvertent failures since [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), otherwise VCP. Failure to adopt an initial written plan is not eligible for SCP |
+| Found on IRS examination | Audit CAP (SCP may still be available for some failures) |
+| Fiduciary breach (e.g., late deposits) | DOL VFCP, including its self-correction component |
+| Late Form 5500 | DFVCP |
 
 ### Participant Communication Issues
 
@@ -565,7 +569,7 @@ Even with outsourcing, plan sponsor retains:
 
 | Metric | Target |
 |--------|--------|
-| Contribution timeliness | <3 business days |
+| Contribution timeliness | As fast as the employer can reasonably segregate the funds (often <3 business days) |
 | Distribution timeliness | <5 business days |
 | Data accuracy | >99% |
 | Participant satisfaction | >85% |
@@ -593,4 +597,4 @@ Even with outsourcing, plan sponsor retains:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*
