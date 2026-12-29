@@ -97,7 +97,7 @@ The Act contains over 90 provisions affecting:
 | Emergency savings accounts | 2024 | PLESA accounts, for non-HCEs |
 | Roth employer contributions | 2023 | Employer Roth contributions |
 | Self-certification for hardship | 2023 | Participant self-certifies |
-| Emergency withdrawals | 2024 | Up to $1,000 a year without the 10% additional tax; income tax still applies ([Notice 2024-55](https://irs.gov/pub/irs-drop/n-24-55.pdf)) |
+| Emergency withdrawals | 2024 | Up to $1,000 a year without the 10% additional tax; income tax still applies ([Notice 2024-55](https://www.irs.gov/pub/irs-drop/n-24-55.pdf)) |
 | Domestic abuse withdrawals | 2024 | No 10% additional tax; lesser of 50% of the vested balance or $10,500 (2026), $10,900 (2027) |
 | Terminal illness | After 12/29/2022 | An exception to the 10% additional tax, with physician certification; the person must otherwise be eligible for a distribution |
 | Higher small-balance cash-out limit | 2024 | Plan may raise its limit from $5,000 to as much as $7,000 |
@@ -105,7 +105,7 @@ The Act contains over 90 provisions affecting:
 | Starter 401(k) plans | 2024 | Simplified new plan option |
 | Retroactive first-year deferrals | Plan years after 12/29/2022 | Sole proprietors with no employees may make first-year deferrals up to the tax filing date |
 | Military spouse credit | Tax years after 12/29/2022 | A tax **credit** for small employers that offer early eligibility, not a plan mandate |
-| Long-term care premium distributions | After 12/29/2025 | Up to the least of the premium, 10% of the vested balance, or $2,600 (2026) ([Notice 2026-33](https://www.irs.gov/irb/2026-24_IRB)) |
+| Long-term care premium distributions | After 12/29/2025 | Up to the least of the premium, 10% of the vested balance, or the cap: $2,600 (2025 and 2026), $2,700 (2027) ([Notice 2026-33](https://www.irs.gov/pub/irs-drop/n-26-33.pdf)) |
 
 ---
 
@@ -613,7 +613,7 @@ Section 305 is now carried into the IRS correction program by **Rev. Proc. 2026-
 
 **VCP:** submissions and user fees continue. SECURE 2.0 did not cut the fees. See [Correction Programs](401k-correction-programs.md).
 
-Sources: [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), [Milliman summary](https://www.milliman.com/en/insight/irs-revenue-procedure-2026-34-epcrs-correction-procedures).
+Source: [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), sections 7 and 8.
 
 ### Form 5500 Late Filing Penalties
 

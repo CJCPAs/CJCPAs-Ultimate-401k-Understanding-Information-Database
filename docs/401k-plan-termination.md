@@ -451,7 +451,7 @@ ERISA requires a prudent search. DOL's January 2021 best practices list examples
 | Option | Description |
 |--------|-------------|
 | Automatic IRA rollover | The usual default for a terminated plan, any balance ([29 CFR 2550.404a-3](https://www.law.cornell.edu/cfr/text/29/2550.404a-3)) |
-| PBGC program | For terminating plans; DOL will not pursue fiduciaries who use it in good faith after a diligent search ([FAB 2021-01](https://dol.gov/sites/dolgov/files/ebsa/pdf_files/2021-01.pdf)) |
+| PBGC program | For terminating plans; DOL will not pursue fiduciaries who use it in good faith after a diligent search ([FAB 2021-01](https://www.dol.gov/sites/dolgov/files/ebsa/pdf_files/2021-01.pdf)) |
 | State unclaimed property fund | Limited. Mainly balances of $1,000 or less ([FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) conditions), and voluntary, not required |
 | Bank account | Federally insured account in the person's name; limited, mainly balances of $1,000 or less |
 

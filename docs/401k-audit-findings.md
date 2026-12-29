@@ -566,7 +566,7 @@ Risk: Unauthorized or incorrect distributions
 **Requirements:**
 - Established practices and procedures to promote compliance
 - Failure is not egregious, is not a diversion or misuse of plan assets, and is not a failure to adopt an initial written plan
-- Correction within a reasonable period. Correction is deemed timely by the later of the end of the third plan year after the failure year or 18 months after identification ([summary](https://www.milliman.com/en/insight/irs-revenue-procedure-2026-34-epcrs-correction-procedures))
+- Correction within a reasonable period. Correction is deemed timely by the later of the end of the third plan year after the failure year or 18 months after identification ([Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), section 7.05)
 - No IRS filing or fee; keep documentation of the correction
 
 #### Voluntary Correction Program (VCP)

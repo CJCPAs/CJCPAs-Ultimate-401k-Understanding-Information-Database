@@ -565,7 +565,7 @@ The IRS can waive the tax for reasonable error; see Form 5329 and its instructio
 
 ### Overview
 
-The current EPCRS rules are in [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), generally effective October 22, 2026. It replaced Rev. Proc. 2021-30. The details below come from practitioner summaries of the new procedure ([Milliman](https://www.milliman.com/en/insight/irs-revenue-procedure-2026-34-epcrs-correction-procedures), [Thompson Hine](https://www.thompsonhine.com/insights/the-fine-print-on-self-correction-what-changed-in-the-final-epcrs-rules-and-what-plan-sponsors-need-to-know/)), so confirm them in the procedure itself before relying on them.
+The current EPCRS rules are in [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), generally effective October 22, 2026. It replaced Rev. Proc. 2021-30. Section numbers below refer to the 2026 procedure.
 
 Employee Plans Compliance Resolution System allows correction of plan errors:
 
@@ -581,7 +581,7 @@ Employee Plans Compliance Resolution System allows correction of plan errors:
 
 - The failure is an "eligible inadvertent failure," which can include many operational, document, demographic, employer-eligibility, and participant loan failures
 - The plan had reasonable compliance practices and procedures in place
-- Not available for egregious failures, diversion or misuse of plan assets, or failure to adopt a written plan in the first place
+- Not available for egregious failures, diversion or misuse of plan assets, failure to adopt a written plan in the first place, or significant failures in a terminated plan (section 7.03)
 - A favorable IRS letter is no longer a precondition for qualified plans
 
 #### Correction Timing
@@ -591,7 +591,7 @@ Employee Plans Compliance Resolution System allows correction of plan errors:
 | Insignificant | Any time |
 | Significant | Within a reasonable period after it is identified. Treated as timely if corrected by the later of the end of the 3rd plan year after the year of the failure, or 18 months after identification |
 
-If the IRS has already opened an examination, or given notice of one, self-correction may be limited. Get advice before relying on SCP.
+If the IRS has already opened an examination, or given notice of one, only insignificant operational failures and failures you had already specifically committed to correct can be self-corrected (sections 7.05(2) and 8). Get advice before relying on SCP.
 
 #### SCP Corrections
 

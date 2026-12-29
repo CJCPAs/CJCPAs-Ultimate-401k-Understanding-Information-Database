@@ -40,7 +40,7 @@ A curated collection of official resources, regulatory guidance, and professiona
 |----------|-----|-------------|
 | **Fiduciary Responsibilities** | https://www.dol.gov/general/topic/retirement/fiduciaryresp | Understanding fiduciary duties |
 | **Meeting Your Fiduciary Responsibilities** | https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/meeting-your-fiduciary-responsibilities.pdf | Fiduciary guidance booklet |
-| **401(k) Plan Fee Disclosure Tool** | https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/erisa/plan-fee-disclosure | Fee disclosure guidance |
+| **Understanding Retirement Plan Fees and Expenses** | https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/understanding-retirement-plan-fees-and-expenses | DOL guide to plan fees |
 
 ### Correction Programs
 
@@ -99,8 +99,8 @@ A curated collection of official resources, regulatory guidance, and professiona
 |----------|-----|-------------|
 | **EPCRS Overview** | https://www.irs.gov/retirement-plans/epcrs-overview | Employee Plans Compliance Resolution System |
 | **Revenue Procedure 2026-34** | https://www.irs.gov/pub/irs-drop/rp-26-34.pdf | Current EPCRS guidance, effective October 22, 2026 (replaced Rev. Proc. 2021-30) |
-| **Self-Correction (SCP)** | https://www.irs.gov/retirement-plans/self-correction-program | Self-correction guidance |
-| **Voluntary Correction (VCP)** | https://www.irs.gov/retirement-plans/voluntary-correction-program | VCP submission guidance |
+| **Self-Correction (SCP)** | https://www.irs.gov/retirement-plans/correcting-plan-errors-self-correction-program-scp-general-description | Self-correction guidance |
+| **Voluntary Correction (VCP)** | https://www.irs.gov/retirement-plans/voluntary-correction-program-general-description | VCP submission guidance |
 | **VCP User Fees** | https://www.irs.gov/retirement-plans/voluntary-correction-program-vcp-fees | Current fee schedule |
 | **Fix-It Guides** | https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide | Common errors and fixes |
 
@@ -109,8 +109,8 @@ A curated collection of official resources, regulatory guidance, and professiona
 | Resource | URL | Description |
 |----------|-----|-------------|
 | **ADP/ACP Testing** | https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-the-plan-failed-the-401k-adp-and-acp-nondiscrimination-tests | Testing guidance |
-| **Top-Heavy Plans** | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-top-heavy-plan | Top-heavy rules |
-| **Coverage (410(b))** | https://www.irs.gov/retirement-plans/coverage-minimum-participation-410b-regulations | Coverage testing |
+| **Top-Heavy Plans** | https://www.irs.gov/retirement-plans/is-my-401k-top-heavy | Top-heavy rules |
+| **Coverage (410(b))** | https://www.irs.gov/retirement-plans/a-guide-to-common-qualified-plan-requirements | Coverage and other qualification requirements |
 
 ### Forms & Publications
 
@@ -127,7 +127,7 @@ A curated collection of official resources, regulatory guidance, and professiona
 
 | Resource | URL | Description |
 |----------|-----|-------------|
-| **SECURE 2.0 Overview** | https://www.irs.gov/retirement-plans/secure-20 | IRS SECURE 2.0 page |
+| **Employee Plans News** | https://www.irs.gov/retirement-plans/employee-plans-news | IRS updates, including SECURE 2.0 amendment deadlines |
 | **Notice 2024-02** | https://www.irs.gov/pub/irs-drop/n-24-02.pdf | SECURE 2.0 Q&A guidance |
 | **Roth Catch-Up Final Regulations (T.D. 10033)** | https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm | Catch-up contributions, including mandatory Roth for high earners |
 | **Automatic Enrollment Final Regulations (T.D. 10061)** | https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a | IRC 414A mandate for newer plans |

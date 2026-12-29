@@ -54,15 +54,17 @@ Employee Plans Compliance Resolution System, currently [Rev. Proc. 2026-34](http
 
 SECURE 2.0 section 305, now built into Rev. Proc. 2026-34, widened SCP. It covers **eligible inadvertent failures**: failures that happened despite having established practices and procedures reasonably designed to comply. These can include many operational, document, demographic, employer-eligibility and participant loan failures.
 
-SCP does **not** cover:
-- Egregious failures
-- Diversion or misuse of plan assets, or abusive tax avoidance
+SCP does **not** cover (section 7.03):
 - Failure to adopt a written plan in the first place
+- Egregious failures, diversion or misuse of plan assets, or abusive tax avoidance
+- Significant failures in a terminated plan, or failures in an orphan plan
+- Correcting by a retroactive amendment that is less favorable to participants than the original terms
+- Certain ESOP and section 412(e)(3) plan failures
 
 Other points:
 - A plan document alone is not evidence of practices and procedures
 - A favorable IRS letter is no longer a precondition for qualified and 403(b) plans
-- If the plan is already under IRS examination (including notice of an upcoming exam), SCP may no longer be available for a failure you had not already identified and committed to correct. Get professional help before relying on it
+- **If the plan is already under IRS examination** (including notice of an upcoming exam), insignificant operational failures can still be self-corrected. Other failures qualify only if you had already shown a specific commitment to correct that failure. Having an annual audit, or a general intention to fix errors, is not enough (sections 7.05(2) and 8). Get professional help before relying on it
 
 ### Correction Period
 
@@ -71,7 +73,9 @@ Other points:
 | Insignificant | Reasonable period |
 | Significant | Reasonable period after the failure is identified. Treated as timely if corrected by the **later** of the end of the 3rd plan year after the year of the failure, or 18 months after identification |
 
-Sources: [Milliman](https://www.milliman.com/en/insight/irs-revenue-procedure-2026-34-epcrs-correction-procedures) and [Venable](https://www.venable.com/insights/publications/2026/11/irs-overhauls-epcrs-secure-2-0-expanded) summaries. Read the revenue procedure itself for the exact conditions and exceptions.
+The 18-month and 3rd-plan-year dates are a safe harbor for "reasonable period." Employer eligibility failures have their own rule: stop contributions by the end of the 6th month after the failure is identified.
+
+Source: [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), sections 7 and 8. Exceptions apply, so read the section for your failure type.
 
 ### What Makes Failure "Insignificant"?
 
@@ -176,7 +180,7 @@ Failures with no schedule (such as excluded employees) are described in the subm
 
 ### Anonymous Submission
 
-The old "John Doe" anonymous submission ended January 1, 2022. Rev. Proc. 2021-30 replaced it with a free, anonymous **VCP pre-submission conference**, where a representative can discuss a proposed correction method with the IRS before filing. We have not confirmed how Rev. Proc. 2026-34 treats these conferences, so check it before relying on one.
+The old "John Doe" anonymous submission ended January 1, 2022. A free **VCP pre-submission conference** is still available under [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), section 9.01, and the request can be anonymous. A representative asks for it on Form 8950 through Pay.gov. It covers only failures that are eligible for VCP, and only correction methods that are not already safe harbors in the procedure's appendices. The IRS decides whether to hold one.
 
 ---
 
@@ -351,14 +355,20 @@ After 12 months, correct under EPCRS.
 5. Add earnings to both
 6. The QNEC is always 100% vested; the corrective match follows the rules of the revenue procedure and plan document
 
-**The QNEC can be reduced** if correct deferrals start promptly and a notice is given to the employee within 45 days:
+**The QNEC can be reduced** if correct deferrals start in time and a notice is given to the employee within 45 days after they start:
 
-| Situation | QNEC |
-|-----------|------|
-| Automatic enrollment or escalation error, correct deferrals begin within 9½ months after the end of the plan year of the failure | 0% (missed match and earnings are still owed) |
-| Other errors, correct deferrals begin by the end of the 3rd plan year after the failure | 25% |
+| Situation | Correct deferrals must begin by | QNEC |
+|-----------|---------------------------------|------|
+| Employee is subject to automatic enrollment or escalation | The first pay date on or after the end of the 9½ months following the plan year of the failure | 0% |
+| Any missed or incorrect deferral lasting **3 months or less** | The first pay date on or after the last day of the 3-month period that starts when the failure first occurred | 0% |
+| Longer failures, or the conditions above were missed | The first pay date on or after the last day of the 3rd plan year after the plan year of the failure | 25% |
 
-Conditions are summarized from secondary sources on Rev. Proc. 2026-34. The earlier no-QNEC rule for exclusions of up to 3 months is reported to have been eliminated, so do not rely on it without reading the current text.
+In every row:
+- **If the employee tells you about the error, the deadline moves up** to the first pay date on or after the end of the month after the month you were told
+- The missed match and earnings are still owed. They count as timely if made by the last day of the 12th month after the month correct deferrals began
+- The notice must describe the failure, say that correct deferrals have started, say that the missed match has been or will be made, explain that the employee may increase deferrals to catch up, and give a plan contact
+
+Source: [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), Appendix A, sections .05(8) and .05(9). An older, separate rule in Appendix B of Rev. Proc. 2021-30 for brief exclusions was removed. The 3-month rule in the table is the one that still applies.
 
 ### Operational Failure - Eligibility
 

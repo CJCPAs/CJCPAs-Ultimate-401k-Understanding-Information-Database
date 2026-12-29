@@ -33,7 +33,7 @@ One page for the dollar limits, thresholds, penalties and fees used across this 
 | HCE pay threshold (**pay in this year sets next year's status**) | 414(q) | $155,000 | $160,000 | $160,000 | **$170,000** |
 | Key employee, officer pay | 416(i) | $220,000 | $230,000 | $235,000 | **$245,000** |
 | Roth catch-up wage threshold, applied to **prior-year** wages | 414(v)(7) | n/a | n/a | $150,000 | **$155,000** |
-| Emergency savings account (PLESA) balance cap | 402A(e) | $2,500 | $2,500 | $2,600 | not confirmed |
+| Emergency savings account (PLESA) balance cap | 402A(e) | $2,500 | $2,500 | $2,600 | **$2,700** |
 | Social Security wage base | | $168,600 | $176,100 | $184,500 | $192,300 |
 
 Annual additions are also limited to 100% of compensation. A plan can set lower limits than these.
@@ -108,11 +108,11 @@ This is **not** the HCE test. The amounts are different, the definition of pay i
 | Item | 2024 | 2025 | 2026 | 2027 |
 |------|------|------|------|------|
 | Emergency personal expense, per calendar year | $1,000 | $1,000 | $1,000 | $1,000 (not indexed) |
-| Domestic abuse (or 50% of vested balance, if less) | $10,000 | not confirmed | $10,500 | $10,900 |
-| Long-term care premiums (or the premium, or 10% of vested balance, if less) | n/a | $2,500 (after December 29, 2025) | $2,600 | not confirmed |
+| Domestic abuse (or 50% of vested balance, if less) | $10,000 | $10,300 | $10,500 | $10,900 |
+| Long-term care premiums (or the premium, or 10% of vested balance, if less) | n/a | $2,600 (after December 29, 2025) | $2,600 | $2,700 |
 | Mandatory cash-out ceiling a plan may set | $7,000 | $7,000 | $7,000 | $7,000 |
 
-All are optional plan features. "Not confirmed" means we did not find a reliable source, so look it up before using it. Rules: [Distributions](401k-distributions.md).
+All are optional plan features. Rules: [Distributions](401k-distributions.md).
 
 ---
 
@@ -121,11 +121,11 @@ All are optional plan features. "Not confirmed" means we did not find a reliable
 | Limit | 2024 | 2025 | 2026 | 2027 |
 |-------|------|------|------|------|
 | SIMPLE deferral | $16,000 | $16,500 | $17,000 | $17,500 |
-| SIMPLE deferral, certain employers with a higher limit | not confirmed | not confirmed | $18,100 | $19,100 |
+| SIMPLE deferral, certain employers with a higher limit | $17,600 | $17,600 | $18,100 | $19,100 |
 | SIMPLE catch-up, 50+ | $3,500 | $3,500 | $4,000 | $4,000 |
 | SIMPLE catch-up, 60-63 | n/a | $5,250 | $5,250 | $5,250 |
 | IRA contribution | $7,000 | $7,000 | $7,500 | $7,500 |
-| IRA catch-up, 50+ | $1,000 | $1,000 | $1,100 | not confirmed |
+| IRA catch-up, 50+ | $1,000 | $1,000 | $1,100 | $1,100 |
 
 ---
 
@@ -147,7 +147,7 @@ Current as of December 2026.
 | Missed RMD | 25% of the shortfall, or 10% if corrected in time, paid by the recipient |
 | Prohibited transaction | 15% of the amount involved per year, then 100% if not corrected |
 
-The VCP fees are the [2026 amounts](https://irs.gov/retirement-plans/voluntary-correction-program-vcp-fees). The IRS reissues them each January. Programs explained: [Correction Programs](401k-correction-programs.md).
+The VCP fees are the [2026 amounts](https://www.irs.gov/retirement-plans/voluntary-correction-program-vcp-fees). The IRS reissues them each January. Programs explained: [Correction Programs](401k-correction-programs.md).
 
 ---
 
@@ -170,12 +170,13 @@ The VCP fees are the [2026 amounts](https://irs.gov/retirement-plans/voluntary-c
 
 - **2027:** [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf); [IRS news release](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)
 - **2026:** [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf); [IRS news release](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500)
-- **Earlier years:** [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions)
-- **Domestic abuse cap, 2026 and 2027:** [Milliman](https://www.milliman.com/en/insight/2027-IRS-retirement-plan-limits) (secondary)
-- **Long-term care premiums:** [Notice 2026-33](https://www.irs.gov/irb/2026-24_IRB)
+- **2025:** [Notice 2024-80](https://www.irs.gov/pub/irs-drop/n-24-80.pdf)
+- **2024:** [Notice 2023-75](https://www.irs.gov/pub/irs-drop/n-23-75.pdf)
+- **All years:** [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions)
+- **Long-term care premiums:** the notices above and [Notice 2026-33](https://www.irs.gov/pub/irs-drop/n-26-33.pdf)
 - **2027 Social Security wage base:** [Lexology](https://www.lexology.com/library/detail.aspx?g=8b90a8c2-4116-4ec8-8b0d-3ca116ae86b5) (secondary; confirm at SSA.gov)
 
-These figures were compiled from search extracts and published summaries of the sources above. Open the source before relying on a number for a filing or a correction.
+The 2024-2027 plan and IRA limits, distribution caps and IRS correction fees were checked against the IRS documents above in December 2026. The Social Security wage base was not checked at SSA. Limits can be corrected or changed by new law, so open the source before relying on a number for a filing or a correction.
 
 ---
 

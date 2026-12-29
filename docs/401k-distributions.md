@@ -602,7 +602,7 @@ Starting 2024:
 
 For distributions after December 29, 2025 ([Notice 2026-33](https://www.irs.gov/irb/2026-24_IRB)):
 - Optional plan feature
-- Least of the premium, 10% of vested balance, or the indexed cap: $2,600 for 2026; $2,700 for 2027 ([law firm summary of 2027 limits](https://www.nelsonmullins.com/insights/alerts/Comp-and-Benefits-Brief/all/2027-cost-of-living-adjustments-for-benefit-plans); confirm in [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf))
+- Least of the premium, 10% of vested balance, or the indexed cap: $2,600 for 2025 and 2026; $2,700 for 2027 ([Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf))
 - No 10% penalty; not repayable and cannot be rolled over
 - Insurer's premium statement required
 

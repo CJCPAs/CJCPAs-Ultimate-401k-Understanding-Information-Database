@@ -31,6 +31,7 @@ Corrections and updates across every document and template in the database. Main
 - **Audit requirement**: added the small-plan waiver conditions (29 CFR 2520.104-46), corrected the 80-120 rule explanation, the Form 5500 line numbers, and the July 1 short-plan-year example
 - **Penalties**: DOL late Form 5500 penalty is up to $2,739 per day with no cap; $250 per day (maximum $150,000) is the separate IRS penalty
 - **Correction programs**: Rev. Proc. 2026-34 (EPCRS), 2026 VCP fees, VFCP Self-Correction Component
+- **Checked against the official documents**: 2024-2027 limits, distribution caps, VCP and DFVCP fees, and EPCRS rules were compared with the IRS notices, Rev. Proc. 2026-34 and DOL pages. This corrected the 2025 long-term care cap ($2,600), filled in amounts that had been marked "not confirmed," and restored the 0% QNEC rule for failures of 3 months or less, which an earlier draft wrongly described as eliminated
 - **Roth catch-up**: based on prior-year FICA wages, not HCE status
 - **Case Study 13**: two custodians can each certify their own part of the year
 - **DOL rules**: 2024 Retirement Security Rule shown as vacated (March 2026); cryptocurrency release 2022-01 shown as rescinded; cash-out limit, hardship, loan and missing-participant rules updated
