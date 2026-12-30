@@ -1,8 +1,10 @@
 # State-Specific Considerations for 401(k) Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-While ERISA preempts most state laws governing employee benefit plans, several state-specific considerations remain critical for 401(k) auditors. This guide covers state income tax treatment, mandatory retirement programs, unclaimed property laws, community property rules, and other state-level compliance requirements.
+While ERISA preempts most state laws governing employee benefit plans, several state-specific considerations remain critical for 401(k) auditors. State rules change every year and this page is a starting point, not a complete survey. Confirm any figure with the state agency before relying on it. This guide covers state income tax treatment, mandatory retirement programs, unclaimed property laws, community property rules, and other state-level compliance requirements.
 
 ---
 
@@ -15,75 +17,64 @@ While ERISA preempts most state laws governing employee benefit plans, several s
 | Alaska | No state income tax on wages or retirement distributions |
 | Florida | No state income tax |
 | Nevada | No state income tax |
-| New Hampshire | No tax on wages; tax on interest/dividends being phased out (eliminated 2025) |
+| New Hampshire | No tax on wages; tax on interest/dividends eliminated for periods beginning after 2024 |
 | South Dakota | No state income tax |
 | Tennessee | No tax on wages; Hall Tax on interest/dividends eliminated 2021 |
 | Texas | No state income tax |
-| Washington | No state income tax (capital gains tax on high earners enacted 2021) |
+| Washington | No general income tax through 2027. A 9.9% tax on income over $1 million was signed March 30, 2026, effective January 1, 2028, and faces legal challenge ([RSM](https://www.rsmus.com/insights/tax-alerts/2026/washington-state-enacts-millionaires-tax)). A capital gains tax on high earners has applied since 2022 |
 | Wyoming | No state income tax |
 
 **Audit Implication**: Participants in these states receive full benefit of federal tax deferral without state tax considerations.
 
 ### States That Tax 401(k) Distributions
 
-**Most states** tax 401(k) distributions as ordinary income. Key variations:
+**Most states** tax 401(k) distributions as ordinary income, often with an age-based exclusion. The list below is not complete, and many exclusions have income limits or reduce for Social Security.
 
 #### States with Retirement Income Exclusions
 
-| State | Exclusion Amount (2025) | Notes |
+| State | Exclusion | Notes |
 |-------|------------------------|-------|
-| Alabama | Unlimited | All qualified retirement income exempt |
-| Hawaii | Unlimited | Employer contributions exempt; employee contributions taxed |
-| Illinois | Unlimited | All qualified plan distributions exempt |
-| Mississippi | Unlimited | All qualified retirement income exempt |
-| Pennsylvania | Unlimited | All 401(k) distributions exempt if retired |
+| Alabama | First $6,000 of taxable retirement income (age 65+) | Defined **benefit** pensions are exempt; 401(k) distributions are generally taxable. Increases have been proposed or reported for 2026; check the [Department of Revenue](https://www.revenue.alabama.gov/) |
+| Hawaii | Employer-funded portion | Amounts from employee deferrals are generally taxed |
+| Illinois | Qualified plan distributions exempt | |
+| Iowa | Full (age 55+ or disabled) | 2023 and later ([Iowa DOR](https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/retirement-income-tax-guidance)) |
+| Mississippi | Qualified retirement income exempt | Early distributions generally taxed |
+| Pennsylvania | Exempt once retired and eligible by age or service | Employee deferrals are taxed by the state when contributed |
 | Colorado | $24,000 (age 65+) | $20,000 ages 55-64 |
-| Delaware | $12,500 (age 60+) | Per person exclusion |
+| Connecticut | Pension, annuity and 401(k) income deductible for qualifying filers | Full deduction below federal AGI of $75,000 ($100,000 joint), phasing out above that ([CT legislative research report 2025-R-0152](https://prdext2.cga.ct.gov/2025/rpt/pdf/2025-R-0152.pdf)) |
+| Delaware | $12,500 (age 60+) | Per person |
 | Georgia | $65,000 (age 65+) | $35,000 ages 62-64 |
-| Iowa | $6,000 | Per person; being phased to full exemption by 2026 |
-| Kentucky | $31,110 | Excludes amounts from public pensions |
-| Louisiana | $6,000 | Per person annual exclusion |
-| Maryland | $34,300 (age 65+) | Pension exclusion |
-| Michigan | Varies | Based on birth year; full exemption for those born before 1946 |
-| New Jersey | $100,000 (married) | Income threshold; $75,000 single |
-| New York | $20,000 | Per person exclusion |
-| Ohio | $200 credit | Retirement income credit |
-| Oklahoma | $10,000 | Per person for qualifying retirement income |
-| Oregon | 9% credit | Retirement income credit for qualifying income |
-| South Carolina | $10,000 | Per person exclusion |
-| Virginia | $12,000 | Age deduction for 65+ |
-| Wisconsin | $5,000 | Retirement income exclusion |
+| Kentucky | $31,110 | Per person; private and public plans |
+| Louisiana | Up to $12,000 (age 65+) | Raised from $6,000 ([Kiplinger](https://www.kiplinger.com/retirement/600892/state-by-state-guide-to-taxes-on-retirees)) |
+| Maine | Pension income deduction, about $48,000 per person for 2025; 401(k) and IRA payments can qualify | Reduced by Social Security, taxable or not. Confirm the current cap on Maine Schedule 1S ([TaxSlayer summary](https://support.taxslayer.com/hc/en-us/articles/360028436191-Is-My-Retirement-Income-Taxable-to-Maine)) |
+| Maryland | $41,200 for 2025; $40,600 for 2026 (age 65+ or disabled) | Reduced by Social Security ([Comptroller TB-51](https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/technical-bulletins/tb-51.pdf); [2025-2026 amounts](https://news.bloombergtax.com/daily-tax-report-state/maryland-comptroller-publishes-2025-2026-pension-exclusion-benefits)) |
+| Michigan | Varies | A phase-in of larger deductions was scheduled to finish for 2026; not every 401(k) withdrawal qualifies |
+| New Jersey | Up to $100,000 (married), $75,000 (single) | Age 62+; income limits apply |
+| New York | $20,000 | Per person, age 59½+ |
+| Ohio | Up to $200 credit | Income limit applies |
+| Oklahoma | $10,000 | Per person |
+| Oregon | Up to 9% credit | Age 62+, income limits apply |
+| Rhode Island | Up to $50,000 per person for 2025 (was $20,000) | Must have reached full Social Security retirement age; income limits apply; IRA payments do not qualify ([RI Division of Taxation guide](https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-02/PUB_2026-01_Retirement_Income_Guide.pdf)) |
+| South Carolina | $10,000 (age 65+) | Lower amount under 65 |
+| Virginia | $12,000 age deduction (65+) | Reduced at higher incomes |
+| Wisconsin | $24,000 (age 67+, from 2025) | $48,000 for joint filers both 67+; claiming it bars other Wisconsin credits that year. A separate $5,000 subtraction exists for lower-income filers 65+ ([Wisconsin DOR](https://www.revenue.wi.gov/Documents/2025-Tax-Update-One-Slide.pdf)) |
+
+Rows without a link were not re-checked against a state source in the December 2026 review; treat them as leads to confirm.
 
 **Audit Implication**: When reviewing distributions, understand that state tax withholding requirements vary significantly.
 
 ### State Tax Withholding Requirements
 
-#### Mandatory State Withholding States
+States fall into four broad groups. A state's group, rate and forms can differ for eligible rollover distributions, periodic payments and hardship withdrawals, and they change often:
 
-These states **require** state income tax withholding on retirement distributions:
+| Group | How it works | Examples to confirm |
+|-------|-------------|-------------|
+| No income tax | No state withholding | See the list above |
+| Mandatory | Withholding applies to certain distributions; the participant cannot opt out | Varies by distribution type |
+| Mandatory when federal tax is withheld, or default with opt-out | Withholding applies unless the participant files the state's opt-out form | Michigan (Form MI W-4P opt-out); California; Massachusetts (when federal tax is withheld) |
+| Voluntary | Only if the participant asks | Many states |
 
-| State | Requirement |
-|-------|-------------|
-| Arkansas | Mandatory if federal withholding elected |
-| California | Mandatory withholding required |
-| Connecticut | Mandatory if federal withholding elected |
-| Delaware | Mandatory if federal withholding elected |
-| Iowa | Mandatory 5% on lump sums |
-| Kansas | Mandatory if federal withholding elected |
-| Maine | Mandatory 5% |
-| Massachusetts | Mandatory 5% |
-| Michigan | Mandatory 4.25% |
-| Nebraska | Mandatory 5% |
-| North Carolina | Mandatory 4% |
-| Oklahoma | Mandatory if federal withholding elected |
-| Oregon | Mandatory if federal withholding elected |
-| Vermont | Mandatory if federal withholding elected |
-| Virginia | Mandatory if federal withholding elected |
-
-#### Voluntary Withholding States
-
-Participants may elect state withholding but it's not required:
-- Arizona, Colorado, Georgia, Idaho, Indiana, Kentucky, Louisiana, Maryland, Minnesota, Missouri, Montana, New Jersey, New Mexico, New York, North Dakota, Ohio, Pennsylvania, Rhode Island, South Carolina, Utah, West Virginia, Wisconsin
+Use the recordkeeper's current state table and the state revenue department's withholding guide. States that exempt a distribution from tax may not require withholding on it (Iowa, for example, does not require it on exempt retirement income).
 
 **Audit Consideration**: Review whether plan administrator/recordkeeper is properly applying state withholding requirements.
 
@@ -95,39 +86,39 @@ Participants may elect state withholding but it's not required:
 
 Many states have enacted mandatory retirement savings programs for employers who don't offer qualified plans. While these don't directly affect 401(k) plans, auditors should understand the landscape.
 
-### Active State Programs (2025)
+### Active State Programs (December 2026)
 
-| State | Program Name | Effective Date | Employer Threshold |
-|-------|-------------|----------------|-------------------|
-| California | CalSavers | 2019-2022 (phased) | 1+ employees |
-| Colorado | Colorado SecureSavings | 2023-2025 (phased) | 5+ employees |
-| Connecticut | MyCTSavings | 2022-2024 (phased) | 5+ employees |
-| Delaware | Delaware EARNS | 2025 | 5+ employees |
-| Illinois | Illinois Secure Choice | 2019-2023 (phased) | 5+ employees |
-| Maine | Maine Retirement Savings | 2024 | 5+ employees |
-| Maryland | MarylandSaves | 2024-2025 (phased) | 1+ employees |
-| Minnesota | MinnesotaSaves | 2025-2026 (phased) | 5+ employees |
-| Nevada | Employee Savings Trust | 2025 | 5+ employees |
-| New Jersey | RetireReady NJ | 2024-2025 (phased) | 25+ employees |
-| New York | NY State Secure Choice | 2024 | 10+ employees |
-| Oregon | OregonSaves | 2017-2020 (phased) | 1+ employees |
-| Vermont | Green Mountain Secure Retirement | 2025 | 5+ employees |
-| Virginia | RetirePath Virginia | 2024-2025 (phased) | 25+ employees |
+| State | Program Name | Employer Threshold | Status |
+|-------|-------------|-------------------|--------|
+| California | CalSavers | 1+ employees | Open |
+| Colorado | Colorado SecureSavings | 5+ | Open |
+| Connecticut | MyCTSavings | 5+ | Open |
+| Delaware | Delaware EARNS | 5+ | Open |
+| Hawaii | HI Savers | Confirm with the state | Launched December 15, 2026 |
+| Illinois | Illinois Secure Choice | 5+, in business 2+ years | Open |
+| Maine | MERIT (Maine Retirement Investment Trust) | 5+ | Open |
+| Maryland | MarylandSaves | 1+ | Open |
+| Minnesota | [Minnesota Secure Choice](https://securechoice.mn.gov/employers/program-details) | 5+ | 100+: June 30, 2026; 50-99: December 31, 2026; 25-49: June 30, 2027; 10-24: December 31, 2027; 5-9: June 30, 2028 |
+| Nevada | Nevada Employee Savings Trust (NEST) | 6+, in business 3+ years | Open |
+| New Jersey | [RetireReady NJ](https://nj.gov/treasury/securechoiceprogram/employers/index.shtml) | 10+ (was 25+), in business 2+ years | 20-24: December 1, 2026; 10-19: February 17, 2027 |
+| New York | New York Secure Choice | 10+, in business 2+ years | 30+: March 18, 2026; 15-29: May 15, 2026; 10-14: July 15, 2026 |
+| Oregon | OregonSaves | 1+ | Open |
+| Rhode Island | RISavers | 5+ | Registration in waves, October 2026 to October 2028 |
+| Vermont | Vermont Saves | 5+ (confirm) | Open |
+| Virginia | RetirePath Virginia | 5+ from July 1, 2026 (was 25+) | Open |
 
 ### Programs Under Development
 
-| State | Status | Expected Launch |
-|-------|--------|-----------------|
-| Hawaii | Legislation passed | 2026 |
-| Massachusetts | Under consideration | TBD |
-| Missouri | Program development | 2026 |
-| New Mexico | Legislation passed | 2025-2026 |
-| Rhode Island | Under development | TBD |
-| Washington | Under consideration | TBD |
+| State | Status |
+|-------|--------|
+| Washington | Washington Saves; launch expected about July 2027 |
+| Others | Check the tracker below; some states run voluntary or marketplace programs rather than auto-IRA mandates |
+
+Sources: [Georgetown CRI state tracker](https://cri.georgetown.edu/states/), [Leading Retirement summary](https://www.leadingretirement.com/blog/retirement-plan-mandates/), [Ebec Law summary](https://ebeclaw.com/state-mandated-retirement-programs/). Dates and thresholds change; confirm on the state program's site.
 
 ### Audit Implications
 
-1. **Exemption Verification**: Employers with 401(k) plans are typically exempt from state mandates
+1. **Exemption Verification**: Employers with 401(k) plans are typically exempt from state mandates, but often must register or certify the exemption by a deadline
 2. **Documentation**: Plan sponsors should document exemption status
 3. **Transition Situations**: When acquiring companies, verify proper handling of state program accounts
 4. **Multiple State Operations**: Employers in multiple states may face different requirements
@@ -138,62 +129,41 @@ Many states have enacted mandatory retirement savings programs for employers who
 
 ### Critical Audit Area
 
-Unclaimed 401(k) benefits (missing participants, uncashed checks) are subject to state unclaimed property laws. This is a significant compliance area.
+Missing participants and uncashed checks are a significant fiduciary and compliance area. State unclaimed property laws come second to ERISA here:
+
+- **ERISA generally preempts state escheat laws for ongoing ERISA plans.** The DOL's position is that a plan is not bound to escheat accounts just because a state law says so. Get ERISA counsel's advice before sending plan money to a state.
+- **Voluntary transfers of small balances are allowed in some cases.** DOL [FAB 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) (January 14, 2025) lets a plan, as an enforcement policy, move benefits of $1,000 or less owed to missing participants to an eligible state unclaimed property fund, if its conditions are met.
+- **State law can still matter** for non-ERISA plans, amounts that have left the plan (for example, IRAs), and the service provider's own obligations.
 
 ### State Escheatment Dormancy Periods
 
-#### Short Dormancy (1-3 Years)
-
-| State | Dormancy Period | Notes |
-|-------|----------------|-------|
-| Delaware | 3 years | Major incorporation state |
-| Georgia | 3 years | |
-| Illinois | 3 years | |
-| Kentucky | 3 years | |
-| Louisiana | 3 years | |
-| New Jersey | 3 years | |
-| Pennsylvania | 3 years | |
-| Texas | 3 years | |
-| Vermont | 3 years | |
-
-#### Standard Dormancy (5 Years)
-
-Most states use a **5-year dormancy period** for retirement benefits, including:
-- California, Colorado, Florida, Indiana, Iowa, Kansas, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nebraska, Nevada, New York, North Carolina, Ohio, Oklahoma, Oregon, South Carolina, Tennessee, Utah, Virginia, Washington, Wisconsin
-
-#### Extended Dormancy
-
-| State | Dormancy Period |
-|-------|----------------|
-| Alabama | 5 years (15 for some property) |
-| Arizona | 3 years (wages); 5 years (other) |
+Dormancy periods (often 3 or 5 years, sometimes more) depend on the state, the property type and whether the owner is known to be deceased, and states change them. Earlier versions of this page listed periods by state; they conflicted with each other and have been removed. Look up the current rule at the state's unclaimed property office through [NAUPA](https://unclaimed.org/).
 
 ### Determining Applicable State
 
-Priority rules for determining which state's law applies:
+Where state unclaimed property law does apply, the usual priority rules (*Texas v. New Jersey*, 379 U.S. 674 (1965)) are:
 
-1. **First Priority**: State of last known address of participant
-2. **Second Priority**: State of incorporation of plan sponsor (if address unknown)
-3. **Third Priority**: State of plan administrator's location (if no incorporation state)
+1. **First Priority**: State of the owner's last known address on the holder's records
+2. **Second Priority**: State of incorporation of the holder, if the address is unknown or that state does not claim the property
 
 ### Required Due Diligence Before Escheatment
 
-Most states require:
-1. **Letter mailings** (certified mail often required)
-2. **Database searches** (SSA Death Master File, commercial locator services)
-3. **Documentation retention** of search efforts
-4. **Waiting periods** after due diligence attempts
+Where state law applies, or a plan makes a voluntary transfer, expect to:
+1. **Mail notice** to the last known address in the state's required form and time window
+2. **Search** using the DOL steps below
+3. **Keep records** of the search efforts
+4. **Follow the state's filing calendar**
 
 ### Audit Procedures for Unclaimed Property
 
 ```
 □ Obtain list of missing participants and uncashed checks
 □ Review due diligence procedures and documentation
-□ Verify correct state law is being applied
-□ Test dormancy period calculations
-□ Review escheatment filing history
-□ Verify proper reporting on state unclaimed property reports
-□ Consider SECURE 2.0 provisions for missing participants
+□ Determine whether counsel advised on ERISA preemption before any state filing
+□ If amounts went to a state fund, verify FAB 2025-01 conditions or counsel's advice
+□ Review any state unclaimed property filings
+□ Check whether the plan reports data to the DOL Retirement Savings Lost and Found
+  (SECURE 2.0 Section 303)
 □ Test accuracy of last known addresses on file
 □ Review procedures for deceased participants
 □ Verify compliance with DOL missing participant guidance
@@ -201,12 +171,19 @@ Most states require:
 
 ### DOL Guidance on Missing Participants
 
-Field Assistance Bulletin 2021-01 provides safe harbor steps:
-1. Certified mail to last known address
-2. Check related plan records
-3. Check with designated beneficiary
-4. Use free electronic search tools (SSA, USPS, internet)
-5. Consider commercial locator services, credit reporting agencies, proprietary databases
+In January 2021 the DOL published two different things. **Neither is a safe harbor checklist for searches:**
+
+- *Missing Participants - Best Practices for Pension Plans*: a non-binding list of practices
+- **Field Assistance Bulletin 2021-01**: an enforcement policy that lets **terminating** defined contribution plans use the PBGC Missing Participants Program
+
+Practices the DOL describes include:
+1. Check related plan, payroll and employer records
+2. Contact the designated beneficiary and emergency contacts
+3. Use free electronic search tools and public records
+4. Send certified mail to the last known address
+5. Consider commercial locator services, credit reporting agencies and proprietary databases
+
+What is prudent depends on the size of the account and the cost of the search. Document what was done and why.
 
 ---
 
@@ -220,39 +197,45 @@ Field Assistance Bulletin 2021-01 provides safe harbor steps:
 | California | Quasi-community property rules apply |
 | Idaho | |
 | Louisiana | Civil law heritage |
-| Nevada | Can opt-in to community property trust |
+| Nevada | |
 | New Mexico | |
 | Texas | |
 | Washington | |
 | Wisconsin | Marital property state (similar rules) |
 
 ### Alaska Exception
-Alaska allows **opt-in** community property via trust or agreement.
+Alaska allows **opt-in** community property via trust or agreement. A few other states allow community property trusts.
 
 ### Impact on 401(k) Plans
 
 #### Spousal Rights Enhanced
 
-In community property states, a spouse may have a **property right** (not just a survivor benefit) in 401(k) balances earned during marriage.
+In community property states, a spouse may have a **property right** in 401(k) balances earned during marriage. That right is enforced against the plan mainly through a QDRO. **ERISA controls what the plan must do**, not state property law:
+
+- The plan pays the beneficiary named under the plan documents (*Kennedy v. Plan Administrator for DuPont Savings*, 555 U.S. 285 (2009)). A former spouse who is still the named beneficiary may be paid despite a divorce waiver, so participants should update designations after a divorce.
+- State community property law cannot be used by a non-participant spouse's estate to claim an undistributed ERISA pension (*Boggs v. Boggs*, 520 U.S. 833 (1997)).
+- Federal law itself protects current spouses in every state. In most 401(k) plans the spouse is automatically the death beneficiary unless the spouse consents in writing, witnessed by a notary or plan representative.
 
 #### Audit Considerations
 
 | Issue | Audit Procedure |
 |-------|-----------------|
-| Beneficiary Designations | Review whether spousal consent procedures are enhanced |
-| Distributions | Verify spousal consent obtained for all distributions |
-| QDROs | Expect higher QDRO volume; verify proper processing |
-| Death Benefits | Community property interest may override beneficiary designation |
-| Loans | Some plans require spousal consent for loans in CP states |
+| Beneficiary Designations | Verify notarized or witnessed spousal consent when a married participant names someone else |
+| Distributions | Verify spousal consent where the plan document requires it (plans subject to QJSA rules). Many 401(k) plans do not require it for lump sums |
+| QDROs | Verify proper processing under the plan's QDRO procedures |
+| Death Benefits | Verify payment to the beneficiary under the plan documents |
+| Loans | Verify spousal consent only if the plan document requires it |
 
 ### QDRO Considerations by State
 
+These are family-law points for the parties and their lawyers. The plan checks only that the order meets the federal QDRO rules (ERISA 206(d)(3), IRC 414(p)).
+
 | State | Special QDRO Rules |
 |-------|-------------------|
-| California | Strong presumption of 50/50 split of CP portion |
+| California | Community property is generally divided equally |
 | Texas | Inception of title rule may affect characterization |
-| Louisiana | Civil code provisions may conflict with ERISA |
-| Washington | Quasi-community property includes retirement earned in other states |
+| Louisiana | Civil code terms may need translating into QDRO terms |
+| Arizona, California | Quasi-community property rules may reach retirement benefits earned while living elsewhere. Other community property states have their own rules for divorce and for death; confirm with family-law counsel |
 
 ### Audit Procedures - Community Property
 
@@ -261,7 +244,7 @@ In community property states, a spouse may have a **property right** (not just a
 □ Review spousal consent procedures
 □ Test sample of distributions for proper spousal consent
 □ Review QDRO log for proper processing
-□ Verify beneficiary designation procedures include CP disclosures
+□ Verify beneficiary designations and spousal waivers follow the plan document
 □ Check if plan document addresses community property
 □ Review procedures for participants who move between CP/non-CP states
 ```
@@ -276,18 +259,14 @@ While ERISA plans generally receive exemptions from state securities registratio
 
 ### Employer Stock Issues
 
-| Concern | States with Active Enforcement |
-|---------|-------------------------------|
-| ESOP/401(k) employer stock | Texas, California, New York |
-| Private company stock | Most states require exemption filing |
-| Stock option exercises | State withholding varies |
+| Concern | Consideration |
+|---------|---------------|
+| ESOP/401(k) employer stock | Federal registration (Form S-8, Form 11-K) may matter more than state law |
+| Private company stock | Needs an exemption and an independent valuation; confirm with securities counsel |
 
 ### State Registration Exemptions
 
-Most states exempt:
-- Qualified retirement plans (401(k), pension)
-- Distributions from qualified plans
-- Investment options within qualified plans
+States commonly exempt interests in qualified retirement plans. Confirm with securities counsel.
 
 **However**, plans with employer stock (especially private company) should verify:
 1. Proper exemption claimed in each state
@@ -314,52 +293,26 @@ State wage laws can affect 401(k) administration:
 
 #### States Limiting Payroll Deductions
 
-Some states require **written authorization** for payroll deductions:
+Some states require **written authorization** for payroll deductions. ERISA 514(e) preempts state laws that would directly or indirectly prohibit or restrict an **automatic contribution arrangement**, so auto-enrollment in an ERISA plan can go forward when the federal conditions, including notice, are met. For other deductions, state rules commonly cited include:
 
 | State | Requirement |
 |-------|-------------|
-| California | Written authorization required; specific form requirements |
-| New York | Written authorization; cannot reduce below minimum wage |
-| Illinois | Written authorization with specific language |
-| Massachusetts | Written authorization required |
+| California, New York, Illinois, Massachusetts | Written authorization; confirm the current form and content rules with the state labor agency |
 
 #### Minimum Wage Impact
 
-Contributions cannot reduce pay below:
-- Federal minimum wage ($7.25/hour)
-- State minimum wage (if higher)
-- Local minimum wage (if applicable)
+Minimum wage is generally understood to be tested on pay **before** an employee's own voluntary 401(k) deferrals, but this review did not find a DOL source that says so directly; confirm with employment counsel. Employer-required deductions are different: they generally cannot cut pay below the federal minimum ($7.25 per hour) or a higher state or local minimum. Ask employment counsel about state rules.
 
-### States with Higher Minimum Wages (2025)
+### Current Minimum Wages
 
-| State | 2025 Minimum Wage |
-|-------|------------------|
-| California | $16.50/hour |
-| Connecticut | $16.35/hour |
-| Delaware | $15.00/hour |
-| Illinois | $15.00/hour |
-| Maryland | $15.00/hour |
-| Massachusetts | $15.00/hour |
-| New Jersey | $15.49/hour |
-| New York | $15.50-16.50/hour (by region) |
-| Rhode Island | $15.00/hour |
-| Vermont | $14.01/hour |
-| Washington | $16.66/hour |
-
-**Major Metro Areas** (may have higher local minimums):
-- Seattle: $19.97/hour
-- San Francisco: $18.67/hour
-- Los Angeles: $17.28/hour
-- Denver: $18.81/hour
+State and local rates change every January, and some in July. Use the [DOL state minimum wage table](https://www.dol.gov/agencies/whd/minimum-wage/state) and the city or county site rather than a copied list.
 
 ### Audit Procedures
 
 ```
 □ Review payroll deduction authorization forms
-□ Verify deductions don't reduce pay below applicable minimum wage
-□ Test sample of employees near minimum wage
-□ Verify compliance with state-specific authorization requirements
-□ Check if plan permits catch-up contributions that might trigger issues
+□ Consider employer-required deductions for employees near minimum wage
+□ For auto-enrollment, verify the required notice was given
 ```
 
 ---
@@ -370,7 +323,7 @@ Contributions cannot reduce pay below:
 
 State privacy laws increasingly affect 401(k) recordkeeping:
 
-### Comprehensive Privacy Law States (2025)
+### Comprehensive Privacy Law States (as of January 1, 2026)
 
 | State | Law | Effective |
 |-------|-----|-----------|
@@ -380,6 +333,7 @@ State privacy laws increasingly affect 401(k) recordkeeping:
 | Delaware | DPDPA | January 2025 |
 | Indiana | ICDPA | January 2026 |
 | Iowa | ICDPA | January 2025 |
+| Kentucky | KCDPA | January 2026 |
 | Maryland | MODPA | October 2025 |
 | Minnesota | MCDPA | July 2025 |
 | Montana | MCDPA | October 2024 |
@@ -387,16 +341,21 @@ State privacy laws increasingly affect 401(k) recordkeeping:
 | New Hampshire | NHDPA | January 2025 |
 | New Jersey | NJDPA | January 2025 |
 | Oregon | OCPA | July 2024 |
+| Rhode Island | RIDTPPA | January 2026 |
 | Tennessee | TIPA | July 2025 |
 | Texas | TDPSA | July 2024 |
 | Utah | UCPA | December 2023 |
 | Virginia | VCDPA | January 2023 |
 
+Source for 2026 additions: [Foley](https://www.foley.com/insights/publications/2026/03/2026-privacy-landscape-what-to-watch-for-and-how-to-build-a-resilient-data-privacy-compliance-program/). Florida has a narrower law, and Oklahoma's takes effect January 1, 2027.
+
+**Check whether the law applies at all.** Many of these laws exclude data about people acting as employees, or data and institutions covered by federal financial privacy law (GLBA). California is the main one that reaches employee data. State **breach notification** laws are separate and exist in every state.
+
 ### ERISA Preemption Question
 
 **Unresolved**: Extent to which ERISA preempts state privacy laws for plan data
 
-**Conservative Approach**: Many plan administrators comply with state privacy laws regardless of preemption arguments
+**Conservative Approach**: Plan for compliance with applicable state privacy and breach laws unless counsel advises otherwise. DOL cybersecurity guidance (2021, and Compliance Assistance Release 2024-01) applies to all ERISA plans; see [Cybersecurity](401k-cybersecurity.md).
 
 ### Audit Procedures
 
@@ -413,20 +372,12 @@ State privacy laws increasingly affect 401(k) recordkeeping:
 
 ## Part 8: State-Specific Audit Requirements
 
-### States with Retirement Plan Registration
+ERISA sets the audit requirement for private 401(k) plans; no separate state audit requirement for them was identified in this review. State items that can come up during an audit:
 
-| State | Requirement |
-|-------|-------------|
-| California | Withholding registration for distributions |
-| New York | May require registration for certain plan types |
+- **Withholding registration:** the payer of plan distributions may need a state withholding account in states where tax is withheld
+- **CPA licensing:** the auditor must be licensed or have practice mobility in the state where the engagement is performed
 
-### State Audit Committee Considerations
-
-Some states have additional corporate governance requirements that may affect plan fiduciaries:
-
-- **New York**: Enhanced fiduciary standards for certain employers
-- **California**: Board diversity requirements may affect plan committees
-- **Delaware**: Corporate governance standards for incorporated sponsors
+Plans of state and local governments and non-electing church plans are outside ERISA Title I and may have their own state audit rules.
 
 ---
 
@@ -434,58 +385,60 @@ Some states have additional corporate governance requirements that may affect pl
 
 ### Reference Table: Key Considerations by State
 
-| State | Income Tax | Mandatory Program | Escheat Period | Community Property |
-|-------|-----------|-------------------|----------------|-------------------|
-| Alabama | Exempt | No | 5 years | No |
-| Alaska | None | No | 3 years | Opt-in |
-| Arizona | Taxed | No | 3 years | **Yes** |
-| Arkansas | Taxed | No | 5 years | No |
-| California | Taxed | **CalSavers** | 3 years | **Yes** |
-| Colorado | Partial | **SecureSavings** | 5 years | No |
-| Connecticut | Taxed | **MyCTSavings** | 3 years | No |
-| Delaware | Partial | **EARNS** | 5 years | No |
-| Florida | None | No | 5 years | No |
-| Georgia | Partial | No | 5 years | No |
-| Hawaii | Partial | Pending | 5 years | No |
-| Idaho | Taxed | No | 5 years | **Yes** |
-| Illinois | Exempt | **Secure Choice** | 5 years | No |
-| Indiana | Taxed | No | 5 years | No |
-| Iowa | Partial | No | 5 years | No |
-| Kansas | Taxed | No | 5 years | No |
-| Kentucky | Partial | No | 5 years | No |
-| Louisiana | Partial | No | 5 years | **Yes** |
-| Maine | Taxed | **MRS** | 5 years | No |
-| Maryland | Partial | **MarylandSaves** | 5 years | No |
-| Massachusetts | Taxed | Under review | 3 years | No |
-| Michigan | Varies | No | 5 years | No |
-| Minnesota | Taxed | **MinnesotaSaves** | 5 years | No |
-| Mississippi | Exempt | No | 5 years | No |
-| Missouri | Taxed | Pending | 5 years | No |
-| Montana | Taxed | No | 5 years | No |
-| Nebraska | Taxed | No | 5 years | No |
-| Nevada | None | **EST** | 5 years | **Yes** |
-| New Hampshire | None | No | 5 years | No |
-| New Jersey | Partial | **RetireReady** | 3 years | No |
-| New Mexico | Taxed | Pending | 5 years | **Yes** |
-| New York | Partial | **Secure Choice** | 5 years | No |
-| North Carolina | Taxed | No | 5 years | No |
-| North Dakota | Taxed | No | 5 years | No |
-| Ohio | Partial | No | 5 years | No |
-| Oklahoma | Partial | No | 5 years | No |
-| Oregon | Partial | **OregonSaves** | 5 years | No |
-| Pennsylvania | Exempt | No | 3 years | No |
-| Rhode Island | Taxed | Pending | 5 years | No |
-| South Carolina | Partial | No | 5 years | No |
-| South Dakota | None | No | 5 years | No |
-| Tennessee | None | No | 5 years | No |
-| Texas | None | No | 3 years | **Yes** |
-| Utah | Taxed | No | 5 years | No |
-| Vermont | Taxed | **GMSRP** | 3 years | No |
-| Virginia | Partial | **RetirePath** | 5 years | No |
-| Washington | None | Pending | 5 years | **Yes** |
-| West Virginia | Taxed | No | 5 years | No |
-| Wisconsin | Partial | No | 5 years | **Yes*** |
-| Wyoming | None | No | 5 years | No |
+"Taxed" means no broad exclusion is listed in Part 1; some of these states still have exclusions, credits or deductions, so check the state's return instructions. Escheat periods were removed; see Part 3.
+
+| State | Income Tax on 401(k) Distributions | Mandatory Program | Community Property |
+|-------|-----------|-------------------|--------------------|
+| Alabama | Partial | No | No |
+| Alaska | None | No | Opt-in |
+| Arizona | Taxed | No | **Yes** |
+| Arkansas | Taxed | No | No |
+| California | Taxed | **CalSavers** | **Yes** |
+| Colorado | Partial | **SecureSavings** | No |
+| Connecticut | Partial | **MyCTSavings** | No |
+| Delaware | Partial | **EARNS** | No |
+| Florida | None | No | No |
+| Georgia | Partial | No | No |
+| Hawaii | Partial | **HI Savers** | No |
+| Idaho | Taxed | No | **Yes** |
+| Illinois | Exempt | **Secure Choice** | No |
+| Indiana | Taxed | No | No |
+| Iowa | Exempt at 55+ | No | No |
+| Kansas | Taxed | No | No |
+| Kentucky | Partial | No | No |
+| Louisiana | Partial | No | **Yes** |
+| Maine | Partial | **MERIT** | No |
+| Maryland | Partial | **MarylandSaves** | No |
+| Massachusetts | Taxed | No | No |
+| Michigan | Varies | No | No |
+| Minnesota | Taxed | **Secure Choice** | No |
+| Mississippi | Exempt | No | No |
+| Missouri | Taxed | Confirm | No |
+| Montana | Taxed | No | No |
+| Nebraska | Taxed | No | No |
+| Nevada | None | **NEST** | **Yes** |
+| New Hampshire | None | No | No |
+| New Jersey | Partial | **RetireReady** | No |
+| New Mexico | Taxed | Confirm | **Yes** |
+| New York | Partial | **Secure Choice** | No |
+| North Carolina | Taxed | No | No |
+| North Dakota | Taxed | No | No |
+| Ohio | Partial | No | No |
+| Oklahoma | Partial | No | No |
+| Oregon | Partial | **OregonSaves** | No |
+| Pennsylvania | Exempt if retired | No | No |
+| Rhode Island | Partial | **RISavers** | No |
+| South Carolina | Partial | No | No |
+| South Dakota | None | No | No |
+| Tennessee | None | No | No |
+| Texas | None | No | **Yes** |
+| Utah | Taxed | No | No |
+| Vermont | Taxed | **Vermont Saves** | No |
+| Virginia | Partial | **RetirePath** | No |
+| Washington | None (new tax from 2028) | Expected 2027 | **Yes** |
+| West Virginia | Taxed | No | No |
+| Wisconsin | Partial | No | **Yes*** |
+| Wyoming | None | No | No |
 
 *Wisconsin uses "marital property" system similar to community property
 
@@ -510,14 +463,13 @@ Some states have additional corporate governance requirements that may affect pl
 □ Consider state privacy law implications
 □ Review multi-state payroll deduction procedures
 □ Identify employer securities state registration issues
-□ Document applicable state escheatment periods
+□ Document counsel's position on ERISA preemption of state escheat law
 ```
 
 ### Fieldwork - Contributions
 
 ```
 □ Test payroll deduction authorizations for state compliance
-□ Verify minimum wage compliance after deductions
 □ Test contribution timing by state location
 □ Review state tax withholding on distributions
 ```
@@ -525,7 +477,7 @@ Some states have additional corporate governance requirements that may affect pl
 ### Fieldwork - Distributions
 
 ```
-□ Test spousal consent procedures for community property states
+□ Test spousal consent procedures required by the plan document
 □ Verify state tax withholding properly applied
 □ Test QDRO procedures for community property compliance
 □ Review distribution coding for state tax purposes
@@ -535,10 +487,8 @@ Some states have additional corporate governance requirements that may affect pl
 
 ```
 □ Obtain missing participant listing
-□ Test due diligence procedures against state requirements
-□ Verify dormancy period calculations
-□ Review escheatment filings for applicable states
-□ Test proper state determination for escheatment
+□ Test search procedures against plan policy and DOL best practices
+□ Review any transfers to state funds for support (FAB 2025-01 or counsel's advice)
 ```
 
 ### Reporting Considerations
@@ -552,32 +502,30 @@ Some states have additional corporate governance requirements that may affect pl
 
 ---
 
-## Part 11: Recent State Law Developments (2024-2025)
+## Part 11: Recent State Law Developments (2025-2026)
 
 ### New State Retirement Mandates
 
-- **Delaware EARNS**: Launched January 2025
-- **Minnesota SecureSavings**: Phasing in 2025-2026
-- **Nevada Employee Savings Trust**: Operational 2025
-- **New Jersey RetireReady**: Full implementation 2025
+- **New York**: registration deadlines passed March-July 2026
+- **Virginia**: threshold lowered to 5 employees from July 1, 2026
+- **New Jersey**: threshold lowered to 10 employees, with dates through February 17, 2027
+- **Minnesota**: phase-in June 2026 to June 2028
+- **Hawaii** and **Rhode Island**: programs launched in late 2026
 
 ### Privacy Law Expansions
 
-- **8 new states** enacted comprehensive privacy laws effective 2024-2025
-- Increased focus on retirement account data protection
-- Breach notification requirements expanded
+- Indiana, Kentucky and Rhode Island laws took effect January 1, 2026
 
-### Escheatment Law Changes
+### Missing Participants and Escheatment
 
-- Several states shortened dormancy periods
-- Enhanced due diligence requirements in California, Delaware
-- DOL coordination with state unclaimed property programs
+- DOL FAB 2025-01 allows voluntary transfers of small balances ($1,000 or less) to state unclaimed property funds, with conditions
 
 ### Tax Law Changes
 
-- **Iowa**: Phasing to full retirement income exemption by 2026
-- **New Hampshire**: Interest/dividend tax fully eliminated 2025
-- Multiple states increased retirement income exclusions
+- **Iowa**: retirement income fully excluded for age 55+ since 2023
+- **New Hampshire**: interest/dividend tax eliminated for periods beginning after 2024
+- **Wisconsin**: $24,000 per-person retirement subtraction for age 67+ from 2025
+- **Washington**: tax on income over $1 million signed in 2026, effective 2028
 
 ---
 
@@ -615,8 +563,8 @@ Some states have additional corporate governance requirements that may affect pl
 State-specific considerations add complexity to 401(k) audits but cannot be ignored. Key areas requiring attention:
 
 1. **Tax Withholding**: Verify proper state withholding on distributions
-2. **Unclaimed Property**: Major compliance risk; test due diligence and escheatment
-3. **Community Property**: Enhanced spousal rights in 9 states
+2. **Missing Participants and Unclaimed Property**: Test search efforts; get counsel's advice on ERISA preemption before escheating plan money
+3. **Community Property**: 9 states; ERISA and the plan document still control payment
 4. **Mandatory Programs**: Document exemption for employers with 401(k) plans
 5. **Privacy Laws**: Emerging compliance area with uncertain ERISA preemption
 6. **Payroll Laws**: State-specific deduction authorization requirements
@@ -625,5 +573,5 @@ Auditors should maintain current knowledge of state law changes and consider sta
 
 ---
 
-*Last Updated: November 2025*
-*Covers 2025 plan year (audits performed in 2026)*
+*Last Updated: December 2026*
+*Covers 2025 and 2026 plan years*

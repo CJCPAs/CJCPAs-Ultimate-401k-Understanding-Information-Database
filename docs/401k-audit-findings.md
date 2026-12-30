@@ -1,5 +1,7 @@
 # Common 401(k) Audit Findings
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Understanding common audit findings helps plan sponsors proactively address issues before they become problems. This comprehensive guide covers the most frequently identified deficiencies, their causes, corrections, and prevention strategies.
@@ -27,9 +29,9 @@ Understanding common audit findings helps plan sponsors proactively address issu
 Employee deferrals not deposited within the DOL's required timeframe.
 
 **DOL Requirement:**
-- Deposit as soon as reasonably possible
+- Deposit as soon as the money can reasonably be segregated from the employer's general assets
 - No later than 15th business day of following month (this is the outer limit, not a safe harbor)
-- Safe harbor for small plans: 7 business days
+- Safe harbor for plans with fewer than 100 participants at the beginning of the plan year: 7 business days
 
 **Common Causes:**
 - Lack of awareness of requirements
@@ -51,15 +53,15 @@ Total Late Amount: $125,000
 
 **Impact:**
 - Lost earnings must be calculated and contributed
-- Reportable on Form 5500 Schedule H
-- DOL prohibited transaction
-- Potential excise tax
+- Reportable on Form 5500 Schedule H, line 4a (Schedule I or Form 5500-SF for small filers)
+- Prohibited transaction
+- 15% excise tax under IRC 4975 on the interest element, reported on Form 5330 (some corrections qualify for relief under PTE 2002-51)
 
 **Correction:**
 - Calculate lost earnings using DOL VFCP calculator
 - Deposit deferrals plus lost earnings
-- File under VFCP if significant
-- Report on Schedule H
+- Choose the DOL route. Full VFCP gives a no-action letter. The [Self-Correction Component](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/vfcp) (effective March 17, 2025) is available when lost earnings are $1,000 or less, the money was remitted within 180 calendar days, and the other conditions are met; it gives an email acknowledgement, not a no-action letter
+- Report on Schedule H, line 4a and the supplemental schedule even if fully corrected
 
 **Prevention:**
 - Establish same-day or next-day deposit procedures
@@ -90,9 +92,9 @@ Underdeferral: $900
 ```
 
 **Correction:**
-- Calculate correct deferral
-- Make up missed contributions
-- QNEC if necessary under EPCRS
+- Calculate the missed deferral ($900 in this example)
+- Employer makes a QNEC, generally 50% of the missed deferral ($450), plus earnings. 25% or 0% may apply if an EPCRS safe harbor is met ([Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf))
+- Employer also contributes any missed match, computed on the full missed deferral, plus earnings
 
 ### Employer Contribution Errors
 
@@ -147,17 +149,16 @@ Hire Date: April 15, 2023
 Plan Requirement: 1 year of service, 1,000 hours
 Entry Dates: January 1 and July 1
 
-Hours by April 14, 2024: 2,080
-Actual Entry: July 1, 2024
-Should Have Entered: April 15, 2024 (or January 1, 2024 
-                      if entry date provision applied)
-Missed Deferrals: 2.5 months
+Hours by April 14, 2024: 2,080 (1 year of service completed)
+Should Have Entered: July 1, 2024 (next entry date)
+Actual Entry: January 1, 2025
+Missed Deferrals: 6 months
 ```
 
 **Impact:**
 - Lost opportunity to defer
-- Must provide make-up contribution (QNEC)
-- Lost employer match
+- Employer must generally provide a QNEC of 50% of the missed deferral (25% or 0% if an EPCRS safe harbor applies), plus earnings
+- Employer must also contribute the full missed match, plus earnings
 
 ### Incorrect Compensation
 
@@ -188,7 +189,7 @@ Vesting percentage not calculated correctly.
 Participant terminated after 4 years service
 Plan schedule: 6-year graded
 Correct vesting: 60%
-Applied vesting: 40% (2-year graded used in error)
+Applied vesting: 40% (only 3 years credited in error)
 Underpayment: $3,000 of employer contributions
 ```
 
@@ -214,7 +215,7 @@ Distribution amount does not match what participant was entitled to receive.
 Required spousal consent not obtained for distribution.
 
 **Requirement:**
-- Plans subject to QJSA rules
+- Applies to plans subject to QJSA rules. Many 401(k) plans are exempt if the spouse is the automatic 100% death beneficiary and no annuity option applies; check the plan document
 - Spouse must consent to non-annuity distribution
 - Witnessed or notarized
 
@@ -224,7 +225,7 @@ Distribution: $150,000 lump sum
 Married participant: Yes
 QJSA plan: Yes
 Spousal consent on file: None
-Finding: Prohibited distribution without consent
+Finding: Distribution made without required consent
 ```
 
 ### Improper Hardship Distribution
@@ -237,7 +238,7 @@ Hardship withdrawal does not meet requirements.
 |-------|-------------|
 | Not safe harbor event | Reason doesn't qualify |
 | Excess amount | More than needed |
-| Missing documentation | No supporting evidence |
+| Missing documentation | No supporting evidence, or no participant self-certification where the plan relies on it (SECURE 2.0 section 312) |
 | Rollover permitted | Should not allow rollover |
 
 ### Failure to Make Required Minimum Distributions
@@ -258,7 +259,11 @@ Status: Retired
 Account Balance (prior year-end): $500,000
 Required RMD: $500,000 ÷ 24.6 = $20,325
 Actual Distribution: $0
-50% Excise Tax (pre-SECURE 2.0): $10,163
+Excise Tax on participant: 25% = $5,081
+                           10% = $2,033 if corrected within the
+                           correction window
+(The rate was 50% for years before SECURE 2.0. Relief is
+claimed on Form 5329.)
 ```
 
 ---
@@ -271,7 +276,7 @@ Actual Distribution: $0
 Loan exceeds IRC Section 72(p) limits.
 
 **Limits:**
-- Lesser of $50,000 or 50% of vested balance
+- Lesser of $50,000 or 50% of vested balance (the plan may allow up to $10,000 even if that is more than 50%)
 - $50,000 reduced by highest outstanding balance in prior 12 months
 
 **Example Finding:**
@@ -283,7 +288,9 @@ Loan Amount: $45,000
 
 Issue: Loan exceeds 50% of vested balance
 Excess: $5,000
-Result: Entire $45,000 is deemed distribution
+Result: $5,000 excess is a deemed distribution. (If a loan
+fails the repayment-term, level-payment or written-agreement
+rules instead, the entire loan is a deemed distribution.)
 ```
 
 ### Loan in Default/Deemed Distribution Not Processed
@@ -293,7 +300,7 @@ Participant has stopped repaying loan, but no deemed distribution processed.
 
 **Default occurs:**
 - When payment missed per plan terms
-- After cure period expires
+- After cure period expires. The cure period cannot run past the last day of the calendar quarter after the quarter in which the payment was missed ([IRS](https://www.irs.gov/retirement-plans/issue-snapshot-plan-loan-cure-period))
 - Creates deemed distribution
 
 **Example Finding:**
@@ -302,7 +309,9 @@ Loan: $25,000
 Last Payment: January 2024
 Cure Period: Per plan, loan defaults after 3 missed payments
 Status as of Audit: 6 missed payments
-Deemed Distribution Date: Should have been April 2024
+Deemed Distribution Date: Should have been April 2024 under
+                          the plan's terms (June 30, 2024 is the
+                          latest any cure period could run)
 1099-R Issued: None
 ```
 
@@ -415,7 +424,7 @@ Plan document not updated for required changes.
 
 **Common Missing Amendments:**
 - SECURE Act provisions
-- SECURE 2.0 provisions
+- SECURE 2.0 provisions (December 31, 2026 is the general deadline for discretionary amendments already in operation in non-governmental, non-bargained plans; [required amendments may have later deadlines](https://www.irs.gov/retirement-plans/employee-plans-news))
 - CARES Act changes
 - Regulatory updates
 - IRS remedial amendment period items
@@ -427,8 +436,8 @@ Summary Plan Description not current or not distributed.
 
 **Requirements:**
 - Provide within 90 days of becoming participant
-- Update within 210 days of plan year end (if changes)
-- SMM for interim changes
+- SMM within 210 days after the end of the plan year in which a material change is adopted (unless an updated SPD is provided)
+- Updated SPD every 5 years if the plan was amended, every 10 years if not
 
 ### Missing Beneficiary Designations
 
@@ -466,7 +475,7 @@ Plan fails ADP, ACP, or other nondiscrimination tests.
 Contributions exceeded IRS limits.
 
 **Limits Tested:**
-- 402(g) - Employee deferral limit
+- 402(g) - Employee deferral limit ($23,500 for 2025, $24,500 for [2026](https://www.irs.gov/pub/irs-drop/n-25-67.pdf), $25,500 for [2027](https://www.irs.gov/pub/irs-drop/n-26-66.pdf))
 - 415 - Annual additions limit
 - 401(a)(17) - Compensation limit
 - Catch-up eligibility
@@ -475,7 +484,7 @@ Contributions exceeded IRS limits.
 ```
 Participant: Susan Davis, Age 48
 Deferrals: $25,000
-402(g) Limit: $23,000
+402(g) Limit: $23,000 (2024)
 Excess: $2,000
 
 Issue: Non-catch-up eligible participant exceeded limit
@@ -554,17 +563,17 @@ Risk: Unauthorized or incorrect distributions
 
 #### Self-Correction Program (SCP)
 
-**For:** Insignificant operational failures, significant failures in qualified plans with established practices
+**For:** "Eligible inadvertent failures," which now include many operational, plan document, demographic, employer-eligibility and participant loan failures. Current guidance is [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), effective October 22, 2026 (it replaced Rev. Proc. 2021-30).
 
 **Requirements:**
-- Plan must be qualified
-- Reasonable practices to ensure compliance
-- Correction within time limits
-- No IRS fee
+- Established practices and procedures to promote compliance
+- Failure is not egregious, is not a diversion or misuse of plan assets, and is not a failure to adopt an initial written plan
+- Correction within a reasonable period. Correction is deemed timely by the later of the end of the third plan year after the failure year or 18 months after identification ([Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), section 7.05)
+- No IRS filing or fee; keep documentation of the correction
 
 #### Voluntary Correction Program (VCP)
 
-**For:** Operational and plan document failures
+**For:** Failures not eligible for SCP, or where the sponsor wants written IRS approval
 
 **Process:**
 1. Identify failure
@@ -573,12 +582,12 @@ Risk: Unauthorized or incorrect distributions
 4. Pay applicable fee
 5. Receive compliance statement
 
-**Fees (2024):**
+**Fees (2026, Rev. Proc. 2026-4; check [IRS VCP fees](https://www.irs.gov/retirement-plans/voluntary-correction-program-vcp-fees) for later years):**
 | Plan Assets | Fee |
 |-------------|-----|
-| Under $500,000 | $1,500 |
-| $500,000 - $10 million | $3,000 |
-| Over $10 million | $3,500 |
+| Up to $500,000 | $2,000 |
+| Over $500,000 to $10 million | $3,500 |
+| Over $10 million | $4,000 |
 
 #### Audit Closing Agreement Program (Audit CAP)
 
@@ -586,7 +595,7 @@ Risk: Unauthorized or incorrect distributions
 
 **Process:**
 - Negotiate with IRS
-- Correction determined by IRS
+- Correction agreed with IRS
 - Sanction amounts negotiated
 - Closing agreement executed
 
@@ -600,23 +609,25 @@ Risk: Unauthorized or incorrect distributions
 - Late deposits
 - Improper participant loans
 - Delinquent loan repayments
-- Imprudent investments
+- Certain purchases, sales or holdings of assets at improper values
 - Improper expenses
 
 **Benefits:**
-- No civil penalties
-- No excise taxes (if corrected)
-- Class exemption for certain transactions
+- Full VFCP application: DOL no-action letter and relief from the 20% civil penalty on the corrected breach
+- Excise tax relief for certain transactions if PTE 2002-51 conditions are met
+- Self-Correction Component (since March 17, 2025) for small, promptly corrected late deposits and certain loan failures: online notice, no no-action letter
 
 #### Delinquent Filer Voluntary Compliance Program (DFVCP)
 
 **For:** Late Form 5500 filings
 
 **Reduced Penalties:**
-| Plan Type | Per Day | Maximum |
-|-----------|---------|---------|
-| Small Plan | $10 | $750 |
-| Large Plan | $10 | $2,000 |
+| Plan Type | Per Day | Maximum per Filing | Maximum per Plan |
+|-----------|---------|--------------------|------------------|
+| Small Plan | $10 | $750 | $1,500 |
+| Large Plan | $10 | $2,000 | $4,000 |
+
+Source: [DOL DFVCP calculator](https://www.askebsa.dol.gov/dfvcepay/). Use DFVCP before the DOL issues a Notice of Intent to Assess a Penalty. Outside the program the DOL penalty is up to $2,739 per day with no cap, and the separate IRS penalty is $250 per day up to $150,000.
 
 ---
 
@@ -654,7 +665,8 @@ Risk: Unauthorized or incorrect distributions
 - [Audit Process](401k-audit-process.md)
 - [Audit Reports](401k-audit-reports.md)
 - [Correction Programs](401k-correction-programs.md)
+- [Limits Quick Reference](401k-limits-quick-reference.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

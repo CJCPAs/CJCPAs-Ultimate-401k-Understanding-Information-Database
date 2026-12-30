@@ -1,5 +1,7 @@
 # 401(k) Fee Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Fee transparency is a critical component of 401(k) plan governance. The Department of Labor (DOL) has implemented comprehensive fee disclosure requirements to ensure plan fiduciaries and participants have the information needed to make informed decisions. This guide covers both the 408(b)(2) service provider disclosures and the 404(a)-5 participant fee disclosures.
@@ -25,8 +27,8 @@ Fee transparency is a critical component of 401(k) plan governance. The Departme
 
 | Regulation | Effective | Purpose |
 |------------|-----------|---------|
-| ERISA Section 408(b)(2) | July 1, 2012 | Service provider to plan fiduciary |
-| ERISA Section 404(a)-5 | August 30, 2012 | Plan to participants |
+| ERISA Section 408(b)(2); 29 CFR 2550.408b-2(c) | July 1, 2012 | Service provider to plan fiduciary |
+| 29 CFR 2550.404a-5 (often written "404(a)-5") | August 30, 2012 (first notices due) | Plan to participants |
 | DOL guidance | Ongoing | Clarification and updates |
 
 ### Two-Part Disclosure System
@@ -123,8 +125,10 @@ Compensation paid by third parties:
 | Event | Deadline |
 |-------|----------|
 | Initial contract | Before entering agreement |
-| Change in information | Within 60 days |
-| Request for information | As soon as practicable |
+| Change in information | As soon as practicable, generally within 60 days of learning of it |
+| Change in investment-related information | At least annually |
+| Request for information | Reasonably in advance of the date the plan says it needs it |
+| Error or omission made in good faith | Within 30 days of discovery |
 
 ### Sample 408(b)(2) Disclosure Elements
 
@@ -174,6 +178,8 @@ When fiduciary receives 408(b)(2) disclosure:
 | 4 | Document review process |
 | 5 | Take action if issues identified |
 
+If required information is missing, the arrangement can become a prohibited transaction. A fiduciary is protected if it asks for the information in writing and, when the provider does not respond within 90 days, notifies DOL and decides whether to end the contract (29 CFR 2550.408b-2(c)(1)(ix)).
+
 ---
 
 ## 404(a)-5 Participant Fee Disclosures
@@ -182,7 +188,7 @@ When fiduciary receives 408(b)(2) disclosure:
 
 | Disclosure Type | Timing | Content |
 |-----------------|--------|---------|
-| Initial disclosure | Upon eligibility | Plan and investment information |
+| Initial disclosure | On or before the date the participant can first direct investments | Plan and investment information |
 | Annual disclosure | Annually | Updated plan and investment information |
 | Quarterly statement | Quarterly | Fees charged to account |
 
@@ -245,7 +251,7 @@ The comparative chart must include:
 INVESTMENT OPTION COMPARISON CHART
 
 Investment Options for XYZ Company 401(k) Plan
-Performance data as of December 31, 2024
+Performance data as of December 31, 2024 (illustrative figures only)
 
                          Average Annual Total Return    Total Annual     Shareholder
 Investment Name    Type  1-Yr   5-Yr   10-Yr  Since   Operating       Type
@@ -271,7 +277,7 @@ S&P 500 Index      Large   10.2%  9.8%  10.5%    --    N/A            N/A
 (Benchmark)        Cap
 
 Visit the Department of Labor's website for more information about plan fees 
-at www.dol.gov/agencies/ebsa/key-topics/retirement/understanding-retirement-plan-fees
+at www.dol.gov/agencies/ebsa
 ```
 
 ### Quarterly Statements
@@ -282,7 +288,7 @@ Must include:
 |---------|-------------|
 | Beginning balance | Account balance at start |
 | Ending balance | Account balance at end |
-| Fees charged | Dollar amount of fees |
+| Fees charged | Dollar amount of fees actually deducted |
 | Fee description | What services fees covered |
 
 ### Sample Quarterly Fee Statement
@@ -318,9 +324,9 @@ account on December 31, 2024.
 
 | Disclosure | Timing |
 |------------|--------|
-| Initial | Before first investment |
+| Initial | On or before the date the participant can first direct investments |
 | Annual | At least annually |
-| Changes | 30-60 days before effective |
+| Changes to plan-related information | At least 30 but not more than 90 days before effective ([29 CFR 2550.404a-5](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-F/part-2550/section-2550.404a-5)) |
 | Quarterly | Within 45 days of quarter end |
 
 ---
@@ -423,6 +429,8 @@ Fee Reasonableness Evaluation:
 
 ## Fee Benchmarking
 
+DOL's booklet [Understanding Retirement Plan Fees and Expenses](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/understanding-retirement-plan-fees-and-expenses) is a free starting point.
+
 ### Benchmarking Resources
 
 | Resource | Type |
@@ -462,6 +470,8 @@ $350,000 / $50,000,000         0.70%
 
 #### Step 2: Compare to Benchmarks
 
+*The benchmark figures below are made up to show the method. They are not market data.*
+
 | Metric | Plan | Benchmark | Variance |
 |--------|------|-----------|----------|
 | Per participant | $700 | $650 | +$50 |
@@ -481,6 +491,8 @@ $350,000 / $50,000,000         0.70%
 ---
 
 ## Fee Litigation Considerations
+
+Lawsuits over 401(k) fees are common. In *Cunningham v. Cornell University* (U.S. Supreme Court, April 2025) the Court held that participants can bring a prohibited transaction claim over service provider payments without first pleading that no exemption applies. The defendants must raise and prove the exemption, which makes good records of fee reviews more important.
 
 ### Common Litigation Claims
 
@@ -520,7 +532,7 @@ $350,000 / $50,000,000         0.70%
 
 Under ERISA Section 404(a)(1):
 - Act solely in interest of participants
-- Defray reasonable expenses
+- Pay only reasonable expenses of administering the plan. Employer ("settlor") costs such as plan design cannot be charged to the plan
 - Ensure fees are reasonable for services
 
 ### Fiduciary Actions
@@ -529,7 +541,7 @@ Under ERISA Section 404(a)(1):
 |--------|-----------|
 | Review fee disclosures | Upon receipt |
 | Evaluate fee reasonableness | Annually |
-| Benchmark fees | Every 3-5 years |
+| Benchmark fees | Regularly; many plans benchmark at least every 3 years and run a full RFP every 3-5 years. ERISA sets no fixed schedule |
 | Negotiate fees | As appropriate |
 | Document review | Each review cycle |
 
@@ -640,4 +652,4 @@ Under ERISA Section 404(a)(1):
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

@@ -1,6 +1,10 @@
 # 401(k) Plan Audit Management Representation Letters
 
-This document provides comprehensive management representation letter templates for 401(k) plan audits, including limited scope audits, full scope audits, and specific situation templates. These templates comply with AU-C Section 580 and SAS 136 requirements.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
+This document provides management representation letter templates for 401(k) plan audits, including limited scope audits, full scope audits, and specific situation templates. They are designed around AU-C Section 580 and SAS 136 (AU-C 703). They are not AICPA text; compare them with the current standards and your firm's letters before use.
+
+> **Terminology:** SAS 136 replaced "limited scope audit" with **"ERISA Section 103(a)(3)(C) audit"** for periods ending on or after December 15, 2021. The auditor no longer disclaims an opinion because of the certification. "Limited scope" is kept in some headings here for readers who search for it.
 
 ---
 
@@ -33,8 +37,9 @@ The management representation letter is a required element of every audit. It se
 |----------|-------------|
 | AU-C 580 | Written representations required for all audits |
 | SAS 136 | Additional representations specific to employee benefit plans |
-| AU-C 580.14 | Representations must be dated as of audit report date |
-| AU-C 580.15 | Must be signed by appropriate members of management |
+| AU-C 580 | Letter is dated as of the audit report date and covers all periods referred to in the report |
+| AU-C 580 | Requested from management with appropriate responsibility for, and knowledge of, the matters |
+| AU-C 450 / 580 | Representation on whether uncorrected misstatements are immaterial, with a summary attached |
 
 ### Who Must Sign
 
@@ -67,7 +72,7 @@ For employee benefit plan audits, the representation letter should be signed by:
 **[Plan Name]**
 **Year Ended [December 31, 20XX]**
 
-This representation letter is provided in connection with your audit of the financial statements of [Plan Name] (the "Plan"), which comprise the statement of net assets available for benefits as of [December 31, 20XX], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements, for the purpose of expressing an opinion as to whether the financial statements are presented fairly, in all material respects, in accordance with accounting principles generally accepted in the United States of America (GAAP).
+This representation letter is provided in connection with your audit of the financial statements of [Plan Name] (the "Plan"), which comprise the statements of net assets available for benefits as of [December 31, 20XX and 20XX-1], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements, for the purpose of expressing an opinion as to whether the financial statements are presented fairly, in all material respects, in accordance with accounting principles generally accepted in the United States of America (GAAP).
 
 We confirm that we are responsible for the fair presentation of the financial statements in accordance with GAAP.
 
@@ -94,6 +99,8 @@ We confirm, to the best of our knowledge and belief, the following representatio
 7. The effects of all known actual or possible litigation and claims have been accounted for and disclosed in accordance with GAAP.
 
 8. Material concentrations have been properly disclosed in accordance with GAAP.
+
+8a. The effects of uncorrected misstatements summarized in the attached schedule are immaterial, both individually and in the aggregate, to the financial statements as a whole. [Attach the schedule, or state that there are none.]
 
 #### Completeness of Information
 
@@ -127,7 +134,9 @@ We confirm, to the best of our knowledge and belief, the following representatio
 
 16. The Plan has been administered in conformity with the plan document, including all amendments thereto, and the applicable provisions of ERISA and the Internal Revenue Code.
 
-17. The plan document, including all amendments, has been made available to you.
+17. We have provided you with the most current plan instrument for the audit period, including all plan amendments.
+
+17a. We acknowledge our responsibility for administering the Plan and for determining that its transactions presented and disclosed in the financial statements conform with the Plan's provisions, including maintaining sufficient records for each participant to determine benefits due or that may become due.
 
 18. The Plan is qualified under Section 401(a) of the Internal Revenue Code, and we intend to continue to operate the Plan in a manner that will maintain its tax-qualified status. [If applicable: The Plan has received a favorable determination letter from the IRS dated [Date] / The Plan is maintained on a pre-approved document that has a current opinion letter.]
 
@@ -201,7 +210,7 @@ We confirm, to the best of our knowledge and belief, the following representatio
 
 #### Fidelity Bond
 
-43. A fidelity bond meeting the requirements of ERISA Section 412 was in effect throughout the plan year in the amount of $[Amount], which equals or exceeds 10% of plan assets (up to the required maximum).
+43. A fidelity bond meeting the requirements of ERISA Section 412 was in effect throughout the plan year in the amount of $[Amount], which equals or exceeds 10% of the plan funds handled in the prior year (minimum $1,000; maximum $500,000, or $1,000,000 if the Plan holds employer securities or is a pooled employer plan).
 
 44. The fidelity bond covers all persons who handle plan funds or other property, as required by ERISA.
 
@@ -239,21 +248,24 @@ We confirm, to the best of our knowledge and belief, the following representatio
 
 #### Certification
 
-50. We have elected, as permitted by 29 CFR 2520.103-8, to limit the scope of the audit by instructing you not to audit investment information prepared and certified by [Custodian/Trustee Name].
+50. We have elected to have an ERISA Section 103(a)(3)(C) audit, under which your audit need not extend to investment information prepared and certified by [Custodian/Trustee Name]. We have determined that this election is permissible in the circumstances. We acknowledge that the election does not affect our responsibility for the financial statements.
 
-51. We have determined that [Custodian/Trustee Name] is a qualifying institution under DOL regulations (i.e., a bank, trust company, or insurance carrier regulated by a federal or state agency).
+51. We have determined that [Custodian/Trustee Name] is a qualified institution under ERISA Section 103(a)(3)(C) (i.e., a bank, trust company or similar institution, or an insurance carrier, that is regulated, supervised, and subject to periodic examination by a state or federal agency).
 
 52. We have obtained the certification from [Custodian/Trustee Name] and have provided it to you.
 
-53. We have evaluated the certification and believe it meets the requirements of 29 CFR 2520.103-8, including that it:
+53. We have evaluated the certification and determined that it meets the requirements of 29 CFR 2520.103-5, including that it:
     - Was prepared and certified by a qualifying institution
     - Includes all required information (beginning and ending values, investment income, realized and unrealized gains/losses, and all transactions)
-    - Certifies that the information is complete and accurate
+    - Certifies that the information is both complete and accurate
+    - Is signed by a person authorized to represent the institution
     - Covers the entire plan year
+
+53a. We are responsible for whether the certified investment information is appropriately measured, presented, and disclosed in accordance with GAAP, and have determined that it is.
 
 54. We have compared the certified investment information to the related information in the financial statements and have found no material differences. [Or: We have disclosed to you all differences between the certification and the financial statements and have made appropriate adjustments.]
 
-55. We understand that because of the limited scope election, you will disclaim an opinion on the financial statements taken as a whole.
+55. We understand that your report will contain a two-part opinion: one on the amounts and disclosures not covered by the certification, and one on whether the certified investment information in the financial statements agrees to, or is derived from, the certification in all material respects.
 
 #### Non-Certified Assets (If Applicable)
 
@@ -267,7 +279,7 @@ We confirm, to the best of our knowledge and belief, the following representatio
 
 58. The information in the Form 5500 and related schedules is complete, accurate, and consistent with the audited financial statements.
 
-59. We have provided you with a substantially complete draft Form 5500 before the completion of your audit procedures.
+59. We have provided you with a substantially complete draft Form 5500, including schedules, before the date of your report.
 
 60. [If differences exist: We have disclosed to you all known differences between the amounts reported in the financial statements and the amounts reported in the Form 5500, and these differences are explained in Note [X] to the financial statements.]
 
@@ -310,7 +322,7 @@ ___________________________________
 
 ### Additional Representations for Full Scope Audits
 
-*Include all representations from the Limited Scope template above, EXCEPT Part III (Limited Scope Specific Representations). Add the following representations:*
+*A "full scope" audit is an ERISA audit for which management does not make the Section 103(a)(3)(C) election. Include all representations from the Limited Scope template above, EXCEPT Part III (Limited Scope Specific Representations). Renumber as needed. Add the following representations:*
 
 ---
 
@@ -345,7 +357,7 @@ ___________________________________
 
 59. [If the Plan holds alternative investments such as hedge funds, private equity, real estate: We have disclosed to you all alternative investments held by the Plan. The fair values of these investments represent our best estimate of the price that would be received to sell the assets in an orderly transaction between market participants.]
 
-60. We have evaluated the ability of the Plan to redeem or liquidate investments and have properly classified investments as current or long-term.
+60. We have evaluated the ability of the Plan to redeem or liquidate investments and have properly disclosed redemption restrictions, unfunded commitments, and fair value hierarchy or net asset value practical-expedient information.
 
 ---
 
@@ -363,7 +375,7 @@ ___________________________________
 
 61. Opening balances have been properly recorded and reflect appropriate accounting policies consistently applied.
 
-62. [If predecessor auditor exists: We have authorized the predecessor auditor, [Predecessor Firm Name], to respond to your inquiries and provide access to their working papers.]
+62. [If predecessor auditor exists: We have authorized the predecessor auditor, [Predecessor Firm Name], to respond to your inquiries and provide access to their audit documentation.]
 
 63. [If no predecessor auditor: The Plan has not been previously audited. The opening balances were derived from [describe source, e.g., trustee records, prior Form 5500 filings].]
 
@@ -373,7 +385,7 @@ ___________________________________
 
 65. [For new plans: The Plan was properly established effective [Date] and has received/applied for a determination letter from the IRS. / The Plan is maintained on a pre-approved document with a current opinion letter.]
 
-66. [For first audit after growth: The Plan exceeded 100 participants with account balances at the beginning of [plan year], triggering the audit requirement for the first time.]
+66. [For first audit after growth: The Plan had more than 120 participants with account balances at the beginning of [plan year] (or 100 or more, if it could not use or did not elect the 80-120 rule), triggering the audit requirement for the first time.]
 
 67. [For plans resulting from merger/spinoff: The Plan received assets from [Predecessor Plan] effective [Date]. The transferred assets were valued at $[Amount] as of the transfer date.]
 
@@ -395,7 +407,8 @@ ___________________________________
 
 We acknowledge that participant contributions totaling $[Amount] on [Number] occasions were not remitted to the trust within the time frame required by DOL regulations. These late remittances have been:
 
-[ ] Corrected through the DOL's Voluntary Fiduciary Correction Program (VFCP)
+[ ] Corrected through a full application to the DOL's Voluntary Fiduciary Correction Program (VFCP)
+[ ] Self-corrected through the VFCP Self-Correction Component (available since March 17, 2025, if its conditions are met; see [Correction Programs](401k-correction-programs.md))
 [ ] Disclosed in the Schedule of Delinquent Participant Contributions
 [ ] Corrected with lost earnings calculated using the DOL Online Calculator
 
@@ -415,7 +428,7 @@ We acknowledge the following prohibited transactions occurred during the plan ye
 |-------------|--------|------------------|-------------------|
 | [Describe transaction] | $_____ | ______________ | Corrected/Pending |
 
-These transactions have been properly disclosed in Schedule G (Part III) of the Form 5500 and in the notes to the financial statements.
+These transactions have been properly disclosed in Schedule G (Part III) of the Form 5500 (or, for late participant contributions, on Schedule H line 4a and the related schedule) and in the notes to the financial statements.
 
 [If corrected: The excise tax under IRC Section 4975 has been calculated and paid/will be paid.]
 
@@ -446,10 +459,10 @@ The excess amount of $[Amount] has been [refunded/contributed] and properly repo
 
 We confirm that hardship distributions made during the plan year were in accordance with the plan document and IRS regulations. For each hardship distribution:
 
-- The participant provided documentation of an immediate and heavy financial need
+- The participant provided documentation of an immediate and heavy financial need [or a written self-certification, if the Plan permits it]
 - The distribution did not exceed the amount necessary to satisfy the financial need
-- The participant had obtained all other currently available distributions and loans under the Plan
-- [For pre-2020 distributions: The participant was suspended from making elective deferrals for six months following the distribution]
+- The participant had obtained all other currently available distributions under the Plan [and loans, only if the Plan still requires them]
+- The participant's elective deferrals were not suspended because of the distribution (six-month suspensions have been [prohibited since January 1, 2020](https://www.irs.gov/retirement-plans/correct-common-hardship-distribution-errors))
 
 ---
 
@@ -479,8 +492,9 @@ We confirm that the Plan is being terminated effective [Date]. We represent that
 
 - Participants have been notified of the termination
 - All contributions due through the termination date have been made
-- A favorable determination letter on termination [has been/will be] requested from the IRS
-- Assets will be distributed as soon as administratively feasible following receipt of the determination letter
+- All affected participants became fully vested as of the termination date
+- [If applicable: A favorable determination letter on termination [has been/will be] requested from the IRS]
+- Assets will be distributed as soon as administratively feasible (generally within 12 months of termination, subject to any pending determination letter request)
 - The Plan continues to be administered in accordance with ERISA pending final distribution
 
 ---
@@ -515,42 +529,52 @@ Use this checklist to ensure all required representations are obtained.
 
 #### AU-C 580 Required Representations
 
+Paragraph numbers are not given here because they were not checked against the current codification. Confirm them in AU-C 580.
+
 | Representation | Included? | AU-C Reference |
 |---------------|-----------|----------------|
-| Responsibility for financial statements | [ ] | 580.10 |
-| Provided all relevant information | [ ] | 580.11a |
-| All transactions recorded | [ ] | 580.11b |
-| Fraud by management | [ ] | 580.12a |
-| Fraud by employees | [ ] | 580.12a |
-| Fraud allegations received | [ ] | 580.12b |
-| Noncompliance with laws | [ ] | 580.13 |
-| Related party transactions | [ ] | 580.19 |
-| Subsequent events | [ ] | 580.20 |
-| Estimates are reasonable | [ ] | 580.15 |
+| Responsibility for financial statements | [ ] | 580 |
+| Responsibility for internal control, including over fraud | [ ] | 580 |
+| Provided all relevant information | [ ] | 580 |
+| All transactions recorded | [ ] | 580 |
+| Fraud risk assessment disclosed | [ ] | 580, 240 |
+| Fraud by management or employees | [ ] | 580, 240 |
+| Fraud allegations received | [ ] | 580, 240 |
+| Noncompliance with laws | [ ] | 580, 250 |
+| Uncorrected misstatements immaterial | [ ] | 580, 450 |
+| Litigation and claims | [ ] | 580, 501 |
+| Estimates are reasonable | [ ] | 580, 540 |
+| Related party transactions | [ ] | 580, 550 |
+| Subsequent events | [ ] | 580, 560 |
 
 #### SAS 136 Required Representations
 
-| Representation | Included? | SAS 136 Reference |
+SAS 136 specifically requires the first group. The second group is common practice for plan audits, tailored to risk. See [AICPA SAS 136 resource center](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center).
+
+| Representation | Included? | Basis |
 |---------------|-----------|-------------------|
-| Plan administered per documents | [ ] | Appendix A |
-| Plan qualified status | [ ] | Appendix A |
-| Contributions per plan document | [ ] | Appendix A |
-| Benefits paid per plan document | [ ] | Appendix A |
-| Participant data accurate | [ ] | Appendix A |
-| Compliance tests performed | [ ] | Appendix A |
-| Party-in-interest transactions | [ ] | Appendix A |
-| Fidelity bond in place | [ ] | Appendix A |
-| Form 5500 responsibility | [ ] | Appendix A |
-| Required notices provided | [ ] | Appendix A |
+| Most current plan instrument, with amendments, provided | [ ] | AU-C 703 |
+| Responsibility for administering the plan and conforming transactions to its provisions | [ ] | AU-C 703 |
+| Section 103(a)(3)(C) election, if made, and responsibility for it | [ ] | AU-C 703 |
+| Plan qualified status | [ ] | Common practice |
+| Contributions per plan document | [ ] | Common practice |
+| Benefits paid per plan document | [ ] | Common practice |
+| Participant data accurate | [ ] | Common practice |
+| Compliance tests performed | [ ] | Common practice |
+| Party-in-interest transactions | [ ] | Common practice |
+| Fidelity bond in place | [ ] | Common practice |
+| Form 5500 responsibility | [ ] | Common practice |
+| Required notices provided | [ ] | Common practice |
 
 #### Limited Scope Specific Representations
 
 | Representation | Included? | Notes |
 |---------------|-----------|-------|
-| Election to limit scope | [ ] | |
+| Election of Section 103(a)(3)(C) audit is permissible | [ ] | |
 | Qualifying institution determination | [ ] | |
 | Certification obtained and evaluated | [ ] | |
-| Certification meets requirements | [ ] | |
+| Certification meets 29 CFR 2520.103-5 | [ ] | |
+| Certified information measured, presented and disclosed under GAAP | [ ] | |
 | Comparison to financial statements | [ ] | |
 | Non-certified assets disclosed | [ ] | |
 
@@ -576,12 +600,12 @@ Use this checklist to ensure all required representations are obtained.
 **Resolution Options:**
 1. Discuss the reason for refusal and address concerns
 2. Modify the representation if supported by evidence
-3. If modification not appropriate, consider:
-   - Scope limitation
-   - Withdrawal from engagement
-   - Qualified or adverse opinion
+3. If management still refuses:
+   - Reevaluate management's integrity and the reliability of other representations and evidence
+   - Consider the effect on the opinion under AU-C 705. Refusal to acknowledge the core responsibilities (fair presentation, complete information, all transactions recorded) leads to a disclaimer of opinion or withdrawal, not a routine modification
+   - Consider withdrawal, where permitted
 
-**Professional Guidance:** AU-C 580.22-23 addresses management's refusal to provide representations.
+**Professional Guidance:** AU-C 580 and AU-C 705 address requested representations that are not provided or not reliable.
 
 ---
 
@@ -615,9 +639,9 @@ Use this checklist to ensure all required representations are obtained.
 **Problem:** The representation letter must be dated as of the audit report date, but management wants to sign earlier.
 
 **Resolution:**
-- The letter can be signed before the report date
-- The letter must be dated as of, or immediately prior to, the report date
-- If significant time passes between signing and report date, consider updating representations
+- The letter is dated as of the date of the auditor's report
+- The auditor should have the signed letter before releasing the report
+- If management signs early and the report date moves, obtain an updated letter or updated representations through the actual report date
 
 ---
 
@@ -651,6 +675,7 @@ Use this checklist to ensure all required representations are obtained.
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Updated for the Section 103(a)(3)(C) two-part opinion, SAS 136 representations, hardship rules, and VFCP self-correction |
 
 ---
 

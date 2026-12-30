@@ -1,5 +1,7 @@
 # First-Year 401(k) Plan Audit Considerations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Comprehensive Guide for Initial Plan Audits
 
 This guide covers the unique considerations, procedures, and requirements for conducting a first-year audit of a 401(k) plan. First-year audits present distinct challenges including the absence of prior year audited balances, initial qualification verification, and establishing baseline procedures.
@@ -29,13 +31,17 @@ This guide covers the unique considerations, procedures, and requirements for co
 
 ### The 100-Participant Threshold
 
-A 401(k) plan requires an audit when it has **100 or more participants with account balances**. For first-year plans, this count is taken at the **end** of the plan year (not the beginning, since no participants have balances at the beginning of a new plan).
+A 401(k) plan requires an audit when it has **100 or more participants with account balances** and files as a large plan. For first-year plans, this count is taken at the **end** of the plan year (not the beginning, since no participants have balances at the beginning of a new plan).
 
 ### 2023 Participant Count Changes
 
 **Effective for plan years beginning January 1, 2023**, the DOL changed the counting methodology:
 - Count only participants **with account balances** (not all eligible employees)
 - This applies to both first-year and existing plan audits
+- Existing plans count at the **beginning** of the plan year. Under the 80-120 rule (29 CFR 2520.103-1(d)), a plan that filed as small last year can stay small until it has more than 120
+- **Under 100 is not automatically audit-free.** A small plan must also meet the waiver conditions in [29 CFR 2520.104-46](https://www.law.cornell.edu/cfr/text/29/2520.104-46): generally 95% of assets in qualifying investments, or a large enough fidelity bond, plus extra summary annual report disclosures
+
+Source: [88 FR 11793](https://www.govinfo.gov/content/pkg/FR-2023-02-24/pdf/2023-02652.pdf). The "No" answers below assume the waiver conditions are met.
 
 #### First-Year Audit Trigger Scenarios
 
@@ -47,7 +53,7 @@ A 401(k) plan requires an audit when it has **100 or more participants with acco
 | New plan, short year, small | ≤7 months | 50 | No |
 | Plan merger (Year 1) | Any | 180 (merged) | May require Year 1 audit |
 
-### Key Principle - CORRECTED
+### Key Principle
 
 **First-year plans are NOT automatically exempt from audits.** The rules are:
 
@@ -69,7 +75,7 @@ A 401(k) plan requires an audit when it has **100 or more participants with acco
 
 ### The 7-Month Short Plan Year Deferral (29 CFR 2520.104-50)
 
-If your plan's first year is **7 months or less**, you may **defer** the audit:
+If your plan's first year is **7 months or less**, you may **defer** the audit. You still file Form 5500 for the short year, with (unaudited) financial statements and schedules and a statement that the audit is deferred under 29 CFR 2520.104-50 and why ([regulation](https://codes.findlaw.com/cfr/title-29-labor/cfr-sect-29-2520-104-50/)):
 
 | Plan Year Length | 100+ Participants at Year-End | Result |
 |------------------|-------------------------------|--------|
@@ -91,8 +97,8 @@ If an employer establishes a plan January 1 and immediately covers 100+ employee
 #### Plans That Start Large (Short Plan Year)
 
 If an employer establishes a plan mid-year (e.g., July 1) with 100+ employees:
-- If plan year ≤7 months: Audit can be **deferred** to Year 2
-- If plan year >7 months: Audit **required** in Year 1
+- July 1 to December 31 is 6 months, so the audit can be **deferred** to Year 2. A June 1 start (7 months) also qualifies
+- A May 1 start is 8 months: audit **required** in Year 1
 
 #### Spin-Off Plans
 
@@ -121,13 +127,13 @@ When plans merge into a newly established plan:
 - No predecessor auditor
 
 **Audit Considerations:**
-- Must establish opening balances through alternative procedures
-- Single-year financial statements acceptable
+- Opening balance is normally zero. Confirm that; if assets transferred in, audit the transfer
+- Single-year financial statements acceptable, because no prior year-end exists
 - Extra focus on plan document and qualification
 
 ### Scenario 2: Plan Crossed Threshold - No Prior Audit
 
-**Situation:** Plan existed for years but just crossed 100-participant threshold.
+**Situation:** Plan existed for years but just crossed the audit threshold (more than 120 participants with balances at the start of the year, if it filed as small the year before).
 
 **Key Characteristics:**
 - Plan has operating history
@@ -137,6 +143,7 @@ When plans merge into a newly established plan:
 **Audit Considerations:**
 - Opening balances from unaudited records
 - Prior Form 5500-SF as reference point
+- Prior year-end statement of net assets is still presented for comparison (see [Financial Statement Presentation](#financial-statement-presentation))
 - May need to verify historical transactions
 
 ### Scenario 3: First Audit After Predecessor Auditor
@@ -203,6 +210,7 @@ In addition to standard PBC items, request:
 | Original plan document | Confirm initial provisions |
 | All plan amendments since inception | Document evolution |
 | IRS determination/opinion letter | Confirm initial qualification |
+| Current-year draft Form 5500 (needed before the report is dated) | AU-C 703 procedure |
 | All prior Form 5500/5500-SF filings | Historical reference |
 | Historical participant counts | Understand growth pattern |
 | Board resolutions authorizing plan | Corporate authority |
@@ -359,10 +367,10 @@ FIRST-YEAR PLAN DOCUMENT SUMMARY
 Plan Name: _______________________________________________
 Plan Establishment Date: _________________________________
 Plan Effective Date: _____________________________________
-Plan Type: [ ] Traditional  [ ] Safe Harbor  [ ] SIMPLE  [ ] Other
+Plan Type: [ ] Traditional  [ ] Safe Harbor  [ ] SIMPLE 401(k)  [ ] Other
 
 Original Document:
-  Type: [ ] Prototype  [ ] Volume Submitter  [ ] Individually Designed
+  Type: [ ] Pre-approved (formerly Prototype/Volume Submitter)  [ ] Individually Designed
   Document Provider: _____________________________________
   Opinion/Determination Letter: [ ] Yes  [ ] Pending  [ ] N/A
   Letter Date: ___________________________________________
@@ -405,7 +413,7 @@ Prepared By: ______________________ Date: _________________
 |-----------|-------------|---------|
 | Obtain IRS letter | Determination (individually designed) or opinion letter (pre-approved) | |
 | Verify plan type | Confirm plan document matches stated type | |
-| Verify timely adoption | Plan adopted before year-end for deductions | |
+| Verify timely adoption | Deferral provisions signed before the first deferral. A plan may be adopted up to the employer's tax return due date (with extensions) and treated as in effect for the prior year, but that does not reach back to employee deferrals | |
 | Verify effective date | Benefits provided from effective date | |
 | Review for required provisions | Confirm required plan terms | |
 | Check for disqualifying provisions | Identify prohibited provisions | |
@@ -414,10 +422,10 @@ Prepared By: ______________________ Date: _________________
 
 | Issue | Description | Correction |
 |-------|-------------|------------|
-| Late adoption | Plan document not signed before year-end | May lose deduction for first year |
-| Missing provisions | Required terms not in document | Amend and consider VCP |
+| Late adoption | Plan document not signed before deferrals began, or after the employer's extended return due date | Deferrals may be invalid or the deduction lost for that year; get counsel. SCP does not cover failure to adopt an initial written plan |
+| Missing provisions | Required terms not in document | Amend; self-correction or VCP under [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf) |
 | Incorrect effective date | Operations don't match document | Retroactive amendment may be needed |
-| Late restatement | Predecessor plan not restated | Submit to VCP |
+| Late restatement | Predecessor plan not restated | Self-correction may be available; otherwise VCP |
 | Improper trust | Trust not properly established | Legal correction needed |
 
 ---
@@ -443,6 +451,7 @@ For new plans or short plan years:
 |------|-----------|---------|
 | Election timeliness | Verify elections made before compensation earned | |
 | Default provisions | If auto-enroll, verify proper notice | |
+| Mandatory auto-enrollment | Plans established on or after December 29, 2022 must auto-enroll (3%-10% default, 1 point annual increases) for plan years beginning after 2024, unless exempt (10 or fewer employees, employer under 3 years old, church, governmental, SIMPLE 401(k)). See [IRC 414A regulations](https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a) | |
 | First contributions | Trace first payroll contributions to accounts | |
 | Eligible compensation | Verify only eligible pay included | |
 
@@ -533,10 +542,9 @@ Issues Noted: ________________________________________________
 
 | Test | First-Year Consideration |
 |------|--------------------------|
-| ADP/ACP Test | Partial year - annualize? Use actual? |
-| Coverage Test | Count eligible employees for partial year |
-| Top-Heavy Test | First year determination date |
-| 410(b) Coverage | Partial year coverage calculations |
+| ADP/ACP Test | Use actual deferrals and plan compensation for the short period, per the plan document. With prior-year testing, a new plan may treat first-year NHCE ADP as 3% (or use the actual first-year figure) |
+| Coverage Test (410(b)) | Count eligible employees for the period the plan existed |
+| Top-Heavy Test | First year determination date is the last day of that year |
 
 ### First Year Top-Heavy Considerations
 
@@ -546,16 +554,17 @@ Issues Noted: ________________________________________________
 
 **Minimum Contribution Requirement:**
 - If top-heavy, 3% minimum applies
-- Pro-rated for short plan year? Follow plan document
+- Based on compensation for the period the plan document specifies
 
 ### Safe Harbor - First Year
 
 | Item | Requirement |
 |------|-------------|
-| Safe harbor notice | Must be provided 30-90 days before year begins |
-| New plan | Notice before effective date (or within reasonable time) |
-| Mid-year safe harbor | Special notice rules apply |
-| Contribution timing | Safe harbor contributions by year-end (match) or deadline (nonelective) |
+| Safe harbor notice | Match-based safe harbors: 30-90 days before year begins. Not required for nonelective (3%) safe harbors for plan years beginning after 2019 |
+| New plan | Notice (where required) as early as 90 days before, and no later than, the date the employee becomes eligible |
+| First plan year | A new safe harbor plan generally needs at least 3 months of deferrals in its first year (October 1 start for a calendar-year plan) |
+| Mid-year adoption | 3% nonelective may be added up to 30 days before year-end; 4% nonelective later. A match-based safe harbor cannot be added to an existing 401(k) mid-year |
+| Contribution timing | No later than 12 months after plan year-end; a match computed each payroll is due by the end of the following quarter |
 
 ---
 
@@ -575,7 +584,7 @@ Issues Noted: ________________________________________________
 | Presentation | Requirement |
 |--------------|-------------|
 | Statement period | Should reflect actual plan year (e.g., 7/1/XX - 12/31/XX) |
-| Comparative statements | Not required for first year |
+| Comparative statements | Not required for a brand-new plan. Required for an existing plan being audited for the first time |
 | Disclosure | Note should explain short year |
 
 ### Contribution Limits - Short Plan Year
@@ -590,14 +599,16 @@ Issues Noted: ________________________________________________
 **Example - Short Plan Year Limits:**
 ```
 Plan Year: July 1 - December 31 (6 months)
-Year: 2024
+Year: 2026
 
 Contribution Limits:
-  Employee Deferral (402(g)):    $23,000 (full year)
-  Catch-up (if eligible):        $7,500 (full year)
-  415 Annual Addition:           $69,000 × 6/12 = $34,500
-  Compensation Limit:            $345,000 × 6/12 = $172,500
+  Employee Deferral (402(g)):    $24,500 (full year)
+  Catch-up (if eligible, 50+):   $8,000 (full year)
+  415 Annual Addition:           $72,000 × 6/12 = $36,000
+  Compensation Limit:            $360,000 × 6/12 = $180,000
 ```
+
+The 415 limit is prorated only if the *limitation year* is also short. Many plan documents keep a 12-month limitation year for a new plan, so check the document. Limits for other years are in [Contribution Rules](401k-contribution-rules.md).
 
 ### Testing Adjustments for Short Year
 
@@ -616,9 +627,10 @@ Contribution Limits:
 
 | Presentation Options | Notes |
 |---------------------|-------|
-| Single year presentation | Acceptable and common |
-| No comparative required | Prior year doesn't exist |
-| Opening balance note | May disclose beginning of year if applicable |
+| New plan: single year presentation | Acceptable, because no prior year-end exists |
+| Existing plan, first audit: comparative presentation | ERISA Section 103(b)(3)(A) calls for assets and liabilities to be shown in comparative form with the prior year-end. The prior-year column must be clearly labeled if it is not audited, and the auditor must still get enough evidence on opening balances |
+
+Confirm the presentation and the related report wording against AU-C Section 703 and the current AICPA employee benefit plan guide.
 
 ### First-Year Statement of Changes
 
@@ -646,15 +658,15 @@ Note X - First Year of Audit
 The Plan was established effective [date] and this represents the
 first year for which an audit of the Plan's financial statements
 has been performed. [The Plan was previously exempt from audit
-requirements as it had fewer than 100 eligible participants at
-the beginning of prior plan years.]
+requirements because it filed as a small plan and met the
+conditions of 29 CFR 2520.104-46 in prior plan years.]
 
 OR
 
-The Plan was established effective July 1, 2024, resulting in a
+The Plan was established effective July 1, 2026, resulting in a
 short initial plan year of six months. Accordingly, these
-financial statements cover the period from July 1, 2024 through
-December 31, 2024.
+financial statements cover the period from July 1, 2026 through
+December 31, 2026.
 ```
 
 ---
@@ -674,18 +686,18 @@ December 31, 2024.
 
 | Issue | Description | Correction |
 |-------|-------------|------------|
-| Early contributions | Deferrals before employee eligible | Refund excess, consider VCP |
-| Late enrollment | Employees not enrolled timely | QNEC, consider VCP |
-| Incorrect formula | Contributions not per plan document | Correct and consider VCP |
-| Missing safe harbor notice | Notice not timely provided | May lose safe harbor status |
+| Early contributions | Deferrals before employee eligible | Refund, or a corrective amendment; self-correct or VCP |
+| Late enrollment | Employees not enrolled timely | QNEC (generally 50% of the missed deferral; 25% or 0% in some cases), missed match and earnings; self-correct or VCP |
+| Incorrect formula | Contributions not per plan document | Correct; self-correct or VCP |
+| Missing safe harbor notice | Required notice not timely provided | Correct under EPCRS; the remedy depends on whether employees lost the chance to defer |
 
 ### Compliance Issues
 
 | Issue | Description | Correction |
 |-------|-------------|------------|
-| Late Form 5500 | Not filed or filed late | File immediately, may owe penalties |
+| Late Form 5500 | Not filed or filed late | File promptly through the DFVCP. Outside it, DOL penalties run up to $2,739/day with no cap, plus IRS penalties of $250/day up to $150,000 |
 | No fidelity bond | Bond not obtained | Obtain immediately |
-| Missing SPD | SPD not distributed | Distribute within 120 days |
+| Missing SPD | SPD not distributed | Distribute now; due within 120 days after a new plan becomes subject to ERISA |
 | No 404(a)-5 disclosures | Fee disclosures not provided | Provide immediately |
 
 ### Financial Statement Issues
@@ -791,8 +803,9 @@ December 31, 2024.
 | 8.1 | Perform analytical procedures (limited for first year) | | |
 | 8.2 | Evaluate opening balance conclusion | | |
 | 8.3 | Consider report modifications | | |
-| 8.4 | Obtain management representations | | |
-| 8.5 | Issue first-year audit report | | |
+| 8.4 | Obtain and read substantially complete draft Form 5500 before dating report | | |
+| 8.5 | Obtain management representations | | |
+| 8.6 | Issue first-year audit report | | |
 
 ---
 
@@ -809,19 +822,29 @@ December 31, 2024.
 | Situation | Potential Modification |
 |-----------|----------------------|
 | Opening balances cannot be verified | Qualified opinion on Statement of Changes |
-| Material prior period error | Prior period adjustment, possible qualification |
+| Material prior period error | Correct and disclose; qualified or adverse opinion if not corrected |
 | Significant scope limitation | Qualified or disclaimer |
-| Going concern (plan terminating) | Emphasis paragraph |
+| Plan terminating | Statements move to the liquidation basis; consider an emphasis-of-matter paragraph |
 
 ### Sample Report Language - First Year
 
 If opening balances verified:
 ```
-[Standard limited scope report - no modification needed]
+[Standard ERISA Section 103(a)(3)(C) or full scope report under AU-C 703 -
+no modification needed. The 103(a)(3)(C) election itself does not lead to
+a disclaimer.]
 ```
 
-If opening balances NOT verified:
+If opening balances NOT verified (partial illustration in our own words, not AICPA text; under AU-C 703 the Opinion section comes first and the Basis section follows it). An opinion can also be split, for example unmodified on the year-end statement of net assets and qualified on the statement of changes:
 ```
+Qualified Opinion on the Statement of Changes in Net Assets
+Available for Benefits
+
+In our opinion, except for the possible effects of the matter
+described in the Basis for Qualified Opinion section, the
+statement of changes in net assets available for benefits for the
+year ended December 31, 20XX is presented fairly...
+
 Basis for Qualified Opinion
 
 We were unable to obtain sufficient appropriate audit evidence
@@ -831,11 +854,6 @@ necessary. Consequently, we were unable to determine whether
 adjustments might have been necessary in respect of the statement
 of changes in net assets available for benefits for the year
 ended December 31, 20XX.
-
-Qualified Opinion
-
-In our opinion, except for the possible effects of the matter
-described in the Basis for Qualified Opinion section...
 ```
 
 ---
@@ -849,4 +867,4 @@ described in the Basis for Qualified Opinion section...
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

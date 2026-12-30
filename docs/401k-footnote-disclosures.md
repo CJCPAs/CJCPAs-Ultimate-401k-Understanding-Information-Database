@@ -1,8 +1,10 @@
 # Financial Statement Note Disclosure Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-This document provides comprehensive footnote disclosure templates for 401(k) plan financial statements. Templates are organized by category with fill-in-the-blank placeholders indicated by [BRACKETS].
+This document provides footnote disclosure templates for 401(k) plan financial statements. Templates are organized by category with fill-in-the-blank placeholders indicated by [BRACKETS]. The wording is illustrative: it is not text from the FASB Codification or an AICPA publication, and it must be tailored to the plan document, the facts, and the GAAP in effect for the year presented. Bracketed dollar limits must match the plan year being reported.
 
 ---
 
@@ -31,7 +33,17 @@ The [PLAN NAME] (the "Plan") is a defined contribution plan covering all eligibl
 
 **Employee Contributions**
 
-Participants may elect to defer up to [XX]% of their eligible compensation on a pre-tax basis, subject to Internal Revenue Code ("IRC") limitations. For the plan year ended [DATE], the maximum elective deferral was $[23,500] ($[31,000] for participants age 50 and older). Participants may also elect to make Roth (after-tax) contributions subject to the same limitations.
+Participants may elect to defer up to [XX]% of their eligible compensation on a pre-tax basis, subject to Internal Revenue Code ("IRC") limitations. For the plan year ended [DATE], the maximum elective deferral was $[AMOUNT] ($[AMOUNT] for participants age 50 and older) [and $[AMOUNT] for participants who attained ages 60 through 63 during the year]. Participants may also elect to make Roth (after-tax) contributions subject to the same limitations.
+
+*Amounts by calendar year (do not print this table in the footnote):*
+
+| | 2024 | 2025 | 2026 | 2027 |
+|---|------|------|------|------|
+| Elective deferral limit | $23,000 | $23,500 | $24,500 | $25,500 |
+| With age 50+ catch-up | $30,500 | $31,000 | $32,500 | $34,000 |
+| With age 60-63 catch-up (if the plan allows it) | n/a | $34,750 | $35,750 | $37,250 |
+
+Sources: [Notice 2025-67 (2026)](https://www.irs.gov/pub/irs-drop/n-25-67.pdf); [Notice 2026-66 (2027)](https://www.irs.gov/pub/irs-drop/n-26-66.pdf); [IRS COLA history](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions).
 
 **Employer Matching Contributions**
 
@@ -84,7 +96,7 @@ Employer matching and profit sharing contributions vest 100% after [3] years of 
 Participants are immediately vested in all employer contributions.
 
 *Safe Harbor Vesting:*
-Participants are immediately vested in all Safe Harbor contributions. Non-Safe Harbor employer contributions vest according to [the schedule described above].
+Participants are immediately vested in all Safe Harbor contributions. [For a qualified automatic contribution arrangement (QACA): Safe Harbor contributions vest 100% after [2] years of service.] Non-Safe Harbor employer contributions vest according to [the schedule described above].
 
 #### Forfeitures
 
@@ -96,7 +108,7 @@ Upon termination of employment, death, disability, or attainment of age 59½, pa
 
 #### Participant Loans
 
-The Plan permits participants to borrow from their account balances up to the lesser of $50,000 (reduced by the highest outstanding loan balance during the preceding 12 months) or 50% of the participant's vested account balance. Loans bear interest at [prime rate plus 1%] and must be repaid within [5] years, or up to [15/20/25] years for the purchase of a primary residence. Principal and interest are repaid through payroll deductions.
+The Plan permits participants to borrow from their account balances up to the lesser of $50,000 (reduced by the excess, if any, of the highest outstanding loan balance during the preceding 12 months over the current outstanding balance) or 50% of the participant's vested account balance. Loans bear interest at [prime rate plus 1%] and must be repaid within [5] years, or up to [15/20/25] years for the purchase of a primary residence. Principal and interest are repaid through payroll deductions.
 
 *Alternative - No Loans:*
 The Plan does not permit participant loans.
@@ -119,13 +131,15 @@ The preparation of financial statements in conformity with GAAP requires managem
 
 #### Investment Valuation and Income Recognition
 
-Investments are reported at fair value. Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. See Note [X] for discussion of fair value measurements.
+Investments are reported at fair value[, except for fully benefit-responsive investment contracts, which are reported at contract value]. Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. See Note [X] for discussion of fair value measurements.
 
 Purchases and sales of securities are recorded on a trade-date basis. Interest income is recorded on the accrual basis. Dividends are recorded on the ex-dividend date. Net appreciation (depreciation) includes the Plan's gains and losses on investments bought and sold as well as held during the year.
 
 #### Fully Benefit-Responsive Investment Contracts
 
-The Plan holds investments in [stable value fund / guaranteed investment contracts] that are fully benefit-responsive. These investments are reported at fair value in the Statement of Net Assets Available for Benefits with an adjustment to contract value in a separate line item. Contract value represents contributions plus accumulated interest. Participants may ordinarily direct the withdrawal or transfer of all or a portion of their investment at contract value. See Note [X] for additional information.
+The Plan holds [guaranteed investment contracts / synthetic investment contracts] that are fully benefit-responsive. These contracts are reported at contract value in the Statement of Net Assets Available for Benefits. Contract value is the relevant measure because it is the amount participants would receive if they initiated permitted transactions under the terms of the Plan. Contract value represents contributions plus accumulated interest. Participants may ordinarily direct the withdrawal or transfer of all or a portion of their investment at contract value. See Note [X] for additional information.
+
+*Drafting note:* ASU 2015-12 (Part I) made contract value the only required measure for fully benefit-responsive contracts. The older presentation (fair value on the face of the statement, with a separate "adjustment to contract value" line) is no longer used. A plan that owns units of a stable value **collective trust**, rather than the contracts themselves, normally reports those units at net asset value (the practical expedient), not under this policy. See [Baker Tilly's summary of ASU 2015-12](https://www.bakertilly.com/insights/asu-2015-12-simplifies-reporting-for-benefit-plans).
 
 *Alternative - If no stable value:*
 The Plan does not hold any investments in fully benefit-responsive investment contracts.
@@ -147,7 +161,11 @@ In [MONTH YEAR], the Financial Accounting Standards Board ("FASB") issued Accoun
 
 ### Note 3: Tax Status
 
+*For an individually designed plan with a determination letter:*
 The Plan obtained its latest determination letter on [DATE], in which the Internal Revenue Service ("IRS") stated that the Plan, as then designed, was in compliance with applicable requirements of the IRC. The Plan has been amended since receiving the determination letter; however, the Plan administrator and the Plan's tax counsel believe that the Plan is currently designed and being operated in compliance with the applicable requirements of the IRC and, therefore, believe that the Plan is qualified and the related trust is tax-exempt.
+
+*Alternative - Pre-approved plan (most 401(k) plans):*
+The Plan uses a pre-approved plan document. The document provider received an opinion letter from the IRS dated [DATE], which stated that the form of the pre-approved plan is acceptable under the applicable requirements of the IRC. The Plan itself has not received its own determination letter. The Plan administrator believes that the Plan is designed and is being operated in compliance with the applicable requirements of the IRC and, therefore, that the Plan is qualified and the related trust is tax-exempt.
 
 GAAP requires Plan management to evaluate tax positions taken by the Plan and recognize a tax liability if the Plan has taken an uncertain position that more likely than not would not be sustained upon examination by the IRS. The Plan administrator has analyzed the tax positions taken by the Plan, and has concluded that as of [DATE], there are no uncertain positions taken or expected to be taken that would require recognition of a liability or disclosure in the financial statements.
 
@@ -184,7 +202,7 @@ Following is a description of the valuation methodologies used for assets measur
 *Alternative for privately held employer securities:*
 **Employer Securities**: The Plan holds stock of [COMPANY NAME], a privately held company. These securities are valued based on an independent appraisal performed annually as of [DATE]. The valuation methodology considers factors such as earnings, book value, and market comparables. These securities are classified within Level 3 of the fair value hierarchy.
 
-**Self-Directed Brokerage Accounts**: Investments in self-directed brokerage accounts consist primarily of mutual funds, stocks, bonds, and money market funds. These investments are valued at quoted market prices and are classified within Level 1 of the fair value hierarchy.
+**Self-Directed Brokerage Accounts**: Investments in self-directed brokerage accounts consist primarily of mutual funds, stocks, bonds, and money market funds. These investments are valued at quoted market prices and are classified within Level 1 of the fair value hierarchy[, except individual bonds, which are valued using observable inputs and classified within Level 2].
 
 #### Fair Value Hierarchy Table
 
@@ -209,7 +227,7 @@ The following table summarizes investments for which fair value is measured usin
 
 | Investment | Fair Value | Unfunded Commitments | Redemption Frequency | Redemption Notice Period |
 |------------|-----------|---------------------|---------------------|------------------------|
-| Common/collective trust - stable value | $X | N/A | Daily | None |
+| Common/collective trust - stable value | $X | N/A | Daily for participants | [None for participants; up to [12] months for a plan-level exit] |
 | Common/collective trust - equity index | X | N/A | Daily | None |
 | Common/collective trust - target date | X | N/A | Daily | None |
 | **Total** | **$X** | | | |
@@ -252,6 +270,8 @@ Plan assets include investments in [FUND NAME], representing approximately [X]% 
 
 ### Note: Investments
 
+*Optional. ASU 2015-12 (Part II) removed the requirements to list individual investments that are 5% or more of net assets and to break out net appreciation by general type of investment. Net appreciation or depreciation is still reported in total. Use the tables below only if management chooses to present them; significant concentrations of risk still need disclosure (see Note 7).*
+
 The following presents investments that represent 5% or more of the Plan's net assets at [DATE]:
 
 | Investment | Fair Value |
@@ -274,26 +294,21 @@ During the plan year ended [DATE], the Plan's investments (including gains and l
 
 ### Note: Fully Benefit-Responsive Investment Contracts (Stable Value)
 
-The Plan holds a fully benefit-responsive investment contract with [INSURANCE COMPANY/STABLE VALUE FUND NAME]. This investment is presented at fair value in the Statement of Net Assets Available for Benefits with an adjustment to contract value in a separate line item.
+*Use when the Plan itself (or its master trust) holds the contracts. If the Plan owns units of a pooled stable value collective trust, use the NAV disclosures in Note 4 instead.*
 
-As described in ASC 962, *Plan Accounting – Defined Contribution Pension Plans*, investment contracts held by a defined contribution plan are required to be reported at fair value. However, contract value is the relevant measurement attribute for that portion of the net assets available for benefits of a defined contribution plan attributable to fully benefit-responsive investment contracts because contract value is the amount participants would receive if they were to initiate permitted transactions under the terms of the Plan.
+The Plan holds [a] fully benefit-responsive investment contract[s] with [INSURANCE COMPANY / CONTRACT ISSUER NAME]. The contract[s] meet the fully benefit-responsive criteria in ASC 962, *Plan Accounting - Defined Contribution Pension Plans*, and [is/are] reported at contract value. Contract value is the relevant measure because it is the amount participants would receive if they initiated permitted transactions under the terms of the Plan.
 
-The stable value fund invests primarily in investment contracts issued by insurance companies and other financial institutions, fixed income securities, and money market funds. Participants may ordinarily direct the withdrawal or transfer of all or a portion of their investment at contract value.
+The stable value account invests primarily in investment contracts issued by insurance companies and other financial institutions, fixed income securities, and money market funds. Participants may ordinarily direct the withdrawal or transfer of all or a portion of their investment at contract value.
 
-As of [DATE], the fair value and contract value of the fully benefit-responsive investment contracts were as follows:
-
-| | [CURRENT YEAR] | [PRIOR YEAR] |
-|---|---------------|--------------|
-| Fair value | $X | $X |
-| Adjustment from fair value to contract value | X | X |
-| **Contract value** | **$X** | **$X** |
-
-The average yield and crediting interest rate for the stable value fund were as follows:
+As of [DATE], the contract value of the fully benefit-responsive investment contracts, by type, was as follows:
 
 | | [CURRENT YEAR] | [PRIOR YEAR] |
 |---|---------------|--------------|
-| Average yield | X.XX% | X.XX% |
-| Crediting interest rate | X.XX% | X.XX% |
+| Traditional guaranteed investment contracts | $X | $X |
+| Synthetic guaranteed investment contracts | X | X |
+| **Total contract value** | **$X** | **$X** |
+
+*Drafting note:* since ASU 2015-12, plans no longer have to disclose the fair value of these contracts, reconcile fair value to contract value, or disclose average yields. The nature and risks of the contracts must still be described, including the events below. See [Marcum's summary](https://www.marcumllp.com/insights/simple-is-always-better).
 
 The crediting interest rate is based on an agreed-upon formula with the issuer, but may not be less than zero. Such rate is reviewed on a quarterly basis for resetting.
 
@@ -304,6 +319,8 @@ Certain events limit the ability of the Plan to transact at contract value with 
 - Changes to competing investment options
 - Failure to qualify under Section 401(a) of the IRC
 
+[In addition, certain events allow the issuer to terminate the contract with the Plan and settle at an amount different from contract value, such as [an uncured violation of the investment guidelines / a breach of a material obligation / a material misrepresentation].]
+
 The Plan administrator does not believe that any events that would limit the Plan's ability to transact at contract value with participants are probable of occurring.
 
 ---
@@ -312,7 +329,9 @@ The Plan administrator does not believe that any events that would limit the Pla
 
 The Plan offers participants the option to invest a portion of their account balance in a self-directed brokerage account ("SDBA") through [BROKERAGE PROVIDER]. Participants may invest in a wide range of investments including mutual funds, exchange-traded funds, individual stocks, and bonds, subject to certain restrictions as outlined in the Plan document.
 
-As of [DATE], the SDBA held investments with a fair value of $[AMOUNT], representing approximately [X]% of total Plan assets. The investments held in the SDBA are participant-directed, and the Plan has no fiduciary responsibility for the selection of investments within the SDBA.
+As of [DATE], the SDBA held investments with a fair value of $[AMOUNT], representing approximately [X]% of total Plan assets. The investments held in the SDBA are selected by participants and are not designated investment alternatives of the Plan.
+
+*Drafting note:* do not state that the Plan or its fiduciaries have "no fiduciary responsibility" for the brokerage window. The DOL has said that fiduciaries remain bound by the duties of prudence and loyalty to participants who use a window, including attention to the nature and quality of the services provided (Field Assistance Bulletin 2012-02R, Q&A 39; see this [Haynes Boone summary](https://haynesboone.com/news/blogs/new-dol-guidance-regarding-fee-disclosures-and-brokerage-windows)).
 
 ---
 
@@ -373,11 +392,13 @@ The Plan limits participant investment in digital assets to [X]% of account bala
 
 **DOL Guidance**
 
-On March 10, 2022, the Department of Labor issued Compliance Assistance Release No. 2022-01, expressing significant concerns about the prudence of exposing 401(k) plan participants to direct investments in cryptocurrencies. The Plan's fiduciaries have evaluated these concerns and [describe fiduciary analysis and rationale for offering digital assets].
+*Drafting note:* GAAP does not require a discussion of DOL guidance, so include this paragraph only if management wants it. Earlier versions of this template cited Compliance Assistance Release 2022-01 (March 2022, "extreme care"). The DOL [rescinded that release](https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases) on May 28, 2025 through Compliance Assistance Release 2025-01, and now takes a neutral position. ERISA's ordinary duties of prudence and loyalty still apply.
+
+The Plan's fiduciaries evaluated the digital asset option under ERISA's prudence and loyalty standards and [describe fiduciary analysis and rationale for offering digital assets].
 
 *Alternative - Cryptocurrency through SDBA only:*
 
-The Plan does not offer cryptocurrency as a designated investment option. However, participants may invest in cryptocurrency or digital assets through the Plan's self-directed brokerage account window. As of [DATE], participants held approximately $[AMOUNT] in digital assets through self-directed brokerage accounts. The Plan has no fiduciary responsibility for participant investment selections within the self-directed brokerage window.
+The Plan does not offer cryptocurrency as a designated investment option. However, participants may invest in cryptocurrency or digital assets through the Plan's self-directed brokerage account window. As of [DATE], participants held approximately $[AMOUNT] in digital assets through self-directed brokerage accounts. These investments are selected by participants and are not designated investment alternatives of the Plan.
 
 *Alternative - No cryptocurrency exposure:*
 
@@ -387,17 +408,22 @@ The Plan does not permit investment in cryptocurrency or digital assets, either 
 
 ### Note: Master Trust Participation
 
-The Plan participates in the [MASTER TRUST NAME] Master Trust (the "Master Trust"), which was established for the investment of assets of the Plan and [OTHER PARTICIPATING PLAN NAMES]. Each participating plan has an undivided interest in the Master Trust. The assets of the Master Trust are held by [TRUSTEE NAME].
+The Plan participates in the [MASTER TRUST NAME] Master Trust (the "Master Trust"), which was established for the investment of assets of the Plan and [OTHER PARTICIPATING PLAN NAMES]. Each participating plan has [a divided interest (specific identified assets) / an undivided interest (a proportionate share of all assets)] in the Master Trust. The assets of the Master Trust are held by [TRUSTEE NAME].
 
-At [DATE], the Plan's interest in the Master Trust was approximately [X]% based on the Plan's proportionate share of net assets. Investment income and administrative expenses are allocated to individual plans based upon average monthly balances invested by each plan.
+[For undivided interests: At [DATE], the Plan's interest in the Master Trust was approximately [X]% based on the Plan's proportionate share of net assets.] Investment income and administrative expenses are allocated to individual plans based upon average monthly balances invested by each plan.
 
 The following presents the Plan's interest in the Master Trust at [DATE]:
 
 | | Plan's Share | Total Master Trust |
 |---|-------------|-------------------|
-| Investments at fair value | $X | $X |
-| Adjustment to contract value | X | X |
+| Mutual funds, at fair value | $X | $X |
+| Common/collective trust funds, at fair value | X | X |
+| Employer securities, at fair value | X | X |
+| Fully benefit-responsive investment contracts, at contract value | X | X |
+| Other assets and liabilities (receivables, payables) | X | X |
 | **Net assets** | **$X** | **$X** |
+
+*Drafting note:* under ASU 2017-06, a plan shows its interest in a master trust, and the change in that interest, as single line items on the face of the statements, and the notes show both the master trust's investments by general type and the dollar amount of the Plan's interest in each type. See the [Journal of Accountancy summary](https://www.journalofaccountancy.com/issues/2017/may/fasb-ebp-master-trust-presentation/).
 
 | | Plan's Share | Total Master Trust |
 |---|-------------|-------------------|
@@ -425,15 +451,15 @@ The following summarizes the Plan's investment in the DFE:
 
 The Plan holds guaranteed investment contracts ("GICs") with [INSURANCE COMPANY NAME]. These contracts provide a guaranteed interest rate over a specified period.
 
-| Contract | Interest Rate | Maturity Date | Contract Value | Fair Value |
-|----------|--------------|---------------|----------------|-----------|
-| [CONTRACT #1] | X.XX% | [DATE] | $X | $X |
-| [CONTRACT #2] | X.XX% | [DATE] | $X | $X |
-| **Total GICs** | | | **$X** | **$X** |
+| Contract | Interest Rate | Maturity Date | Contract Value |
+|----------|--------------|---------------|----------------|
+| [CONTRACT #1] | X.XX% | [DATE] | $X |
+| [CONTRACT #2] | X.XX% | [DATE] | $X |
+| **Total GICs** | | | **$X** |
 
 The contracts are fully benefit-responsive and are recorded at contract value. There are no reserves against contract values for credit risk of the contract issuers or otherwise. The crediting interest rate is based on a formula agreed upon with the issuer. The crediting interest rate is reviewed [quarterly/annually] for resetting.
 
-The average yield and crediting interest rate for GICs were [X.XX]% and [X.XX]%, respectively, for the plan year ended [DATE].
+*If a contract is not fully benefit-responsive, report it at fair value and include it in the fair value note instead.*
 
 ---
 
@@ -441,7 +467,7 @@ The average yield and crediting interest rate for GICs were [X.XX]% and [X.XX]%,
 
 The Plan invests in a separate account maintained by [INSURANCE COMPANY NAME]. The separate account is a pool of assets maintained by the insurance company for the collective investment of qualified retirement plan assets.
 
-As of [DATE], the Plan's investment in the separate account was $[AMOUNT], representing [X]% of Plan net assets. The separate account is valued at the net asset value of units held by the Plan as determined by the insurance company based on the fair value of the underlying investments.
+As of [DATE], the Plan's investment in the separate account was $[AMOUNT], representing [X]% of Plan net assets. The separate account is valued at the net asset value of units held by the Plan as determined by the insurance company based on the fair value of the underlying investments. [Because the NAV practical expedient is used, this investment is not classified within the fair value hierarchy.]
 
 ---
 
@@ -449,7 +475,7 @@ As of [DATE], the Plan's investment in the separate account was $[AMOUNT], repre
 
 The Plan holds a group annuity contract with [INSURANCE COMPANY NAME] that is invested in the insurance company's general account. The contract guarantees [principal / a minimum interest rate of X.XX%].
 
-As of [DATE], the contract value was $[AMOUNT]. Contract value represents contributions plus accumulated interest, which is the relevant measurement for fully benefit-responsive contracts. The fair value of the contract was $[AMOUNT].
+As of [DATE], the contract value was $[AMOUNT]. Contract value represents contributions plus accumulated interest, which is the relevant measurement for fully benefit-responsive contracts. [If the contract is not fully benefit-responsive, report it at fair value.]
 
 The Plan's ability to receive amounts due under the contract is dependent on the claims-paying ability of [INSURANCE COMPANY NAME]. The contract issuer is rated [RATING] by [RATING AGENCY].
 
@@ -469,6 +495,8 @@ The following CITs are held by the Plan as of [DATE]:
 | **Total CITs** | | **$X** | | |
 
 CITs are valued at the net asset value ("NAV") per unit as determined by the fund administrator based on the fair value of the underlying investments. The Plan's investments in CITs are measured at fair value using the NAV per share practical expedient and are not classified within the fair value hierarchy.
+
+*Drafting note:* if a CIT has a readily determinable fair value, the practical expedient is not available and the units are classified in the hierarchy. Management should document that conclusion.
 
 There are no unfunded commitments related to CITs. Participants may direct the redemption of their investments at NAV on any business day.
 
@@ -525,6 +553,8 @@ The net appreciation (depreciation) of $[AMOUNT] is included in net appreciation
 **Sensitivity Analysis**
 
 The fair value of employer securities is sensitive to changes in the significant unobservable inputs used in the valuation. An increase (decrease) in [discount rate / growth rate / valuation multiple] would result in a [lower/higher] fair value measurement.
+
+*Drafting note:* some Level 3 disclosures (for example, the full rollforward) are reduced for plans that are not public entities. Check ASC 820-10-50 as amended by ASU 2018-13 before deciding what to present.
 
 ---
 
@@ -680,7 +710,9 @@ The QDIA [is a target-date fund based on the participant's assumed retirement ag
 During the plan year, the Plan [identified / corrected] operational errors under the IRS Employee Plans Compliance Resolution System ("EPCRS").
 
 *Self-Correction Program (SCP):*
-The Plan self-corrected [describe error, e.g., "missed elective deferrals for certain participants"] in accordance with Revenue Procedure 2021-30. Corrective contributions of $[AMOUNT], including lost earnings of $[AMOUNT], were made to [NUMBER] affected participants.
+The Plan self-corrected [describe error, e.g., "missed elective deferrals for certain participants"] in accordance with Revenue Procedure [2026-34 / 2021-30]. Corrective contributions of $[AMOUNT], including lost earnings of $[AMOUNT], were made to [NUMBER] affected participants.
+
+*Drafting note:* [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf) replaced Rev. Proc. 2021-30, generally effective October 22, 2026. Cite the procedure that governed when the correction was made.
 
 *Voluntary Correction Program (VCP):*
 The Plan submitted an application to the IRS under the Voluntary Correction Program to correct [describe error]. The IRS issued a compliance statement on [DATE]. Corrective contributions of $[AMOUNT] were made to affected participants.
@@ -691,7 +723,12 @@ The Plan submitted an application to the IRS under the Voluntary Correction Prog
 
 During the plan year, the Plan filed a correction under the Department of Labor's Voluntary Fiduciary Correction Program ("VFCP") to correct [describe breach, e.g., "late remittance of participant contributions"].
 
-Lost earnings of $[AMOUNT] were calculated using the DOL Online Calculator and credited to affected participant accounts. The Plan received a no-action letter from the DOL dated [DATE].
+Lost earnings of $[AMOUNT] were calculated using the DOL Online Calculator and credited to affected participant accounts. The Plan [applicant] received a no-action letter from the DOL dated [DATE].
+
+*Alternative - Self-Correction Component (available since March 17, 2025):*
+The Plan Sponsor self-corrected [describe, e.g., "late remittance of participant contributions"] under the Self-Correction Component of the VFCP. Lost earnings of $[AMOUNT] were calculated using the DOL Online Calculator and credited to affected participant accounts. A notice was filed electronically with the DOL, which acknowledged receipt on [DATE].
+
+*Drafting note:* the self-correction route produces an email acknowledgment, not a no-action letter, and is limited to lost earnings of $1,000 or less with remittance within 180 calendar days ([DOL VFCP fact sheet](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/vfcp)). Do not describe an acknowledgment as DOL approval.
 
 ---
 
@@ -729,7 +766,7 @@ Lost earnings of $[AMOUNT] have been calculated and credited to affected partici
 
 [COMPANY NAME], the Plan Sponsor, has experienced [describe conditions - operating losses, negative cash flows, debt covenant violations, etc.]. These conditions raise substantial doubt about the Company's ability to continue as a going concern.
 
-The Plan's continued operation is dependent on the Plan Sponsor's ability to continue business operations. In the event of Plan Sponsor insolvency or Plan termination, participants would become 100% vested in their account balances, and assets would be distributed in accordance with the Plan document and ERISA requirements.
+The Plan's continued operation is dependent on the Plan Sponsor's ability to continue business operations. If the Plan is terminated, affected participants would become 100% vested in their account balances, and assets would be distributed in accordance with the Plan document and ERISA requirements.
 
 The Plan's assets are held in trust and are not subject to the claims of the Plan Sponsor's creditors.
 
@@ -743,7 +780,7 @@ The Plan's assets are held in trust and are not subject to the claims of the Pla
 [The Plan continues to operate during the bankruptcy proceedings. / The Plan has been terminated as part of the bankruptcy proceedings.]
 
 **Participant Vesting**
-[Participants became 100% vested in their account balances upon the bankruptcy filing. / Participants remain subject to the Plan's normal vesting schedule as the Plan continues to operate.]
+[Affected participants became 100% vested in their account balances upon the [termination / partial termination] of the Plan on [DATE]. A bankruptcy filing by itself does not trigger full vesting. / Participants remain subject to the Plan's normal vesting schedule as the Plan continues to operate.]
 
 **Employer Contributions**
 [Employer contributions have been suspended during the bankruptcy proceedings. / The Company continues to make employer contributions as provided in the Plan document.]
@@ -791,7 +828,9 @@ The restatement [had no effect on / increased / decreased] net assets available 
 
 *If applicable upon plan termination:*
 
-Following the distribution of all participant account balances and payment of Plan expenses, the Plan had excess assets of $[AMOUNT] as of [DATE]. In accordance with the Plan document and applicable regulations, excess assets [were/will be] [returned to the Plan Sponsor / allocated to participant accounts / used as described].
+Following the distribution of all participant account balances and payment of Plan expenses, the Plan had excess assets of $[AMOUNT] as of [DATE]. In accordance with the Plan document and applicable regulations, excess assets [were/will be] [allocated to participant accounts / used to pay reasonable Plan expenses / used as described].
+
+*Drafting note:* leftover amounts in a 401(k) plan are usually unallocated forfeitures. Do not describe a return of assets to the Plan Sponsor unless ERISA counsel has confirmed that a specific exception applies: ERISA and the IRC generally require plan assets to be used for the exclusive benefit of participants.
 
 ---
 
@@ -841,7 +880,9 @@ Effective [DATE], [COMPANY NAME] elected to participate in the [PEP NAME] Pooled
 | Forfeitures transferred | X |
 | **Total transferred to PEP** | **$X** |
 
-The transfer included [NUMBER] participant accounts. Participant vesting service and account balances were preserved in the transfer. The Plan was terminated effective [DATE] following the completion of the transfer.
+The transfer included [NUMBER] participant accounts. Participant vesting service and account balances were preserved in the transfer. [The Plan was merged into the PEP and ceased to exist as a separate plan effective [DATE].]
+
+*Drafting note:* moving a plan into a PEP is normally a merger or transfer, not a plan termination. A termination has different consequences (full vesting, distribution rights and successor-plan rules), so use that word only if the governing documents do.
 
 *Alternative - Partial transfer to PEP:*
 Effective [DATE], [COMPANY NAME] elected to participate in the [PEP NAME] Pooled Employer Plan for a portion of its workforce. Assets of $[AMOUNT] representing [NUMBER] participant accounts from [DIVISION/LOCATION] were transferred to the PEP, while the remaining Plan assets continue to be maintained in this Plan.
@@ -922,7 +963,7 @@ The spinoff included [NUMBER] participant accounts related to employees of [ENTI
 ### Note: Plan Conversion
 
 *Traditional to Safe Harbor:*
-Effective [DATE], the Plan was amended to convert from a traditional 401(k) plan to a Safe Harbor 401(k) plan. The Company now provides a Safe Harbor matching contribution equal to [describe formula]. As a result of the conversion, the Plan is no longer required to perform ADP/ACP nondiscrimination testing.
+Effective [DATE], the Plan was amended to convert from a traditional 401(k) plan to a Safe Harbor 401(k) plan. The Company now provides a Safe Harbor matching contribution equal to [describe formula]. As a result of the conversion, the Plan is no longer required to perform ADP [and ACP] nondiscrimination testing [for years in which the safe harbor requirements are met].
 
 *Safe Harbor to Traditional:*
 Effective [DATE], the Plan was amended to convert from a Safe Harbor 401(k) plan to a traditional 401(k) plan. The Plan is now subject to ADP/ACP nondiscrimination testing. The Company provides a discretionary matching contribution as described in Note 1.
@@ -968,13 +1009,13 @@ As of [DATE], substantially all participant account balances have been distribut
 
 ### Note: Notes Receivable from Participants (Loans)
 
-Notes receivable from participants represent loans made to Plan participants in accordance with Plan provisions and Department of Labor regulations. Loans are limited to the lesser of $50,000 (reduced by the highest outstanding loan balance in the preceding 12 months) or 50% of the participant's vested account balance.
+Notes receivable from participants represent loans made to Plan participants in accordance with Plan provisions and Department of Labor regulations. Loans are limited to the lesser of $50,000 (reduced by the excess, if any, of the highest outstanding loan balance in the preceding 12 months over the current outstanding balance) or 50% of the participant's vested account balance.
 
 Loans bear interest at rates ranging from [X]% to [Y]%, which represented [prime rate plus 1%] at the time of loan origination. Principal and interest are repaid through payroll deductions over a maximum period of [5] years, or up to [15/20/25] years for the purchase of a primary residence.
 
 As of [DATE], notes receivable from participants totaled $[AMOUNT], with maturity dates ranging from [DATE] to [DATE].
 
-Loans are considered in default if repayment is not made within [90] days of the scheduled payment date. Defaulted loans are treated as deemed distributions to participants.
+Loans are considered in default if a missed payment is not made by [the end of the cure period stated in the Plan's loan policy, which may not extend past the last day of the calendar quarter following the quarter in which the payment was due]. Defaulted loans are treated as deemed distributions to participants.
 
 ---
 
@@ -1003,7 +1044,7 @@ During the plan year ended [DATE], the Plan returned $[AMOUNT] of excess aggrega
 
 ### Note: Required Minimum Distributions
 
-Participants who have attained age [73] and terminated employment, or owner-employees who have attained age [73] regardless of employment status, are required to receive minimum distributions from the Plan in accordance with IRC Section 401(a)(9). The Plan calculates and processes required minimum distributions annually.
+Participants who have attained age [73; 75 for participants born in 1960 or later] and terminated employment, or more-than-5% owners who have attained that age regardless of employment status, are required to receive minimum distributions from the Plan in accordance with IRC Section 401(a)(9). The Plan calculates and processes required minimum distributions annually.
 
 ---
 
@@ -1056,7 +1097,9 @@ The following is a reconciliation of net assets available for benefits per the f
 | | [DATE] |
 |---|--------|
 | Net assets available for benefits per the financial statements | $X |
-| Adjustment from contract value to fair value for fully benefit-responsive investment contracts | X |
+| [If applicable: Adjustment from contract value to fair value for investment contracts reported at fair value on the Form 5500] | X |
+| Less: Amounts allocated to withdrawing participants and unpaid at year-end | (X) |
+| Less: Deemed distributions of participant loans not reported as assets on the Form 5500 | (X) |
 | **Net assets available for benefits per the Form 5500** | **$X** |
 
 The following is a reconciliation of benefits paid to participants per the financial statements to the Form 5500:
@@ -1103,7 +1146,9 @@ As of [DATE], [no Plan assets were lost as a result of the incident / $X of Plan
 
 The Plan has been unable to locate [NUMBER] participants with account balances totaling $[AMOUNT] as of [DATE]. The Plan administrator has conducted searches in accordance with Department of Labor guidance, including [describe search methods - certified mail, commercial locator services, etc.].
 
-Unclaimed accounts are maintained in the Plan pending location of the missing participants. Accounts may be subject to state unclaimed property laws if participants cannot be located.
+Unclaimed accounts are maintained in the Plan pending location of the missing participants. [Describe any other treatment under the Plan document, such as forfeiture with reinstatement on claim, or voluntary transfer of balances of $1,000 or less to a state unclaimed property fund.]
+
+*Drafting note:* do not state that accounts must be turned over under state unclaimed property law without advice of counsel. For ongoing ERISA plans, the state-fund transfers described in [DOL Field Assistance Bulletin 2025-01](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2025-01) are voluntary.
 
 ---
 
@@ -1129,6 +1174,10 @@ Subsequent to year-end, on [DATE], [describe event]. The effect of this event ha
 
 Effective [DATE], the Plan was frozen and no longer accepts new participants or contributions. Existing participant accounts continue to share in investment earnings and participants may continue to make permitted withdrawals and transfers. The Company has not expressed any intent to terminate the Plan at this time.
 
+[Because contributions to the Plan were completely discontinued, affected participants became 100% vested in their accounts as of [DATE].]
+
+*Drafting note:* under IRC Section 411(d)(3), a complete discontinuance of contributions to a profit-sharing or 401(k) plan can require full vesting even though the plan was not terminated. Confirm the vesting effect of a freeze with counsel.
+
 ---
 
 ### Note: Change in Recordkeeper
@@ -1148,21 +1197,23 @@ The Coronavirus Aid, Relief, and Economic Security Act ("CARES Act") provided fo
 
 ### Note: Automatic Enrollment Feature
 
-Effective [DATE], the Plan implemented an automatic enrollment feature in accordance with ERISA Section 514(e) [and SECURE 2.0 Act requirements for new plans]. Eligible employees are automatically enrolled in the Plan at a deferral rate of [X]% of compensation unless they elect otherwise. The automatic deferral rate increases by [1]% annually until reaching [10/15]%. Automatically enrolled participants are invested in the Plan's qualified default investment alternative, the [QDIA FUND NAME], unless they elect otherwise.
+Effective [DATE], the Plan implemented an automatic enrollment feature in accordance with ERISA Section 514(e) [and IRC Section 414A, which applies to plans established on or after December 29, 2022, for plan years beginning after December 31, 2024]. Eligible employees are automatically enrolled in the Plan at a deferral rate of [X]% of compensation unless they elect otherwise. The automatic deferral rate increases by [1]% annually until reaching [10/15]%. Automatically enrolled participants are invested in the Plan's qualified default investment alternative, the [QDIA FUND NAME], unless they elect otherwise.
 
-Participants may elect to opt out of automatic enrollment or change their deferral rate at any time.
+Participants may elect to opt out of automatic enrollment or change their deferral rate at any time. [Automatically enrolled participants may withdraw their default deferrals within [30 to 90] days after the first default deferral.]
 
 ---
 
 ### Note: Enhanced Catch-Up Contributions (Ages 60-63)
 
-Effective for the 2025 plan year, the Plan allows participants who attain ages 60, 61, 62, or 63 during the calendar year to make enhanced catch-up contributions up to the greater of $10,000 or 150% of the regular catch-up limit (indexed for inflation). For 2025, this enhanced limit is $[11,250].
+Effective [January 1, 2025], the Plan allows participants who attain ages 60, 61, 62, or 63 during the calendar year to make enhanced catch-up contributions up to the limit in IRC Section 414(v), as indexed. For [YEAR], this enhanced limit is $[AMOUNT].
+
+*Amounts:* $11,250 for 2025 and 2026; $11,750 for 2027 ([Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf)). The feature is optional for the Plan. The limit applies by calendar year, and a participant returns to the regular catch-up limit in the year the participant turns 64.
 
 ---
 
 ### Note: Long-Term Part-Time Employees
 
-Effective for the [2024/2025] plan year, the Plan provides eligibility for long-term part-time employees in accordance with [SECURE Act / SECURE 2.0 Act] requirements. Employees who complete at least [500] hours of service in [three consecutive / two consecutive] 12-month periods are eligible to make elective deferrals to the Plan. Long-term part-time employees are not eligible for employer contributions until they meet the Plan's standard eligibility requirements.
+Effective for the [2024/2025] plan year, the Plan provides eligibility for long-term part-time employees in accordance with [SECURE Act / SECURE 2.0 Act] requirements. Employees who have attained age 21 and complete at least [500] hours of service in each of [three consecutive (2024 plan year) / two consecutive (plan years beginning after December 31, 2024)] 12-month periods are eligible to make elective deferrals to the Plan. [Long-term part-time employees are not eligible for employer contributions until they meet the Plan's standard eligibility requirements.]
 
 ---
 
@@ -1176,7 +1227,7 @@ During the plan year ended [DATE], the Company made $[AMOUNT] in student loan ma
 
 ### Note: Pension-Linked Emergency Savings Account (PLESA)
 
-Effective [DATE], the Plan established a pension-linked emergency savings account feature in accordance with SECURE 2.0 Act Section 127. Non-highly compensated employees may contribute to a PLESA, which is a designated Roth account within the Plan. Contributions are limited to $[2,500] and participants may make withdrawals at least once per calendar month without penalty.
+Effective [DATE], the Plan established a pension-linked emergency savings account feature in accordance with SECURE 2.0 Act Section 127. Non-highly compensated employees may contribute to a PLESA, which is a designated Roth account within the Plan. Participant contributions are limited to an account balance attributable to contributions of $[2,500 for 2024-2025; 2,600 for 2026; confirm the indexed amount for later years] and participants may make withdrawals at least once per calendar month without penalty.
 
 As of [DATE], [NUMBER] participants had PLESA accounts with a total balance of $[AMOUNT].
 
@@ -1196,7 +1247,7 @@ The Plan permits participants to self-certify that they have a financial hardshi
 
 ### Note: De Minimis Financial Incentives
 
-Effective [DATE], in accordance with SECURE 2.0 Act Section 113, the Plan Sponsor provides de minimis financial incentives to encourage employees to contribute to the Plan. Eligible employees who elect to participate in the Plan receive [describe incentive - gift card up to $250 / cash bonus / other]. During the plan year ended [DATE], incentives totaling $[AMOUNT] were provided to [NUMBER] employees.
+Effective [DATE], in accordance with SECURE 2.0 Act Section 113, the Plan Sponsor provides de minimis financial incentives to encourage employees to contribute to the Plan. Eligible employees who elect to participate in the Plan receive [describe incentive, which may not exceed $250 in value per employee]. During the plan year ended [DATE], incentives totaling $[AMOUNT] were provided to [NUMBER] employees.
 
 These incentives are paid by the Company and are not considered Plan assets or benefits.
 
@@ -1204,9 +1255,9 @@ These incentives are paid by the Company and are not considered Plan assets or b
 
 ### Note: Emergency Expense Distributions
 
-Effective [DATE], the Plan permits emergency expense distributions in accordance with SECURE 2.0 Act Section 115. Participants may withdraw up to $1,000 per calendar year for unforeseeable or immediate financial needs without being subject to the 10% early withdrawal penalty.
+Effective [DATE], the Plan permits emergency expense distributions in accordance with SECURE 2.0 Act Section 115. Participants may withdraw up to $1,000 (or, if less, the vested account balance above $1,000) per calendar year for unforeseeable or immediate financial needs without being subject to the 10% early withdrawal penalty.
 
-Participants may only take one emergency expense distribution per calendar year unless the amount is repaid within three years. If a participant repays the distribution within three years, the repayment is treated as a rollover contribution.
+Participants may take only one emergency expense distribution per calendar year. After a distribution, no further emergency expense distribution is allowed during the next three calendar years unless the participant has repaid the first one or has since made contributions to the Plan at least equal to the unrepaid amount. A participant may repay the distribution within three years, and the repayment is treated as a rollover contribution ([Notice 2024-55](https://www.irs.gov/pub/irs-drop/n-24-55.pdf)).
 
 During the plan year ended [DATE], [NUMBER] participants received emergency expense distributions totaling $[AMOUNT].
 
@@ -1214,8 +1265,8 @@ During the plan year ended [DATE], [NUMBER] participants received emergency expe
 
 ### Note: Domestic Abuse Victim Distributions
 
-Effective [DATE], the Plan permits distributions to participants who certify that they have experienced domestic abuse within the preceding 12 months, in accordance with SECURE 2.0 Act Section 311. These distributions are:
-- Limited to the lesser of $10,000 (indexed for inflation) or 50% of the participant's vested account balance
+Effective [DATE], the Plan permits distributions to participants who certify that they have experienced domestic abuse within the preceding 12 months, in accordance with SECURE 2.0 Act Section 314. These distributions are:
+- Limited to the lesser of $[10,500 for 2026; 10,900 for 2027] (indexed annually from $10,000 for 2024) or 50% of the participant's vested account balance
 - Exempt from the 10% early withdrawal penalty
 - Eligible for repayment within three years
 
@@ -1225,7 +1276,9 @@ The Plan relies on participant self-certification of domestic abuse victim statu
 
 ### Note: Terminal Illness Distributions
 
-Effective [DATE], the Plan permits distributions to participants who have been certified by a physician as having a terminal illness (life expectancy of 84 months or less), in accordance with SECURE 2.0 Act Section 326. These distributions are not subject to the 10% early withdrawal penalty and may be repaid within three years.
+Effective [DATE], the Plan allows an otherwise permissible distribution to be treated as a terminally ill individual distribution when a physician has certified that the participant's illness is reasonably expected to result in death within 84 months, in accordance with SECURE 2.0 Act Section 326. These distributions are not subject to the 10% early withdrawal penalty and may be repaid within three years.
+
+*Drafting note:* Section 326 is an exception to the 10% tax, not a new reason to pay money out of a 401(k). The participant must already qualify for a distribution under the Plan, such as age 59½, disability, hardship or separation ([Mercer summary of Notice 2024-2](https://www.mercer.com/insights/law-and-policy/irs-gives-guidance-on-secure-2-0-s-terminal-illness-distribution/)).
 
 During the plan year ended [DATE], [NUMBER] participants received terminal illness distributions totaling $[AMOUNT].
 
@@ -1233,7 +1286,7 @@ During the plan year ended [DATE], [NUMBER] participants received terminal illne
 
 ### Note: Qualified Birth or Adoption Distributions
 
-The Plan permits qualified birth or adoption distributions ("QBADs") of up to $5,000 per birth or adoption event in accordance with SECURE Act Section 113. The distribution must be taken within one year of the birth or finalization of the adoption. QBADs are not subject to the 10% early withdrawal penalty and may be repaid to the Plan at any time.
+The Plan permits qualified birth or adoption distributions ("QBADs") of up to $5,000 per birth or adoption event in accordance with SECURE Act Section 113. The distribution must be taken within one year of the birth or finalization of the adoption. QBADs are not subject to the 10% early withdrawal penalty and may be repaid within three years. (SECURE 2.0 Act Section 311 replaced the earlier open-ended repayment period for distributions made after December 29, 2022.)
 
 During the plan year ended [DATE], [NUMBER] participants received QBADs totaling $[AMOUNT].
 
@@ -1257,13 +1310,15 @@ This feature is designed to reduce retirement account "leakage" and help partici
 
 ---
 
-### Note: Catch-Up Contributions - Roth Requirement for HCEs (Effective 2026)
+### Note: Catch-Up Contributions - Roth Requirement for High Earners (FICA Wage Test, Effective 2026)
 
-*For disclosure in 2025 plan year or later:*
+*For 2026 and later years:*
 
-Effective for plan years beginning after December 31, 2025, participants who earned more than $145,000 in FICA wages in the prior year (as indexed) must make catch-up contributions on a Roth (after-tax) basis in accordance with SECURE 2.0 Act Section 603. Pre-tax catch-up contributions will no longer be permitted for these participants.
+Effective January 1, 2026, participants whose FICA wages from the Company for the prior calendar year exceeded $[150,000 for 2026, based on 2025 wages; 155,000 for 2027, based on 2026 wages] must make any catch-up contributions on a Roth (after-tax) basis in accordance with IRC Section 414(v)(7) (SECURE 2.0 Act Section 603). Pre-tax catch-up contributions are not permitted for these participants.
 
-[The Plan has been amended to implement this requirement. / The Plan will be amended prior to the effective date to implement this requirement.]
+*Drafting note:* this is a wage test, not the highly compensated employee (HCE) test. A more-than-5% owner can be an HCE without being subject to it, and the dollar thresholds differ. Final regulations ([T.D. 10033](https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17865.htm)) apply to tax years beginning after December 31, 2026; 2026 runs on a reasonable, good-faith standard, but the requirement itself has applied since January 1, 2026.
+
+[The Plan has been amended to implement this requirement. / The Plan is being operated in accordance with this requirement and will be amended by the applicable deadline.]
 
 ---
 
@@ -1275,18 +1330,20 @@ The Plan is a Starter 401(k) plan established in accordance with SECURE 2.0 Act 
 
 Key features of the Starter 401(k) plan:
 - Automatic enrollment at [3-15]% (within allowed range)
-- Employee deferral limit: IRA contribution limit ($[AMOUNT] for [YEAR])
+- Employee deferral limit: $[AMOUNT] for [YEAR], the starter-plan limit in IRC Section 401(k)(16), plus any permitted catch-up (this is far below the regular 401(k) limit and is not automatically the same as the current IRA limit; confirm the figure for the year, because the December 2026 technical corrections bill would change this area)
 - No employer contributions
 - No nondiscrimination testing required
 - No top-heavy testing required
 
-All employees who have attained age 21 are eligible to participate.
+All employees who have attained age [21] [and completed [1 year] of service] are eligible to participate.
 
 ---
 
 ### Note: SECURE 2.0 Plan Amendment Deadline
 
-The Plan Sponsor intends to adopt any necessary amendments to bring the Plan into compliance with the SECURE 2.0 Act provisions by the applicable deadline. For most provisions, the amendment deadline is December 31, 2026 (December 31, 2028 for governmental plans and December 31, 2029 for collectively bargained plans).
+The Plan Sponsor [has adopted / intends to adopt] the amendments needed to bring the Plan document into compliance with the SECURE Act and SECURE 2.0 Act provisions by the applicable deadlines.
+
+*Drafting note:* for non-governmental plans that are not collectively bargained, the deadline for **discretionary** SECURE and SECURE 2.0 amendments already in operation is December 31, 2026, for both individually designed and pre-approved plans. It is December 31, 2028 for collectively bargained plans and December 31, 2029 for governmental plans. **Required** amendments follow the IRS Required Amendments List and can fall later. Confirm with counsel or the document provider. Sources: [Mayer Brown, October 2026](https://www.mayerbrown.com/en/insights/publications/2026/10/irs-clarifies-amendment-deadlines-for-secure-and-secure-20-plan-amendments); [IRS Employee Plans News](https://www.irs.gov/retirement-plans/employee-plans-news).
 
 The Plan has been operated in accordance with applicable SECURE 2.0 provisions since their effective dates, and amendments will be adopted on a timely basis to document these operational changes.
 
@@ -1301,7 +1358,10 @@ The following is a reconciliation of net assets available for benefits per the f
 | | December 31, [YEAR] | December 31, [PRIOR YEAR] |
 |---|---------------------|--------------------------|
 | Net assets available for benefits per the financial statements | $X | $X |
-| Adjustment from contract value to fair value for fully benefit-responsive investment contracts | X | X |
+| [If applicable: Adjustment from contract value to fair value for investment contracts reported at fair value on the Form 5500] | X | X |
+| Less: Amounts allocated to withdrawing participants and unpaid at year-end | (X) | (X) |
+| Less: Contributions receivable not reported on the Form 5500 (if the Form 5500 is on the cash basis) | (X) | (X) |
+| Less: Deemed distributions of participant loans not reported as assets on the Form 5500 | (X) | (X) |
 | **Net assets available for benefits per the Form 5500** | **$X** | **$X** |
 
 The following is a reconciliation of investment income per the financial statements to the Form 5500:
@@ -1309,7 +1369,7 @@ The following is a reconciliation of investment income per the financial stateme
 | | Year Ended December 31, [YEAR] |
 |---|------------------------------|
 | Net investment income per the financial statements | $X |
-| Adjustment from contract value to fair value for fully benefit-responsive investment contracts | X |
+| [If applicable: Change in the adjustment from contract value to fair value during the year] | X |
 | **Net investment income per the Form 5500** | **$X** |
 
 The following is a reconciliation of benefits paid to participants per the financial statements to the Form 5500:
@@ -1319,23 +1379,25 @@ The following is a reconciliation of benefits paid to participants per the finan
 | Benefits paid to participants per the financial statements | $X |
 | Add: Amounts payable at end of year | X |
 | Less: Amounts payable at beginning of year | (X) |
-| Deemed distributions of participant loans | X |
+| Less: Deemed distributions included in benefits paid above but reported on a separate Form 5500 line | (X) |
 | **Benefits paid to participants per the Form 5500** | **$X** |
+
+*Use the next two tables only if the Form 5500 is prepared on the cash basis while the financial statements are on the accrual basis. If both are on the accrual basis, no contribution reconciliation is needed.*
 
 The following is a reconciliation of contributions per the financial statements to the Form 5500:
 
 | | Year Ended December 31, [YEAR] |
 |---|------------------------------|
 | Employer contributions per the financial statements | $X |
-| Add: Employer contributions receivable at end of year | X |
-| Less: Employer contributions receivable at beginning of year | (X) |
+| Less: Employer contributions receivable at end of year | (X) |
+| Add: Employer contributions receivable at beginning of year | X |
 | **Employer contributions per the Form 5500** | **$X** |
 
 | | Year Ended December 31, [YEAR] |
 |---|------------------------------|
 | Participant contributions per the financial statements | $X |
-| Add: Participant contributions receivable at end of year | X |
-| Less: Participant contributions receivable at beginning of year | (X) |
+| Less: Participant contributions receivable at end of year | (X) |
+| Add: Participant contributions receivable at beginning of year | X |
 | **Participant contributions per the Form 5500** | **$X** |
 
 ---
@@ -1434,7 +1496,7 @@ The following is a reconciliation of contributions per the financial statements 
 | Birth/Adoption Distributions | Qualified Birth or Adoption Distributions |
 | Disaster Distributions | Federally Declared Disaster Distributions |
 | Automatic Portability | Automatic Portability |
-| HCE Roth Catch-Up (2026) | Catch-Up Roth Requirement for HCEs |
+| High-Earner Roth Catch-Up (2026 and later) | Catch-Up Contributions - Roth Requirement for High Earners |
 | Starter 401(k) | Starter 401(k) Plan |
 | SECURE 2.0 Amendments | SECURE 2.0 Plan Amendment Deadline |
 | | |
@@ -1444,9 +1506,9 @@ The following is a reconciliation of contributions per the financial statements 
 
 ## Total Footnote Count: 80+ Templates
 
-This document provides templates for every conceivable footnote disclosure scenario for ERISA 103(a)(3)(C) limited scope audits and full scope audits of 401(k) plans.
+These templates cover common footnote disclosure situations for 401(k) plans, whether the audit is an ERISA Section 103(a)(3)(C) audit (formerly called "limited scope") or a full scope audit. They are a starting point, not a complete disclosure checklist.
 
 ---
 
-*Last Updated: November 2025*
-*For 2025 Plan Year Financial Statements (Audits Performed in 2026)*
+*Last Updated: December 2026*
+*Bracketed limits cover plan years 2024 through 2027. Match them to the plan year being reported.*

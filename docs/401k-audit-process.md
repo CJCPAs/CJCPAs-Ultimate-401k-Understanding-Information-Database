@@ -1,5 +1,7 @@
 # 401(k) Audit Process & Procedures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This document provides a comprehensive, step-by-step guide to the 401(k) audit process from engagement through final reporting. Understanding the process helps plan sponsors prepare effectively and ensures a smooth audit experience.
@@ -73,7 +75,7 @@ Before beginning the audit:
 
 #### Engagement Terms
 - Draft engagement letter
-- Define scope (limited vs full)
+- Define scope (ERISA section 103(a)(3)(C) "limited scope" election or full scope)
 - Establish fee arrangement
 - Set timeline expectations
 - Identify client responsibilities
@@ -369,20 +371,21 @@ Verify $4,000 credited to account
 3. Verify pricing
 4. Confirm settlement
 
-#### Limited Scope Audit
+#### Limited Scope Audit (ERISA Section 103(a)(3)(C))
 
 **Procedures:**
-1. Obtain certification from institution
-2. Verify certification meets requirements
-3. Trace certified amounts to statements
-4. Reconcile to financial statements
+1. Obtain and read the certification
+2. Evaluate management's assessment that the institution qualifies and the certification meets the regulations
+3. Compare certified amounts to the financial statements and supplemental schedules
+4. Read the disclosures related to the certified information
 5. Test non-certified items
 
-**Certification Requirements:**
+**Certification Requirements ([29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5)):**
 - Accuracy of information
 - Completeness
-- Valuation methods (GAAP)
-- Signed by authorized official
+- Signed by a person authorized to represent the institution
+
+The regulation does not require the institution to certify GAAP valuation; that stays management's responsibility.
 
 ### Loan Testing
 
@@ -394,8 +397,8 @@ Verify $4,000 credited to account
 5. Identify any deemed distributions
 
 **Compliance Testing:**
-- Maximum 50% of vested balance
-- Maximum $50,000
+- Maximum 50% of vested balance (plan may permit up to $10,000 if greater)
+- Maximum $50,000, reduced by the highest outstanding balance in the prior 12 months
 - 5-year repayment (15 for residence)
 - Level amortization
 - Reasonable interest rate
@@ -451,6 +454,10 @@ Obtain written representations regarding:
 - Subsequent events
 - Known deficiencies
 - Prohibited transactions
+
+### Draft Form 5500
+
+For ERISA plan audits, obtain and read a substantially complete draft Form 5500 before dating the report, and resolve any material inconsistencies with the financial statements (AU-C 703).
 
 ### Communication with Governance
 
@@ -662,7 +669,7 @@ Variance: $200,000 - investigate
 
 ### Documentation Standards
 
-#### SAS 136 Requirements
+#### Documentation Requirements (AU-C 230)
 
 Document:
 - Nature, timing, extent of procedures
@@ -693,7 +700,7 @@ Typical workpaper structure:
 
 #### Documentation Completion
 
-- Complete within 60 days
+- Assemble the final file within 60 days after the report release date
 - Document dated
 - Changes after issuance restricted
 - Proper assembly
@@ -702,10 +709,10 @@ Typical workpaper structure:
 
 | Requirement | Period |
 |-------------|--------|
-| DOL requirement | 7 years |
-| AICPA standard | 5 years |
-| Firm policy | May be longer |
-| SEC (if applicable) | 7 years |
+| AICPA standard (AU-C 230) | At least 5 years from the report release date |
+| Form 11-K audits under PCAOB standards | 7 years |
+| Plan sponsor's records (ERISA section 107) | At least 6 years after the Form 5500 filing |
+| Firm policy or state board | May be longer |
 
 ---
 
@@ -718,4 +725,4 @@ Typical workpaper structure:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

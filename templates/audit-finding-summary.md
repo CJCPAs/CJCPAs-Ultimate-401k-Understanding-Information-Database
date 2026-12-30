@@ -4,7 +4,7 @@
 
 ### Purpose
 
-This template provides a standardized format for documenting and communicating audit findings identified during a limited scope 401(k) plan audit. It includes:
+This template provides a standardized format for documenting and communicating audit findings identified during a 401(k) plan audit (full scope or ERISA Section 103(a)(3)(C), formerly "limited scope"). It includes:
 - Finding documentation worksheet
 - Management letter format
 - Finding tracking log
@@ -35,6 +35,7 @@ Classification (check one):
   ☐ Material Weakness
   ☐ Significant Deficiency
   ☐ Control Deficiency (other)
+  ☐ Reportable Finding (AU-C 703)
   ☐ Compliance Finding
   ☐ Operational Finding
   ☐ Other: _______________________________________________
@@ -163,14 +164,20 @@ Re: Management Letter - Audit Findings and Recommendations
 
 Dear [Plan Administrator Name]:
 
-In planning and performing our limited scope audit of the financial
-statements of the [PLAN NAME] (the "Plan") as of and for the year
+In planning and performing our [ERISA Section 103(a)(3)(C)] audit of the
+financial statements of the [PLAN NAME] (the "Plan") as of and for the year
 ended December 31, [YEAR], we considered the Plan's internal control
-over financial reporting and compliance with laws and regulations.
+over financial reporting as a basis for designing our procedures, but not
+to express an opinion on its effectiveness. Accordingly, we do not express
+such an opinion.
 
 The following matters came to our attention that we believe should be
 communicated to you. These comments and recommendations are intended
 to improve internal controls or result in operational efficiencies.
+
+[Report any material weaknesses and significant deficiencies in writing
+under AU-C 265, with the required definitions, no later than 60 days after
+the report release date. See the Governance Communication Letter template.]
 
 ===============================================================
                     CURRENT YEAR FINDINGS
@@ -425,14 +432,17 @@ Evidence of Completion: _____________________________________
 
 ## Common 401(k) Audit Findings Quick Reference
 
+Classifications below are starting points only. Severity depends on the size of the possible misstatement and how likely it is, not on the type of finding. Corrections follow the IRS program (EPCRS, now [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf)) and the DOL's VFCP; see [Correction Programs](../docs/401k-correction-programs.md).
+
 ### Contribution Findings
 
 | Finding | Typical Classification | Correction |
 |---------|----------------------|------------|
-| Late deposit of deferrals | SD or CD | VFCP + lost earnings |
-| Incorrect deferral calculation | CD | Correct and make whole |
+| Late deposit of deferrals | SD or CD | Deposit + lost earnings; VFCP or its Self-Correction Component; report on Schedule H, line 4a; Form 5330 excise tax |
+| Incorrect deferral calculation | CD | Under-withheld: generally QNEC of 50% of the missed deferral (25% or 0% if a safe harbor applies) + earnings, plus the full missed match |
 | Missed employer contribution | CD to SD | Contribute with earnings |
-| Excess contributions | CD | Distribute excess + earnings |
+| Excess contributions (ADP/ACP) | CD | Distribute excess + earnings, or QNEC; 10% excise tax if refunds are more than 2½ months after year-end (6 months for certain auto-enrollment plans) |
+| Excess deferrals (402(g)) | CD | Distribute excess + earnings by April 15 of the following year |
 | 415 limit exceeded | SD | Correct under EPCRS |
 
 ### Distribution Findings
@@ -442,14 +452,14 @@ Evidence of Completion: _____________________________________
 | Incorrect vesting | CD to SD | Recalculate, make whole |
 | Missing spousal consent | SD | Correct under EPCRS |
 | Incorrect hardship | CD to SD | EPCRS correction |
-| Missed RMD | CD | Distribute + file 5329 |
+| Missed RMD | CD | Distribute the missed amount; participant files Form 5329 |
 | Improper in-service | CD | EPCRS correction |
 
 ### Participant Data Findings
 
 | Finding | Typical Classification | Correction |
 |---------|----------------------|------------|
-| Eligibility errors | CD to SD | QNEC if excluded |
+| Eligibility errors | CD to SD | If wrongly excluded, generally QNEC of 50% of the missed deferral (reduced if a safe harbor applies) + earnings, plus missed employer contributions |
 | Incorrect compensation | CD | Recalculate contributions |
 | Inaccurate census data | CD | Correct records |
 | Missing beneficiary forms | CD | Obtain forms |
@@ -458,7 +468,7 @@ Evidence of Completion: _____________________________________
 
 | Finding | Typical Classification | Correction |
 |---------|----------------------|------------|
-| Exceeds 50%/50K limit | SD | Deemed distribution |
+| Exceeds 50%/$50K limit | SD | Repay the excess or reamortize under EPCRS where allowed; otherwise deemed distribution |
 | Improper term | CD to SD | EPCRS correction |
 | Default not processed | CD | Process deemed distribution |
 | Missing documentation | CD | Obtain documentation |
@@ -482,4 +492,8 @@ Evidence of Completion: _____________________________________
 
 ---
 
-*Template Version: 2024*
+*Template Version: December 2026*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#important-disclaimer). Remove this line from your own copy.*

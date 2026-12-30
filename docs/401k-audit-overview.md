@@ -1,5 +1,7 @@
 # 401(k) Audit Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Introduction
 
 A 401(k) plan audit is an independent examination of a retirement plan's financial statements, internal controls, and compliance with ERISA and IRS regulations. This comprehensive guide covers everything plan sponsors, administrators, and auditors need to know about 401(k) audits.
@@ -52,7 +54,7 @@ The 401(k) audit serves several critical purposes:
 
 | Stakeholder | Benefit |
 |-------------|---------|
-| Participants | Assurance that assets are protected |
+| Participants | Independent check on reported assets (reasonable, not absolute, assurance) |
 | Plan Sponsors | Independent verification of operations |
 | Fiduciaries | Support for fiduciary responsibilities |
 | DOL | Oversight tool for compliance |
@@ -65,7 +67,7 @@ The 401(k) audit serves several critical purposes:
 
 ### Large Plan Requirement
 
-Plans with 100 or more participants with account balances at the beginning of the plan year must obtain an audit.
+Plans with 100 or more participants with account balances at the beginning of the plan year generally must obtain an audit, subject to the 80-120 rule below. In the first plan year the count is taken at year-end.
 
 **Important - 2023 Rule Change:** Effective for plan years beginning January 1, 2023, the DOL changed the counting methodology. Plans now count only participants **with account balances**, not all "eligible" participants.
 
@@ -82,15 +84,16 @@ Plans with 100 or more participants with account balances at the beginning of th
 - Individuals not yet meeting eligibility requirements
 - Beneficiaries already receiving full benefits
 
-### The 80/120 Rule
+### The 80-120 Rule
 
-For plans near the threshold, there are only **TWO thresholds that matter: 100 and 120**. The number "80" is irrelevant.
+[29 CFR 2520.103-1(d)](https://www.law.cornell.edu/cfr/text/29/2520.103-1) lets a plan with 80 to 120 participants at the beginning of the year **elect** to file in the same category (small or large) as the prior year. In practice, **100 and 120 decide whether an audit can be avoided**. The 80 only matters to a large plan that has dropped to 80-99 and chooses to stay large.
 
 | Prior Year Status | Current Year Count | Audit Requirement |
 |-------------------|-------------------|-------------------|
-| Small plan | Under 121 | No audit required (stay small) |
+| Small plan | Under 121 | No audit if the small-plan waiver conditions are met (may stay small) |
 | Small plan | 121 or more | Audit required (must become large) |
-| Large plan | Under 100 | No audit required (can elect small) |
+| Large plan | 80-99 | May file as small (no audit if waiver conditions are met), or elect to stay large (audit required) |
+| Large plan | Under 80 | Files as small (no audit if waiver conditions are met) |
 | Large plan | 100 or more | Audit required (must stay large) |
 
 **Key thresholds:**
@@ -110,13 +113,13 @@ Now exceeds 120, audit required
 
 ### Small Plan Exemption
 
-Plans with fewer than 100 participants with account balances:
-- File Form 5500-SF (Short Form)
-- No audit required
-- Must meet additional requirements:
-  - 100% of assets in qualifying plan assets
-  - All required disclosures made
-  - Plan is not a multiemployer plan
+**Under 100 is not automatically audit-free.** The audit waiver in [29 CFR 2520.104-46](https://www.law.cornell.edu/cfr/text/29/2520.104-46) requires:
+- At least 95% of plan assets are "qualifying plan assets," **or** anyone handling the non-qualifying assets is bonded for at least their full value
+- Enhanced disclosures in the Summary Annual Report
+
+A plan that meets neither asset test needs an audit even if it is small.
+
+**Form to file:** Form 5500-SF is available only if the plan also meets its conditions, including that 100% of assets are in eligible investments with a readily determinable fair market value, the plan holds no employer securities, and it is not a multiemployer plan. Other small plans, including those relying on the bond, file Form 5500.
 
 ### First Year Audit Requirements
 
@@ -134,12 +137,12 @@ See [Audit Requirements - First Plan Year Rules](401k-audit-requirements.md#firs
 ### Full Scope Audit
 
 **Description:**
-Complete audit of plan's financial statements, including certification of investment information.
+Complete audit of the plan's financial statements, including audit procedures on the investment information. No investment certification is relied on.
 
 **When Required:**
-- Plan does not use certified investment custodian
-- Plan sponsor does not rely on certification
-- Plan holds certain types of investments
+- No qualified institution can certify the investment information
+- Plan management does not elect an ERISA section 103(a)(3)(C) audit
+- Investments not covered by a certification must be audited in full even when the election is made
 
 **Scope Includes:**
 - All plan assets
@@ -156,42 +159,46 @@ Complete audit of plan's financial statements, including certification of invest
 ### Limited Scope Audit (ERISA Section 103(a)(3)(C))
 
 **Description:**
-Audit that relies on certification from bank, trust company, or insurance company for investment information.
+Audit in which plan management elects to rely on a certification of investment information from a qualified bank, trust company, or insurance company. Since SAS 136, the professional standards call this an "ERISA section 103(a)(3)(C) audit" and do **not** treat it as a scope limitation. "Limited scope" is still used informally.
 
 **When Available:**
 - Investment held by qualifying institution
 - Institution provides certification
 - Certification meets DOL requirements
 
-**Scope Excludes:**
+**Scope Excludes (certified information only):**
 - Investment verification
 - Investment valuation testing
-- Certain investment transaction testing
+- Investment transaction testing
+
+Contributions, distributions, participant data, loans, eligibility and investment disclosures stay in scope.
 
 **Auditor Responsibilities:**
-- Obtain certification from institution
-- Evaluate certification for completeness
+- Obtain and read the certification
+- Evaluate management's assessment that the election is permitted and the certifier qualifies
+- Compare certified information to the financial statements and read the related disclosures
 - Test non-certified areas
-- Report as limited scope
+- Issue the two-part ERISA section 103(a)(3)(C) report
 
 ### Certification Requirements
 
-For limited scope, institution must certify:
+The institution must certify ([29 CFR 2520.103-5](https://www.law.cornell.edu/cfr/text/29/2520.103-5)):
 - Accuracy of investment information
 - Completeness of investment information
-- Investment values determined per GAAP
-- Signed by authorized official
+- Signed by a person authorized to represent the institution
+
+The regulation does not ask the institution to certify that values follow GAAP. Fair presentation under GAAP remains management's responsibility. Broker-dealers and recordkeepers that are not themselves a qualifying bank or insurer cannot certify.
 
 ### Comparison
 
-| Aspect | Full Scope | Limited Scope |
+| Aspect | Full Scope | Limited Scope (103(a)(3)(C)) |
 |--------|------------|---------------|
 | Investment testing | Full | Limited to certification |
 | Cost | Higher | Lower |
 | Auditor responsibility | Greater | Reduced |
-| Audit opinion | Unqualified possible | Disclaimer for certified investments |
+| Audit opinion | Opinion on the financial statements as a whole | Two-part opinion: fair presentation of non-certified information, and certified information agrees to or is derived from the certification. Not a disclaimer |
 | Time required | More | Less |
-| Most common | No | Yes (majority of audits) |
+| Most common | No | Commonly elected |
 
 ---
 
@@ -282,8 +289,8 @@ The foundation for all audits:
 ### DOL Regulations
 
 Department of Labor requirements:
-- 29 CFR 2520.103 - Annual reports
-- 29 CFR 2520.104 - Reporting requirements
+- 29 CFR 2520.103-1 and following - Contents of the annual report
+- 29 CFR 2520.104-46 and 104-50 - Small-plan audit waiver; short plan year deferral
 - Form 5500 instructions
 
 ### AICPA Guidance
@@ -298,15 +305,15 @@ Professional standards for EBP audits:
 
 | Standard | Application |
 |----------|------------|
-| SAS 136 | Forming an opinion on EBP financial statements |
-| SAS 137 | Engagement letters |
-| SAS 142 | Audit evidence |
-| SAS 145 | Understanding entity and its environment |
-| AU-C 940 | EBP considerations |
+| [SAS 136 (AU-C 703)](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center) | Forming an opinion and reporting on ERISA plan financial statements |
+| SAS 137 (AU-C 720) | Other information in annual reports |
+| SAS 142 (AU-C 500) | Audit evidence |
+| SAS 145 (AU-C 315) | Understanding the entity and assessing risks of material misstatement |
+| AU-C 210 | Terms of engagement (engagement letters) |
 
 ### Peer Review Requirement
 
-Auditors must:
+CPA firms that perform ERISA plan audits generally must (under AICPA membership and state licensing rules):
 - Participate in peer review program
 - Have peer review every 3 years
 - Make results available upon request
@@ -320,7 +327,7 @@ Auditors must:
 
 | Plan Type | Due Date |
 |-----------|----------|
-| Calendar year | July 31 |
+| Calendar year | July 31 (2026 plan year: August 2, 2027, because July 31 is a Saturday) |
 | Non-calendar year | 7 months after plan year end |
 | With extension (Form 5558) | October 15 (calendar year) |
 
@@ -369,16 +376,18 @@ July:
 
 ### Late Filing Penalties
 
-DOL penalties for late Form 5500:
-- $250 per day
-- Maximum $150,000 per filing
-- Reduced through DFVCP if eligible
+Two separate penalties can apply:
+- **DOL** (ERISA section 502(c)(2)): up to **$2,739 per day, with no maximum**, for penalties assessed after January 15, 2025. This is still the current figure; DOL [made no 2026 adjustment](https://www.govinfo.gov/content/pkg/FR-2026-05-27/pdf/2026-10456.pdf)
+- **IRS** (IRC 6652(e)): $250 per day, maximum $150,000 per return
+- Both can be greatly reduced through [DFVCP](https://www.askebsa.dol.gov/dfvcepay/) if eligible and used before the DOL issues a written penalty notice
 
 ---
 
 ## Cost Factors
 
 ### Typical Audit Fee Range
+
+*Rough estimates, not survey data. Fees vary widely by region, firm and plan complexity; get quotes.*
 
 | Plan Size | Approximate Fee Range |
 |-----------|----------------------|
@@ -437,7 +446,7 @@ Options per plan document:
 
 ### Misconception 3: "Limited Scope Audits Are Inadequate"
 
-**Reality:** Limited scope audits are specifically permitted by ERISA. They provide meaningful assurance while recognizing that investment custodians already certify that information.
+**Reality:** ERISA section 103(a)(3)(C) specifically permits them. The auditor still tests contributions, distributions, participant data and other areas, but does not audit the certified investment information, so the report gives less assurance over investments than a full scope audit.
 
 ### Misconception 4: "Auditors Work for the Plan Sponsor"
 
@@ -445,7 +454,7 @@ Options per plan document:
 
 ### Misconception 5: "Small Plans Don't Need Financial Oversight"
 
-**Reality:** While audits aren't required, small plans still need proper oversight, internal controls, and compliance monitoring. Many small plan failures go undetected.
+**Reality:** While audits usually aren't required, small plans still need proper oversight, internal controls, and compliance monitoring. Many small plan failures go undetected.
 
 ### Misconception 6: "Audits Are Just a Compliance Exercise"
 
@@ -491,7 +500,8 @@ Options per plan document:
 - [Audit Preparation](401k-audit-preparation.md)
 - [Audit Process & Procedures](401k-audit-process.md)
 - [Common Audit Findings](401k-audit-findings.md)
+- [Choosing an Auditor](401k-choosing-an-auditor.md)
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

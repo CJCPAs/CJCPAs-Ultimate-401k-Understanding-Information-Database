@@ -1,5 +1,7 @@
 # 401(k) Plan Basics
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## What is a 401(k) Plan?
 
 A 401(k) plan is a tax-advantaged, defined contribution retirement savings plan sponsored by an employer. Named after section 401(k) of the Internal Revenue Code, these plans allow employees to save and invest for retirement while receiving significant tax benefits.
@@ -33,6 +35,8 @@ A 401(k) plan is a tax-advantaged, defined contribution retirement savings plan 
 
 ### Evolution of Contribution Limits
 
+**All limits on one page:** [Limits Quick Reference (2024-2027)](401k-limits-quick-reference.md).
+
 | Year | Employee Limit | Catch-Up (50+) | Notes |
 |------|---------------|----------------|-------|
 | 2001 | $10,500 | N/A | |
@@ -42,6 +46,10 @@ A 401(k) plan is a tax-advantaged, defined contribution retirement savings plan 
 | 2023 | $22,500 | $7,500 | |
 | 2024 | $23,000 | $7,500 | |
 | 2025 | $23,500 | $7,500 | New "super catch-up" of $11,250 for ages 60-63 |
+| 2026 | $24,500 | $8,000 | $11,250 for ages 60-63; catch-ups must be Roth for some higher earners |
+| 2027 | $25,500 | $8,500 | $11,750 for ages 60-63 |
+
+Sources: [IRS history of limits](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions); [Notice 2025-67 (2026)](https://www.irs.gov/pub/irs-drop/n-25-67.pdf); [Notice 2026-66 (2027)](https://www.irs.gov/pub/irs-drop/n-26-66.pdf).
 
 ---
 
@@ -59,7 +67,7 @@ A 401(k) plan is a tax-advantaged, defined contribution retirement savings plan 
 
 ### Employer-Sponsored
 - Must be established by an employer
-- Cannot be established by individuals (unlike IRAs)
+- Cannot be established by an individual without a business (unlike IRAs); self-employed people can set up a solo 401(k)
 - Governed by plan document and ERISA
 
 ### Portable
@@ -145,15 +153,15 @@ Each participant has an individual account that may include:
 - **Example**: $10,000 contribution at 24% bracket saves $2,400 in current taxes
 
 #### Roth Contributions
-- **Tax-Free Growth**: Investment gains are never taxed
+- **Tax-Free Growth**: Investment gains are not taxed if the distribution is qualified (generally age 59½, death or disability, **and** 5 years since the first Roth contribution)
 - **Tax-Free Withdrawals**: Qualified distributions are completely tax-free
-- **No RMDs**: After SECURE 2.0, Roth 401(k) not subject to RMDs during owner's lifetime
+- **No RMDs**: For 2024 and later (SECURE 2.0), Roth 401(k) not subject to RMDs during owner's lifetime
 - **Hedge Against Future Tax Increases**: Beneficial if tax rates rise
 
 ### For Employers
 
 - **Tax Deduction**: Employer contributions are deductible business expenses
-- **FICA Savings**: Employer portion of FICA not owed on deferrals
+- **FICA Savings**: Employer matching and profit sharing contributions are not subject to FICA. **Employee deferrals are** subject to FICA, for both employer and employee, whether pre-tax or Roth
 - **Recruitment Tool**: Competitive benefit attracts talent
 - **Retention Tool**: Vesting schedules encourage tenure
 - **Tax Credits**: Small employers may qualify for startup credits
@@ -161,9 +169,9 @@ Each participant has an individual account that may include:
 ### Tax Credit for Small Employers
 
 Under SECURE 2.0, eligible small employers can receive:
-- Credit for startup costs: Up to $5,000 per year for 3 years
-- Credit for employer contributions: Up to $1,000 per employee for 5 years
-- Available for employers with up to 50 employees
+- **Startup cost credit**, for 3 years: 100% of eligible costs with up to 50 employees, 50% with 51-100. The annual cap is the greater of $500, or the lesser of $5,000 or $250 per eligible non-highly compensated employee
+- **Employer contribution credit**, for 5 years: up to $1,000 per eligible employee, stepping down over the five years and phased out for employers with 51-100 employees
+- Conditions apply, including limits on employers that recently had another plan. See [ADP's summary](https://www.adp.com/resources/articles-and-insights/articles/s/secure-2-tax-credits-401k) and Form 8881 instructions, and confirm with a tax adviser
 
 ---
 
@@ -182,10 +190,10 @@ Plans must meet minimum eligibility requirements under IRC Section 410:
 - Maximum service requirement: 1 year (12 months)
 - Year of service = 1,000 hours during eligibility computation period
 - Plan may use shorter period or no service requirement
-- Special rule: Can require 2 years for 100% immediate vesting plans
+- Special rule: Can require 2 years for **employer** contributions if they vest 100% immediately. This is not allowed for employee deferrals (1-year maximum)
 
 #### Entry Dates
-- Must enter plan no later than earliest of:
+- Must enter plan no later than the earlier of:
   - First day of plan year after meeting requirements
   - 6 months after meeting requirements
 - More frequent entry dates permissible
@@ -196,14 +204,14 @@ Plans may exclude certain employees:
 - Union employees (if bargained for separately)
 - Nonresident aliens with no U.S. source income
 - Certain leased employees
-- Part-time employees (with care for coverage rules)
+- Job categories or locations (subject to coverage testing). Excluding "part-time" employees as a class is risky: someone who works 1,000 hours in a year, or meets the long-term part-time rule, must generally be let in
 
 ### Long-Term Part-Time Employees (SECURE 2.0)
 
-Effective for plan years beginning after December 31, 2024:
-- Employees with 500+ hours for 2 consecutive years must be eligible for deferrals
-- May exclude from employer contributions and testing
-- Reduced vesting service requirements
+- Plan years beginning in 2024: employees age 21 with 500+ hours in each of 3 consecutive years must be eligible for deferrals
+- Plan years beginning after December 31, 2024: the requirement drops to 2 consecutive years
+- May exclude from employer contributions and certain testing
+- Each 500-hour year counts as a year of vesting service
 
 ---
 
@@ -231,7 +239,7 @@ Every participant has the right to:
    - Individual benefit statements
    - Fee disclosures
 
-2. **Direct Investments**
+2. **Direct Investments** (if the plan is participant-directed and follows ERISA 404(c))
    - At least quarterly change opportunities
    - Minimum of 3 diversified options
    - Access to performance information
@@ -247,9 +255,9 @@ Every participant has the right to:
    - For breach of fiduciary duty
    - Under ERISA Section 502(a)
 
-5. **Continue Benefits**
-   - Under COBRA for certain events
-   - Protection from discrimination
+5. **Protection from Retaliation**
+   - An employer may not fire or discriminate against you to prevent you from obtaining benefits (ERISA Section 510)
+   - COBRA continuation applies to group health plans, not to a 401(k)
 
 ---
 
@@ -324,8 +332,7 @@ Every participant has the right to:
    - Auditor (if required)
 
 3. **Draft Plan Document**
-   - Prototype plan (pre-approved by IRS)
-   - Volume submitter plan
+   - Pre-approved plan (formerly "prototype" or "volume submitter")
    - Individually designed plan
 
 4. **Establish Trust**
@@ -362,9 +369,11 @@ The plan document must specify:
 
 ### Plan Adoption Deadline
 
-A plan must be adopted by the end of the employer's tax year to be effective for that year. However:
-- Contributions can be made until tax filing deadline (plus extensions)
-- Safe harbor plans have earlier adoption deadlines
+Since the SECURE Act, a new plan can be adopted as late as the employer's tax return due date, including extensions, and be treated as adopted on the last day of that tax year (IRC 401(b)(2)). However:
+- **Employee deferrals are not retroactive.** They can be made only from pay not yet available when the plan and election are in place. One exception: a sole proprietor with no employees may, for the first plan year, elect deferrals up to the unextended tax return due date (SECURE 2.0 Section 317)
+- Employer contributions can be made until the tax filing deadline (plus extensions)
+- New safe harbor match plans need at least 3 months of deferrals (October 1 start for a calendar year); other safe harbor designs have their own deadlines
+- New 401(k) plans generally must include automatic enrollment; see [Plan Types](401k-plan-types.md#automatic-enrollment-401k)
 - Plan amendments may have specific deadlines
 
 ---
@@ -382,12 +391,13 @@ The plan year is the 12-month period designated in the plan document for adminis
 ### Significance of Plan Year
 
 The plan year determines:
-- When contribution limits reset
+- When annual additions (415) and compensation limits reset, usually
 - Testing period for nondiscrimination
 - Form 5500 filing deadlines
 - Vesting calculation periods
-- Distribution timing rules
-- Required minimum distribution calculations
+- Some distribution timing rules
+
+It does **not** control the employee deferral and catch-up limits, which follow the employee's calendar tax year across all employers, or required minimum distributions, which follow the calendar year.
 
 ### Short Plan Years
 
@@ -424,7 +434,7 @@ Special rules apply for contribution limits and testing in short plan years.
 | **Fiduciary** | Person with discretionary authority over plan management or assets |
 | **Forfeiture** | Non-vested employer contributions returned to plan when participant terminates |
 | **Hardship Withdrawal** | Distribution for immediate and heavy financial need |
-| **HCE** | Highly Compensated Employee - owner or employee earning above threshold |
+| **HCE** | Highly Compensated Employee - owner or employee earning above threshold in the prior year (more than $160,000 of 2025 pay for 2026 testing) |
 | **IRC** | Internal Revenue Code |
 | **Loan** | Permitted borrowing from participant's account balance |
 
@@ -446,7 +456,7 @@ Special rules apply for contribution limits and testing in short plan years.
 
 | Term | Definition |
 |------|------------|
-| **Safe Harbor** | Plan design that automatically satisfies ADP/ACP tests |
+| **Safe Harbor** | Plan design treated as satisfying the ADP test (and the ACP test, if match limits are met) |
 | **SPD** | Summary Plan Description |
 | **TPA** | Third Party Administrator |
 | **Trustee** | Fiduciary responsible for holding plan assets |
@@ -457,9 +467,9 @@ Special rules apply for contribution limits and testing in short plan years.
 
 ## Key Takeaways
 
-1. **401(k) plans are the primary retirement savings vehicle** for American workers
+1. **401(k) plans are a major retirement savings vehicle** for American workers
 2. **Tax advantages are significant** - choose traditional or Roth based on your situation
-3. **Employer contributions are valuable** - always contribute enough to get full match
+3. **Employer contributions are valuable** - try to contribute enough to get the full match if you can
 4. **Plans must follow strict rules** - ERISA and IRC provide extensive regulation
 5. **Both employers and employees have responsibilities** - understand your role
 6. **Plans are portable** - take your savings with you when changing jobs
@@ -472,7 +482,8 @@ Special rules apply for contribution limits and testing in short plan years.
 - [Contribution Rules & Limits](401k-contribution-rules.md)
 - [ERISA Requirements](401k-erisa.md)
 - [Fiduciary Responsibilities](401k-fiduciary.md)
+- [Tax Treatment](401k-tax-treatment.md)
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

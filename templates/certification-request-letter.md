@@ -12,9 +12,11 @@ This template is used by the Plan Administrator or Plan Sponsor to request the c
 
 1. **Print on Plan Sponsor letterhead** (not audit firm letterhead)
 2. **Customize all bracketed items** [like this] with specific plan information
-3. **Send early** - Request certification within 30 days of plan year-end
+3. **Send early** - Send the request within 30 days of plan year-end. ERISA Section 103(a)(2) calls for the institution to provide the information within 120 days after the plan year ends
 4. **Follow up** if not received within 4-6 weeks
 5. **Provide copy to auditor** upon receipt
+
+**What the regulation asks for:** the certification must state that the information is **complete and accurate** and be signed by someone authorized to represent the institution ([29 CFR 2520.103-5](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-C/part-2520/subpart-C)). It does not call for a statement that the information follows GAAP. Presenting investments under GAAP is management's job, not the certifier's. A broker-dealer cannot give a qualifying certification.
 
 ---
 
@@ -43,14 +45,16 @@ Re: Request for Certification of Investment Information
 
 Dear Sir or Madam:
 
-Pursuant to 29 CFR 2520.103-8 of the Department of Labor's Rules and
-Regulations for Reporting and Disclosure under the Employee Retirement
-Income Security Act of 1974 (ERISA), we are requesting certification of
-investment information for the above-referenced plan.
+Pursuant to Section 103(a)(2) of the Employee Retirement Income Security
+Act of 1974 (ERISA) and 29 CFR 2520.103-5 and 2520.103-8 of the Department
+of Labor's Rules and Regulations for Reporting and Disclosure, we are
+requesting certification of investment information for the above-referenced
+plan.
 
 CERTIFICATION REQUIREMENTS
 
-Under DOL regulations, the certification must:
+For the plan to use an ERISA Section 103(a)(3)(C) audit, the certification
+needs to:
 
 1. Be provided by a bank, trust company, or insurance carrier that is
    regulated and supervised and subject to periodic examination by a
@@ -58,8 +62,7 @@ Under DOL regulations, the certification must:
 
 2. State that the information is complete and accurate
 
-3. State that the information was prepared in accordance with generally
-   accepted accounting principles (GAAP)
+3. Be signed by a person authorized to represent your institution
 
 4. Cover the following information for the plan year ended December 31,
    [YEAR]:
@@ -78,7 +81,9 @@ Please provide the certification in a format that includes:
 
 2. A statement that the information is complete and accurate
 
-3. A statement that the information was prepared in accordance with GAAP
+3. A statement that the signer is authorized to represent the institution
+   (and, if you certify as agent for the trustee or custodian, the name of
+   that institution and your authority to act for it)
 
 4. Signature by an authorized official of your institution
 
@@ -226,9 +231,11 @@ items require additional certification or clarification:
 □ The certification period does not cover the full plan year
   (certification covers [PERIOD], plan year is [PERIOD])
 
-□ The certification is missing the required GAAP statement
+□ The certification does not state that the information is accurate
 
-□ The certification is missing the required completeness statement
+□ The certification does not state that the information is complete
+
+□ The certification does not show the signer's authority
 
 □ The following investments are not included in the certification:
   [List investments]
@@ -319,14 +326,15 @@ Use this checklist to verify certification is complete before providing to audit
 |-------------|----------|-------|
 | **Qualifying Institution** | | |
 | From bank, trust company, or insurance carrier | ☐ | |
-| Regulated by federal or state agency | ☐ | |
+| Regulated and periodically examined by federal or state agency | ☐ | |
+| Not a broker-dealer or a recordkeeper certifying on its own behalf | ☐ | |
 | **Format Requirements** | | |
 | Plan name identified | ☐ | |
 | Plan year identified | ☐ | |
 | Completeness statement | ☐ | |
 | Accuracy statement | ☐ | |
-| GAAP statement | ☐ | |
 | Signed by authorized official | ☐ | |
+| If signed by an agent (for example, a recordkeeper), agent's authority is documented | ☐ | |
 | Title of signer indicated | ☐ | |
 | Date of certification | ☐ | |
 | **Content Requirements** | | |
@@ -352,12 +360,11 @@ Use this checklist to verify certification is complete before providing to audit
 
 ## Sample Acceptable Certification Language
 
-The following language satisfies DOL requirements. Certification from your custodian should include similar statements:
+The language below is an illustration, not DOL-approved text. The regulation includes its own example certification at 29 CFR 2520.103-5(d). The plan administrator decides whether the certification received is acceptable:
 
 ```
 We hereby certify that the following information concerning [Plan Name]
-for the plan year ended December 31, [YEAR] is complete and accurate
-as of the certification date:
+for the plan year ended December 31, [YEAR] is complete and accurate:
 
 - Fair value of investments as of December 31, [YEAR]
 - Investment income (dividends, interest) for the plan year
@@ -365,11 +372,9 @@ as of the certification date:
 - Unrealized appreciation and depreciation in fair value of investments
 - Investment transactions (purchases and sales) during the plan year
 
-This information has been prepared in accordance with generally accepted
-accounting principles.
-
 [Institution Name] is a [bank/trust company/insurance carrier] regulated
 by [regulatory agency] and subject to periodic examination by such agency.
+The undersigned is authorized to represent [Institution Name].
 
 ____________________________
 [Authorized Signature]
@@ -384,11 +389,12 @@ ____________________________
 | Issue | Solution |
 |-------|----------|
 | Not from qualifying institution | Identify bank/trust that serves as custodian |
-| Missing GAAP statement | Request revised certification |
+| Does not say both "complete" and "accurate" | Request revised certification |
+| Signed by an agent without evidence of authority | Request the agency agreement or a certification from the institution |
 | Wrong plan year | Request certification for correct period |
 | Missing required elements | Request supplemental certification |
 | Unsigned or no title | Request signed certification from authorized official |
-| Partial year coverage | Request full-year certification or full scope on gap period |
+| Partial year coverage | If assets were held elsewhere for part of the year, request a certification from each institution for its own period. Any period left uncertified is audited in full |
 
 ---
 
@@ -400,4 +406,8 @@ ____________________________
 
 ---
 
-*Template Version: 2024*
+*Template Version: December 2026*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#important-disclaimer). Remove this line from your own copy.*

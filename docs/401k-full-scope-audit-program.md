@@ -1,6 +1,8 @@
 # 401(k) Full Scope Audit Program
 
-A comprehensive step-by-step audit program for conducting full scope audits of 401(k) defined contribution plans. This program provides detailed procedures for all audit phases, including investment testing procedures not performed in limited scope audits.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
+A step-by-step audit program for full scope audits of 401(k) defined contribution plans. It covers all audit phases, including the investment testing that is not performed on certified investments in an ERISA Section 103(a)(3)(C) audit (formerly called a "limited scope" audit).
 
 ---
 
@@ -30,23 +32,25 @@ A comprehensive step-by-step audit program for conducting full scope audits of 4
 
 ### Full Scope vs. Limited Scope Audits
 
-| Aspect | Limited Scope | Full Scope |
+| Aspect | ERISA 103(a)(3)(C) (formerly Limited Scope) | Full Scope |
 |--------|--------------|------------|
-| Investment testing | Excluded (rely on certification) | Full substantive testing required |
-| Opinion type | Disclaimer on F/S as a whole | Unqualified/qualified opinion |
-| When required | Plan elects ERISA 103(a)(3)(C) | No valid certification available |
-| Fee level | Lower | Higher |
-| Audit risk | Lower (investments excluded) | Higher (investments included) |
+| Investment testing | Certified investments: read the certification, compare it to the statements, and evaluate management's assessment and the disclosures. Uncertified investments: full testing | Full substantive testing required |
+| Opinion | Two-part opinion under AU-C 703 (fair presentation of everything other than the certified information, and agreement of the certified information with the certification). **Not a disclaimer** | Opinion on the financial statements as a whole: unmodified, qualified, adverse, or disclaimer |
+| When used | Management elects it and determines it is permissible | No valid certification, or management does not elect 103(a)(3)(C) |
+| Typical fee level | Lower | Higher |
+| Extent of work on investments | Less | More |
+
+The disclaimer of opinion that used to accompany limited scope audits was eliminated by SAS 136 (AU-C 703) for periods ending on or after December 15, 2021. See the [AICPA AU-C 703 resource center](https://www.aicpa-cima.com/resources/article/sas-no-136-au-c-section-703-resource-center).
 
 ### When Full Scope is Required
 
 A full scope audit is required when:
 - No certification is obtained
 - The certification does not meet DOL requirements
-- The certifying institution is not a qualifying institution
-- The certification does not cover all investments
-- Investments are held outside the certified trust
-- Plan administrator elects full scope
+- The certifying institution is not a qualified institution (a bank or similar institution, or an insurance carrier, that is regulated and subject to periodic examination by a state or federal agency; a broker-dealer does not qualify)
+- Management does not elect a Section 103(a)(3)(C) audit
+
+If a valid certification covers only **some** of the investments, management can still elect a Section 103(a)(3)(C) audit. The auditor then applies the full investment procedures below to every investment that is not certified, such as assets held outside the certifying trust.
 
 ### Audit Program Legend
 
@@ -82,7 +86,7 @@ A full scope audit is required when:
 | B.3 | [ ] Document predecessor responses regarding: | | | |
 | | - Management integrity | ___ | ___ | ___ |
 | | - Disagreements with management | ___ | ___ | ___ |
-| | - Fraud or illegal acts | ___ | ___ | ___ |
+| | - Fraud or suspected fraud, and noncompliance with laws and regulations | ___ | ___ | ___ |
 | | - Reason for change | ___ | ___ | ___ |
 | B.4 | [ ] Request access to predecessor working papers | ___ | ___ | ___ |
 | B.5 | [ ] Review predecessor working papers (if access granted) | ___ | ___ | ___ |
@@ -95,6 +99,7 @@ A full scope audit is required when:
 | C.1 | [ ] Prepare engagement letter (full scope specific) | ___ | ___ | ___ |
 | C.2 | [ ] Include appropriate fee estimate | ___ | ___ | ___ |
 | C.3 | [ ] Specify full scope audit procedures | ___ | ___ | ___ |
+| | - Management's AU-C 703 responsibilities: maintain the plan instrument, administer the plan and keep participant records, and provide a substantially complete draft Form 5500 before the report date | ___ | ___ | ___ |
 | C.4 | [ ] Obtain signed engagement letter | ___ | ___ | ___ |
 | C.5 | [ ] Retain copy in permanent file | ___ | ___ | ___ |
 
@@ -150,8 +155,8 @@ A full scope audit is required when:
 | Net Assets Available for Benefits | $__________ |
 | Materiality Percentage | ___% |
 | Overall Materiality | $__________ |
-| Performance Materiality (75%) | $__________ |
-| Clearly Trivial (5%) | $__________ |
+| Performance Materiality (___% of overall; firm policy, commonly 50%-75%) | $__________ |
+| Clearly Trivial (___% of overall; firm policy, commonly up to 5%) | $__________ |
 
 ### G. Audit Planning Memo
 
@@ -447,8 +452,11 @@ A full scope audit is required when:
 | | - Recalculate deferral amount | ___ | ___ | ___ |
 | | - Trace to payroll records | ___ | ___ | ___ |
 | | - Verify posting to account | ___ | ___ | ___ |
-| T.5 | [ ] Test participants exceeding 402(g) limit ($23,000 for 2024) | ___ | ___ | ___ |
-| T.6 | [ ] Test catch-up contributions (age 50+) | ___ | ___ | ___ |
+| T.5 | [ ] Test participants exceeding 402(g) limit for the calendar year ($23,500 for 2025; $24,500 for 2026; $25,500 for 2027) | ___ | ___ | ___ |
+| T.6 | [ ] Test catch-up contributions: | | | |
+| | - Age 50+ limit ($7,500 for 2025; $8,000 for 2026; $8,500 for 2027) | ___ | ___ | ___ |
+| | - Ages 60-63 limit, if the plan allows it ($11,250 for 2025 and 2026; $11,750 for 2027) | ___ | ___ | ___ |
+| | - From 2026: catch-up made as Roth for participants whose prior-year FICA wages exceeded the threshold ($150,000 of 2025 wages for 2026; $155,000 of 2026 wages for 2027). This is a wage test, not the HCE test | ___ | ___ | ___ |
 | T.7 | [ ] Test timeliness of remittance | ___ | ___ | ___ |
 | T.8 | [ ] Document any late remittances | ___ | ___ | ___ |
 
@@ -467,7 +475,7 @@ A full scope audit is required when:
 | | - Verify allocation methodology | ___ | ___ | ___ |
 | | - Test allocation calculations | ___ | ___ | ___ |
 | U.5 | [ ] Verify timing of employer contributions | ___ | ___ | ___ |
-| U.6 | [ ] Test for Section 415 limit compliance | ___ | ___ | ___ |
+| U.6 | [ ] Test for Section 415(c) limit compliance, excluding catch-up ($70,000 for 2025; $72,000 for 2026; $75,000 for 2027) | ___ | ___ | ___ |
 
 ### V. Rollover Contributions
 
@@ -521,6 +529,8 @@ A full scope audit is required when:
 | | - Verify entry date | ___ | ___ | ___ |
 | X.5 | [ ] Test excluded employees for proper exclusion | ___ | ___ | ___ |
 | X.6 | [ ] Test new hires for timely enrollment | ___ | ___ | ___ |
+| X.7 | [ ] Test long-term part-time employees: age 21 and 500+ hours in each of 2 consecutive 12-month periods must be allowed to defer (plan years beginning after 12/31/2024) | ___ | ___ | ___ |
+| X.8 | [ ] If the plan was established on or after 12/29/2022, test whether mandatory automatic enrollment (IRC 414A) applies and was carried out | ___ | ___ | ___ |
 
 ### Y. Vesting Testing
 
@@ -543,7 +553,9 @@ A full scope audit is required when:
 | Z.3 | [ ] For each sampled participant: | | | |
 | | - Trace compensation to payroll/W-2 | ___ | ___ | ___ |
 | | - Verify inclusions/exclusions per plan | ___ | ___ | ___ |
-| | - Verify 401(a)(17) limit applied ($345,000 for 2024) | ___ | ___ | ___ |
+| | - Verify 401(a)(17) limit applied ($350,000 for 2025; $360,000 for 2026; $375,000 for 2027) | ___ | ___ | ___ |
+
+*Limits source: [Notice 2025-67 (2026)](https://www.irs.gov/pub/irs-drop/n-25-67.pdf), [Notice 2026-66 (2027)](https://www.irs.gov/pub/irs-drop/n-26-66.pdf), and [IRS COLA history](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions). The 402(g) and catch-up limits follow the calendar year even when the plan year does not.*
 
 ---
 
@@ -558,7 +570,7 @@ A full scope audit is required when:
 | AA.3 | [ ] Select sample of loans | ___ | ___ | ___ |
 | AA.4 | [ ] For each sampled loan: | | | |
 | | - Verify loan does not exceed limits | ___ | ___ | ___ |
-| | - Verify repayment terms (5 years max) | ___ | ___ | ___ |
+| | - Verify repayment terms (5 years max, except loans to buy a principal residence) | ___ | ___ | ___ |
 | | - Verify reasonable interest rate | ___ | ___ | ___ |
 | | - Verify level amortization | ___ | ___ | ___ |
 | | - Trace to promissory note | ___ | ___ | ___ |
@@ -629,7 +641,7 @@ A full scope audit is required when:
 |------|-----------|---------|------|---------|
 | EE.1 | [ ] Prepare/obtain draft financial statements | ___ | ___ | ___ |
 | EE.2 | [ ] Verify Statement of Net Assets includes: | | | |
-| | - Investments at fair value with proper detail | ___ | ___ | ___ |
+| | - Investments at fair value (fully benefit-responsive investment contracts at contract value) | ___ | ___ | ___ |
 | | - Receivables | ___ | ___ | ___ |
 | | - Liabilities | ___ | ___ | ___ |
 | | - Net assets available for benefits | ___ | ___ | ___ |
@@ -651,7 +663,7 @@ A full scope audit is required when:
 
 | Step | Procedure | Done By | Date | W/P Ref |
 |------|-----------|---------|------|---------|
-| FF.1 | [ ] Prepare/obtain Schedule of Assets (Held at End of Year) | ___ | ___ | ___ |
+| FF.1 | [ ] Prepare/obtain Schedule H, line 4i - Schedule of Assets (Held at End of Year) | ___ | ___ | ___ |
 | FF.2 | [ ] Verify schedule includes required columns: | | | |
 | | - Identity of issuer | ___ | ___ | ___ |
 | | - Description of investment | ___ | ___ | ___ |
@@ -660,8 +672,9 @@ A full scope audit is required when:
 | FF.3 | [ ] Identify party-in-interest investments (asterisk) | ___ | ___ | ___ |
 | FF.4 | [ ] Verify loans to participants are included | ___ | ___ | ___ |
 | FF.5 | [ ] Reconcile to Statement of Net Assets | ___ | ___ | ___ |
-| FF.6 | [ ] Prepare Schedule of Delinquent Contributions (if applicable) | ___ | ___ | ___ |
-| FF.7 | [ ] Prepare Schedule of Nonexempt Transactions (if applicable) | ___ | ___ | ___ |
+| FF.6 | [ ] Prepare Schedule H, line 4a - Schedule of Delinquent Participant Contributions (if applicable, even if later corrected) | ___ | ___ | ___ |
+| FF.7 | [ ] Prepare Schedule G, Part III - Nonexempt Transactions (if applicable) | ___ | ___ | ___ |
+| FF.8 | [ ] Prepare Schedule H, line 4j - Schedule of Reportable Transactions (if the plan has nonparticipant-directed investments) | ___ | ___ | ___ |
 
 ---
 
@@ -678,7 +691,7 @@ A full scope audit is required when:
 | GG.5 | [ ] Perform subsequent events review through report date | ___ | ___ | ___ |
 | GG.6 | [ ] Obtain management representation letter | ___ | ___ | ___ |
 | GG.7 | [ ] Obtain attorney letter (if applicable) | ___ | ___ | ___ |
-| GG.8 | [ ] Review Form 5500 reconciliation | ___ | ___ | ___ |
+| GG.8 | [ ] Before dating the report, obtain and read a substantially complete draft Form 5500, resolve material inconsistencies with the financial statements, and review the reconciliation note | ___ | ___ | ___ |
 | GG.9 | [ ] Complete engagement quality review (if applicable) | ___ | ___ | ___ |
 | GG.10 | [ ] Document communication with those charged with governance | ___ | ___ | ___ |
 | GG.11 | [ ] Prepare management letter (if applicable) | ___ | ___ | ___ |
@@ -692,13 +705,13 @@ A full scope audit is required when:
 | Step | Procedure | Done By | Date | W/P Ref |
 |------|-----------|---------|------|---------|
 | HH.1 | [ ] Determine appropriate opinion type | ___ | ___ | ___ |
-| HH.2 | [ ] Prepare audit report per SAS 136 | ___ | ___ | ___ |
+| HH.2 | [ ] Prepare audit report per AU-C 703 (SAS 136) | ___ | ___ | ___ |
 | HH.3 | [ ] Include required report elements: | | | |
 | | - Opinion section | ___ | ___ | ___ |
 | | - Basis for opinion | ___ | ___ | ___ |
 | | - Responsibilities of management | ___ | ___ | ___ |
 | | - Auditor's responsibilities | ___ | ___ | ___ |
-| | - Supplemental schedules opinion | ___ | ___ | ___ |
+| | - Report on ERISA-required supplemental schedules | ___ | ___ | ___ |
 | HH.4 | [ ] Obtain partner approval of report | ___ | ___ | ___ |
 | HH.5 | [ ] Release report | ___ | ___ | ___ |
 | HH.6 | [ ] Document report delivery | ___ | ___ | ___ |
@@ -707,7 +720,9 @@ A full scope audit is required when:
 
 ## Appendix: Sample Size Guidelines
 
-### Recommended Sample Sizes by Area
+### Illustrative Sample Sizes by Area
+
+*These ranges are illustrations, not requirements from auditing standards or an AICPA guide. Sample sizes must come from the firm's methodology, assessed risk, tolerable misstatement, and population (AU-C 530).*
 
 | Testing Area | Low Risk | Moderate Risk | High Risk |
 |-------------|----------|---------------|-----------|
@@ -728,6 +743,7 @@ A full scope audit is required when:
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Replaced disclaimer language with the AU-C 703 two-part opinion; added draft Form 5500 step; updated limits through 2027 |
 
 ---
 

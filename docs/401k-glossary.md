@@ -1,6 +1,8 @@
 # 401(k) Plan Audit Glossary
 
-A comprehensive glossary of terms, acronyms, and definitions used in 401(k) plans and employee benefit plan audits. This reference covers plan administration, ERISA requirements, IRS regulations, and audit terminology.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
+A glossary of terms, acronyms, and definitions used in 401(k) plans and employee benefit plan audits. This reference covers plan administration, ERISA requirements, IRS regulations, and audit terminology.
 
 ---
 
@@ -28,7 +30,7 @@ An audit opinion stating that the financial statements are materially misstated 
 The process of distributing contributions, forfeitures, or investment earnings among participant accounts according to the plan's allocation formula.
 
 ### Annual Addition
-The total of all employer contributions, employee contributions, and forfeitures allocated to a participant's account for a plan year. Subject to IRC Section 415 limits ($69,000 for 2024).
+The total of all employer contributions, employee contributions, and forfeitures allocated to a participant's account for a plan year. Subject to the IRC Section 415(c) limit ($70,000 for 2025; $72,000 for 2026; $75,000 for 2027), or 100% of compensation if less. Catch-up contributions and rollovers are not counted.
 
 ### Annuity Contract
 An insurance contract that provides periodic payments, typically for life. Some 401(k) plans offer annuity distribution options.
@@ -37,26 +39,26 @@ An insurance contract that provides periodic payments, typically for life. Some 
 A type of Multiple Employer Plan sponsored by a bona fide employer association (such as a trade group or chamber of commerce) for its member employers.
 
 ### AU-C
-The codification of clarified auditing standards issued by the AICPA Auditing Standards Board. Key sections for EBP audits include AU-C 210 (Terms of Engagement), AU-C 240 (Fraud), and AU-C 315 (Risk Assessment).
+The codification of clarified auditing standards issued by the AICPA Auditing Standards Board. Key sections for EBP audits include AU-C 210 (Terms of Engagement), AU-C 240 (Fraud), AU-C 315 (Risk Assessment), and AU-C 703 (Reporting on ERISA plans).
 
 ### Automatic Enrollment
-A plan feature that automatically enrolls eligible employees at a default deferral rate unless they opt out. Required for new plans under SECURE 2.0 starting in 2025.
+A plan feature that automatically enrolls eligible employees at a default deferral rate unless they opt out. Under SECURE 2.0 (IRC Section 414A), required for 401(k) plans established on or after December 29, 2022, for plan years beginning after December 31, 2024. Exceptions include employers with 10 or fewer employees, employers in business less than 3 years, and church and governmental plans.
 
 ---
 
 ## B
 
 ### Beneficiary
-A person or entity designated by a participant to receive benefits upon the participant's death. Plans must follow beneficiary designation forms unless superseded by a QDRO.
+A person or entity designated by a participant to receive benefits upon the participant's death. In most 401(k) plans a married participant's spouse is automatically the beneficiary, and naming anyone else is not effective without the spouse's written, witnessed consent. Subject to that rule and to any QDRO, plans follow the designation on file, so participants should update it after marriage, divorce, or a death.
 
 ### Blackout Period
-A period during which participants cannot make investment changes, take distributions, or obtain loans. Required notices must be provided at least 30 days in advance.
+A period during which participants cannot make investment changes, take distributions, or obtain loans. For blackouts lasting more than 3 consecutive business days, notice must generally be provided at least 30, but not more than 60, days in advance.
 
 ### Break in Service
 A plan year during which an employee does not complete more than 500 hours of service. Breaks in service can affect vesting and eligibility.
 
 ### Brokerage Window
-See: [Self-Directed Brokerage Account](#self-directed-brokerage-account-sdba).
+See: [Self-Directed Brokerage Account](#sdba-self-directed-brokerage-account).
 
 ---
 
@@ -66,16 +68,16 @@ See: [Self-Directed Brokerage Account](#self-directed-brokerage-account-sdba).
 A defined benefit plan that expresses benefits as a hypothetical account balance rather than an annuity. Not a 401(k) plan, but sometimes confused with one.
 
 ### Catch-Up Contribution
-Additional elective deferrals allowed for participants age 50 or older ($7,500 for 2024). SECURE 2.0 adds enhanced catch-up contributions for ages 60-63 ($11,250 starting 2025).
+Additional elective deferrals allowed for participants age 50 or older ($7,500 for 2025; $8,000 for 2026; $8,500 for 2027). Plans may allow a higher catch-up for participants who are ages 60-63 at year-end ($11,250 for 2025 and 2026; $11,750 for 2027). Since January 1, 2026, participants whose prior-year FICA wages from the employer exceeded a threshold ($150,000 for 2026; $155,000 for 2027) must make catch-up contributions as Roth. That is a wage test, not the HCE test.
 
 ### CCT (Common/Collective Trust)
 A pooled investment vehicle maintained by a bank or trust company for the collective investment of multiple plans. Similar to mutual funds but only available to qualified plans.
 
 ### Certification
-In a limited scope audit, the written statement from a qualified institution (bank, trust company, or insurance carrier) certifying that investment information is complete and accurate. Required under ERISA Section 103(a)(3)(C).
+In an ERISA Section 103(a)(3)(C) audit, the written statement from a qualified institution (bank, trust company, or insurance carrier) certifying that investment information is complete and accurate. Required under ERISA Section 103(a)(3)(C).
 
 ### CODA (Cash or Deferred Arrangement)
-The technical term for a 401(k) plan feature that allows employees to defer a portion of their compensation on a pre-tax basis. The "k" in 401(k) refers to this arrangement.
+The technical term for a 401(k) plan feature that allows employees to defer a portion of their compensation on a pre-tax (or Roth) basis. The "k" in 401(k) refers to this arrangement.
 
 ### Compensation
 Earnings used to calculate contributions and test discrimination. Plans define compensation differently, but must comply with IRC Section 415 and 401(a)(17) limits.
@@ -90,10 +92,10 @@ A distribution of excess contributions or excess aggregate contributions made to
 Testing under IRC Section 410(b) to ensure a plan covers a sufficient percentage of non-highly compensated employees. Required separately for each employer in a MEP/PEP.
 
 ### CUEC (Complementary User Entity Control)
-A control that a service organization assumes will be implemented by the user entity (plan sponsor). Identified in SOC 1 reports and must be tested by the plan auditor.
+A control that a service organization assumes will be implemented by the user entity (plan sponsor). Identified in SOC 1 reports. The plan auditor considers whether the relevant ones are in place, and tests them when relying on the service organization's controls.
 
 ### Custodian
-An entity that holds plan assets for safekeeping. In a limited scope audit, the custodian typically provides the certification.
+An entity that holds plan assets for safekeeping. In an ERISA Section 103(a)(3)(C) audit, a qualified trustee or custodian typically provides the certification.
 
 ---
 
@@ -121,7 +123,7 @@ An IRS letter confirming that a plan document meets qualification requirements. 
 A transfer of an eligible rollover distribution directly from one plan to another plan or IRA. Avoids mandatory 20% withholding.
 
 ### Disclaimer
-An audit report that expresses no opinion on the financial statements. In limited scope audits, the auditor disclaims an opinion on the financial statements as a whole while reporting on tested areas.
+An audit report that expresses no opinion on the financial statements, issued when the auditor cannot obtain sufficient appropriate evidence and the possible effects could be material and pervasive. ERISA Section 103(a)(3)(C) audits have **not** ended in a disclaimer since SAS 136 took effect (periods ending on or after December 15, 2021).
 
 ### Discrimination Testing
 See: [Nondiscrimination Testing](#nondiscrimination-testing).
@@ -137,7 +139,7 @@ The federal agency responsible for enforcing ERISA, including reporting and disc
 ## E
 
 ### EACA (Eligible Automatic Contribution Arrangement)
-An automatic enrollment arrangement that allows extended time (until 6 months after first deferral) for participants to request return of automatic contributions.
+An automatic enrollment arrangement with a uniform default percentage and annual notice. It may let participants withdraw their default deferrals within a window of 30 to 90 days after the first one, without the 10% additional tax. Separately, an EACA covering all eligible employees gives the employer 6 months, rather than 2½, after year-end to refund ADP/ACP excesses without the 10% excise tax.
 
 ### Early Withdrawal Penalty
 A 10% additional tax on distributions taken before age 59½, unless an exception applies. See IRC Section 72(t).
@@ -146,7 +148,7 @@ A 10% additional tax on distributions taken before age 59½, unless an exception
 Any plan established by an employer to provide benefits to employees, including retirement plans, health plans, and welfare plans.
 
 ### Elective Deferral
-Contributions made to a 401(k) plan through a salary reduction agreement. May be pre-tax (traditional) or after-tax (Roth). Subject to IRC Section 402(g) limits ($23,000 for 2024).
+Contributions made to a 401(k) plan through a salary reduction agreement. May be pre-tax (traditional) or after-tax (Roth). Subject to IRC Section 402(g) limits ($23,500 for 2025; $24,500 for 2026; $25,500 for 2027).
 
 ### Eligibility
 The conditions employees must satisfy to participate in a plan. Common requirements include age (21), service (1 year), and employment classification.
@@ -158,13 +160,13 @@ Contributions made by the employer, including matching contributions, profit sha
 Stock or other securities of the plan sponsor or its affiliates. Subject to special rules including diversification requirements for ESOPs and restrictions on acquisitions.
 
 ### EPCRS (Employee Plans Compliance Resolution System)
-IRS program for correcting plan errors, including Self-Correction Program (SCP), Voluntary Correction Program (VCP), and Audit Closing Agreement Program (Audit CAP).
+IRS program for correcting plan errors, including Self-Correction Program (SCP), Voluntary Correction Program (VCP), and Audit Closing Agreement Program (Audit CAP). Current rules are in [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf), generally effective October 22, 2026, which replaced Rev. Proc. 2021-30.
 
 ### ERISA (Employee Retirement Income Security Act)
 The 1974 federal law governing private-sector employee benefit plans. Establishes fiduciary standards, reporting requirements, and participant protections.
 
 ### ERISA Section 103(a)(3)(C)
-The provision allowing limited scope audits when a qualified institution certifies investment information. Also known as the "limited scope" or "certification" provision.
+The provision allowing management to elect an audit in which the auditor does not test investment information certified as complete and accurate by a qualified institution. Audits under it were formerly called "limited scope" audits. See also: [Limited Scope Audit](#limited-scope-audit).
 
 ### Excess Contribution
 The amount by which HCE contributions exceed the maximum allowable under ADP or ACP testing. Must be corrected by distribution or recharacterization.
@@ -174,13 +176,13 @@ The amount by which HCE contributions exceed the maximum allowable under ADP or 
 ## F
 
 ### Fair Value
-The price that would be received to sell an asset in an orderly transaction between market participants. Required measurement basis for plan investments under GAAP.
+The price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants. Required measurement basis for most plan investments under GAAP; fully benefit-responsive investment contracts are reported at contract value.
 
 ### FASB ASC 820
 The accounting standard governing fair value measurement, including the fair value hierarchy (Levels 1, 2, and 3).
 
 ### Fidelity Bond
-A bond required by ERISA Section 412 to protect the plan against losses from fraud or dishonesty by persons who handle plan funds. Must cover at least 10% of plan assets, up to $500,000 ($1,000,000 if employer securities held).
+A bond required by ERISA Section 412 to protect the plan against losses from fraud or dishonesty by persons who handle plan funds. Each person must be bonded for at least 10% of the plan funds he or she handled in the prior year, with a minimum of $1,000 and a maximum of $500,000 per plan ($1,000,000 for plans holding employer securities and for pooled employer plans). It is not the same as fiduciary liability insurance.
 
 ### Fiduciary
 A person or entity with discretionary authority or control over plan management, assets, or administration. Subject to ERISA's fiduciary duties of loyalty, prudence, diversification, and plan document compliance.
@@ -189,13 +191,13 @@ A person or entity with discretionary authority or control over plan management,
 The non-vested portion of an employer contribution account that is lost when a participant terminates employment. May be used to pay expenses, reduce employer contributions, or reallocate to remaining participants.
 
 ### Form 5500
-The annual return/report filed with the DOL for employee benefit plans. Large plans (100+ participants with account balances) must include audited financial statements. Since 2023, the participant count is based on those with account balances, not all eligible employees.
+The annual return/report filed with the DOL for employee benefit plans. Large plans (100+ participants with account balances) must include audited financial statements. Since 2023, the participant count is based on those with account balances, not all eligible employees. Smaller plans avoid the audit only if they also meet the conditions in 29 CFR 2520.104-46. See [Form 5500](401k-form-5500.md).
 
 ### Form 5558
 The form used to request an extension of time to file Form 5500. Extends the deadline by 2½ months.
 
 ### Full Scope Audit
-An audit where the auditor performs substantive testing on all financial statement amounts, including investments. Required when no valid certification is available.
+An audit where the auditor performs substantive testing on all financial statement amounts, including investments. Required when no valid certification is available or management does not elect a Section 103(a)(3)(C) audit.
 
 ---
 
@@ -205,7 +207,7 @@ An audit where the auditor performs substantive testing on all financial stateme
 The accounting framework used to prepare employee benefit plan financial statements. Key standards include ASC 960 (defined benefit), ASC 962 (defined contribution), and ASC 820 (fair value).
 
 ### GAAS (Generally Accepted Auditing Standards)
-The auditing standards established by the AICPA. SAS 136 provides specific guidance for employee benefit plan audits.
+The auditing standards established by the AICPA. AU-C 703 (SAS 136) provides specific requirements for ERISA plan audits.
 
 ### GIC (Guaranteed Investment Contract)
 A contract with an insurance company guaranteeing principal and a stated rate of return. Common stable value investment option.
@@ -218,7 +220,7 @@ A contract with an insurance company guaranteeing principal and a stated rate of
 An in-service withdrawal allowed for immediate and heavy financial need when other resources are unavailable. Subject to specific IRS safe harbor rules.
 
 ### HCE (Highly Compensated Employee)
-For testing purposes, an employee who: (1) was a more than 5% owner at any time during the current or preceding year, or (2) earned compensation exceeding the threshold ($155,000 for 2024 based on 2023 compensation) in the preceding year.
+For testing purposes, an employee who: (1) was a more than 5% owner at any time during the current or preceding year, or (2) earned compensation exceeding the threshold in the preceding year. The threshold that applies is the one for the year the pay was earned: more than $155,000 of 2024 pay for 2025 testing; more than $160,000 of 2025 pay for 2026 testing; more than $160,000 of 2026 pay for 2027 testing. A plan may elect to limit group (2) to the top-paid 20% of employees.
 
 ### Hours of Service
 The method for measuring an employee's service for eligibility and vesting purposes. Generally includes hours worked, hours paid, and hours entitled to payment.
@@ -250,36 +252,39 @@ The federal tax law governing retirement plan qualification, contribution limits
 ## J
 
 ### Joint and Survivor Annuity
-The automatic form of distribution for married participants in pension plans. 401(k) plans may waive this requirement if plan assets are distributable to the surviving spouse.
+The automatic form of distribution for married participants in pension plans. Most 401(k) plans are exempt because they pay the full vested balance to the surviving spouse at death (unless the spouse consented to another beneficiary) and do not offer life annuities.
 
 ---
 
 ## K
 
 ### Key Employee
-For top-heavy testing, an employee who is: (1) an officer with compensation exceeding the threshold ($220,000 for 2024), (2) a more than 5% owner, or (3) a more than 1% owner with compensation exceeding $150,000.
+For top-heavy testing, an employee who is: (1) an officer with compensation exceeding the threshold ($230,000 for 2025; $235,000 for 2026; $245,000 for 2027), (2) a more than 5% owner, or (3) a more than 1% owner with compensation exceeding $150,000.
 
 ---
 
 ## L
 
 ### Late Contributions
-Participant deferrals that are not remitted to the plan within the timeframe required by DOL regulations. Generally, contributions must be remitted as soon as administratively feasible, but no later than the 15th business day of the following month.
+Participant deferrals that are not remitted to the plan within the timeframe required by DOL regulations. Contributions become plan assets as soon as they can reasonably be segregated from the employer's general assets. The 15th business day of the following month is an outer limit, **not** a safe harbor. Plans with fewer than 100 participants have a safe harbor of 7 business days ([29 CFR 2510.3-102](https://www.law.cornell.edu/cfr/text/29/2510.3-102)).
 
 ### Level 1 (Fair Value Hierarchy)
 Fair value based on quoted prices in active markets for identical assets. Examples: publicly traded stocks and mutual funds.
 
 ### Level 2 (Fair Value Hierarchy)
-Fair value based on observable inputs other than Level 1 prices. Examples: bond pricing using matrix pricing, NAV for common/collective trusts.
+Fair value based on observable inputs other than Level 1 prices. Example: bonds valued using matrix pricing. Investments measured with the NAV practical expedient, such as many common/collective trusts, are not placed in any level.
 
 ### Level 3 (Fair Value Hierarchy)
-Fair value based on unobservable inputs (management assumptions). Examples: privately held real estate, alternative investments without market activity.
+Fair value based on unobservable inputs (management assumptions). Examples: privately held employer stock, directly held real estate, and alternative investments not measured with the NAV practical expedient.
 
 ### Limited Scope Audit
-An audit where the auditor does not test investment information that is certified by a qualified institution. The auditor disclaims an opinion on the financial statements as a whole.
+The older name for an ERISA Section 103(a)(3)(C) audit, in which the auditor does not test investment information certified by a qualified institution. Everything else (contributions, distributions, participant data, loans, eligibility) is fully audited. Since SAS 136, the auditor issues a two-part opinion rather than a disclaimer: (1) the information not covered by the certification is fairly presented, and (2) the certified investment information in the statements agrees to, or is derived from, the certified information in all material respects.
 
 ### Loan Default
-Occurs when a participant fails to make loan repayments as scheduled. Defaulted loans are treated as deemed distributions subject to taxes and penalties.
+Occurs when a participant fails to make loan repayments as scheduled. Loans not brought current by the end of the plan's cure period (no later than the end of the quarter after the quarter of the missed payment) are treated as deemed distributions, subject to income tax and possibly the 10% additional tax.
+
+### LTPT (Long-Term Part-Time Employee)
+An employee, age 21 or older, who works at least 500 hours in each of 2 consecutive 12-month periods (3 periods under the first version of the rule, for 2024) and must therefore be allowed to make elective deferrals. Employer contributions are not required for these employees.
 
 ---
 
@@ -292,7 +297,7 @@ Employer contributions made based on participant elective deferrals. Common form
 A deficiency in internal control that creates a reasonable possibility of a material misstatement not being prevented or detected. Must be communicated in writing to those charged with governance.
 
 ### Materiality
-The threshold at which misstatements could influence the decisions of financial statement users. Calculated as a percentage of net assets (typically 0.5%-3%).
+The threshold at which misstatements could influence the decisions of financial statement users. Set by professional judgment, often starting from a percentage of net assets under the firm's methodology.
 
 ### MEP (Multiple Employer Plan)
 A retirement plan covering employees of two or more unrelated employers. Includes traditional MEPs, Association Retirement Plans, and Pooled Employer Plans.
@@ -324,7 +329,7 @@ An employer contribution made regardless of whether the employee makes elective 
 ## O
 
 ### One Bad Apple Rule
-The historical rule that one employer's qualification failure could disqualify an entire MEP. Eliminated for PEPs by the SECURE Act.
+The historical rule that one employer's qualification failure could disqualify an entire MEP. The SECURE Act gave relief from it to PEPs and to certain MEPs that meet its conditions.
 
 ### Opinion Letter
 An IRS letter confirming that a pre-approved plan document meets qualification requirements. Plan adopters rely on the opinion letter rather than obtaining individual determination letters.
@@ -361,19 +366,19 @@ The fiduciary responsible for day-to-day plan administration and compliance. Oft
 The legal document that establishes the plan and defines its terms, including eligibility, contributions, vesting, and distribution provisions.
 
 ### Plan Sponsor
-The employer or employee organization that establishes and maintains the plan. In a PEP, the PPP is the plan sponsor.
+The employer or employee organization that establishes and maintains the plan. In a PEP, the PPP is treated as the plan sponsor for administrative duties, while each employer is otherwise treated as the sponsor of its own portion of the plan.
 
 ### Plan Year
 The 12-month period for which plan records are maintained and tested. Most plans use a calendar year.
 
 ### PLESA (Pension-Linked Emergency Savings Account)
-A new account type under SECURE 2.0 allowing non-highly compensated employees to save for emergencies within their 401(k) plan.
+A new account type under SECURE 2.0 allowing non-highly compensated employees to save for emergencies within their 401(k) plan. Roth only, with the balance from contributions capped at $2,500 for 2024-2025 and $2,600 for 2026.
 
 ### PPP (Pooled Plan Provider)
 The entity that administers a PEP and serves as the named fiduciary and plan administrator. Must register with the DOL.
 
 ### Predecessor Auditor
-The auditor who previously audited the plan. The successor auditor must communicate with the predecessor before accepting the engagement.
+The auditor who previously audited the plan. The successor auditor must, with the client's permission, make inquiries of the predecessor before accepting the engagement.
 
 ### Prohibited Transaction
 A transaction between the plan and a party-in-interest that is prohibited by ERISA Section 406 and IRC Section 4975, unless a specific exemption applies.
@@ -423,7 +428,7 @@ A service provider that maintains participant accounts, processes transactions, 
 Written statements from management to the auditor confirming representations made during the audit. Required by AU-C 580.
 
 ### Required Beginning Date (RBD)
-The date by which a participant must begin taking required minimum distributions. Generally April 1 following the year the participant reaches age 73 (75 starting 2033).
+The date by which a participant must begin taking required minimum distributions. Generally April 1 following the later of the year the participant reaches RMD age or the year of retirement (more-than-5% owners cannot wait for retirement). RMD age is 73 for people born 1951-1959 and 75 for people born in 1960 or later.
 
 ### Required Minimum Distribution (RMD)
 The minimum amount that must be distributed annually from a retirement plan starting at the required beginning date. Calculated using IRS life expectancy tables.
@@ -445,10 +450,10 @@ A 401(k) plan that satisfies the ADP and ACP tests automatically by making speci
 A summary of the Form 5500 that must be distributed to participants within 9 months after the plan year end (or 2 months after extended filing date).
 
 ### SAS 136
-Statement on Auditing Standards No. 136, which provides comprehensive guidance for auditing employee benefit plan financial statements.
+Statement on Auditing Standards No. 136, codified as AU-C Section 703, which sets the requirements for forming an opinion and reporting on the financial statements of plans subject to ERISA. It replaced the "limited scope" disclaimer with a two-part opinion.
 
 ### SCP (Self-Correction Program)
-An IRS program under EPCRS allowing plans to correct certain operational failures without IRS approval or payment of a fee.
+An IRS program under EPCRS allowing plans to correct many inadvertent failures without IRS approval or payment of a fee. Rev. Proc. 2026-34 expanded it beyond operational failures.
 
 ### SDBA (Self-Directed Brokerage Account)
 A plan feature allowing participants to invest in securities beyond the plan's core investment options through a brokerage window.
@@ -466,7 +471,7 @@ A deficiency in internal control that is less severe than a material weakness bu
 A simplified 401(k) plan for small employers (100 or fewer employees) with reduced testing requirements and mandatory employer contributions.
 
 ### SOC 1 Report
-A report on a service organization's controls relevant to user entities' financial reporting. Plan auditors rely on SOC 1 reports for recordkeepers and custodians.
+A System and Organization Controls report on a service organization's controls relevant to user entities' financial reporting. Plan auditors rely on SOC 1 reports for recordkeepers and custodians.
 
 ### Solo 401(k)
 A 401(k) plan covering only business owners (and spouses) with no common-law employees. Also called an individual 401(k) or one-participant 401(k).
@@ -504,7 +509,7 @@ The entity responsible for holding and investing plan assets. May be directed (f
 ## U
 
 ### Unqualified Opinion
-An audit opinion stating that the financial statements are presented fairly in all material respects. Also called a "clean opinion."
+An audit opinion stating that the financial statements are presented fairly in all material respects. Also called a "clean opinion." Current AICPA standards use the term "unmodified opinion."
 
 ### Unrealized Appreciation/Depreciation
 The change in fair value of investments that have not been sold. Recognized in the financial statements as net appreciation/depreciation in fair value of investments.
@@ -520,7 +525,7 @@ An IRS program under EPCRS allowing plans to correct failures with IRS approval 
 The process by which a participant earns a non-forfeitable right to employer contributions. Common schedules include 3-year cliff and 6-year graded.
 
 ### VFCP (Voluntary Fiduciary Correction Program)
-A DOL program allowing plan fiduciaries to self-correct certain fiduciary violations (such as late contributions) and avoid civil penalties.
+A DOL program allowing plan fiduciaries to correct certain fiduciary violations (such as late contributions) and, after a full application, receive a no-action letter. Since March 17, 2025 it also has a self-correction component for smaller late-deposit errors and certain loan failures, which produces an acknowledgment rather than a no-action letter ([DOL fact sheet](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/vfcp)).
 
 ---
 
@@ -560,6 +565,7 @@ A computation period (usually the plan year) during which an employee completes 
 | IPS | Investment Policy Statement |
 | IRC | Internal Revenue Code |
 | IRS | Internal Revenue Service |
+| LTPT | Long-Term Part-Time |
 | MEP | Multiple Employer Plan |
 | MUS | Monetary Unit Sampling |
 | NAV | Net Asset Value |
@@ -582,7 +588,7 @@ A computation period (usually the plan year) during which an employee completes 
 | SAS | Statement on Auditing Standards |
 | SCP | Self-Correction Program |
 | SDBA | Self-Directed Brokerage Account |
-| SOC | Service Organization Control |
+| SOC | System and Organization Controls |
 | SPD | Summary Plan Description |
 | TDF | Target-Date Fund |
 | TPA | Third-Party Administrator |
@@ -591,18 +597,24 @@ A computation period (usually the plan year) during which an employee completes 
 
 ---
 
-## IRS Limit Reference (2024)
+## IRS Limit Reference (2024-2027)
 
-| Limit | 2024 Amount | IRC Section |
-|-------|-------------|-------------|
-| Elective Deferral Limit | $23,000 | 402(g) |
-| Catch-Up Contribution (50+) | $7,500 | 414(v) |
-| Annual Addition Limit | $69,000 | 415(c) |
-| Compensation Limit | $345,000 | 401(a)(17) |
-| HCE Threshold | $155,000 | 414(q) |
-| Key Employee (Officer) | $220,000 | 416(i) |
-| SIMPLE Deferral Limit | $16,000 | 408(p) |
-| SIMPLE Catch-Up | $3,500 | 414(v) |
+**All limits on one page:** [Limits Quick Reference (2024-2027)](401k-limits-quick-reference.md).
+
+| Limit | 2024 | 2025 | 2026 | 2027 | IRC Section |
+|-------|------|------|------|------|-------------|
+| Elective Deferral Limit | $23,000 | $23,500 | $24,500 | $25,500 | 402(g) |
+| Catch-Up Contribution (50+) | $7,500 | $7,500 | $8,000 | $8,500 | 414(v) |
+| Catch-Up Contribution (60-63) | n/a | $11,250 | $11,250 | $11,750 | 414(v) |
+| Annual Addition Limit | $69,000 | $70,000 | $72,000 | $75,000 | 415(c) |
+| Compensation Limit | $345,000 | $350,000 | $360,000 | $375,000 | 401(a)(17) |
+| HCE Threshold (pay earned in this year; sets status for the next year) | $155,000 | $160,000 | $160,000 | $170,000 | 414(q) |
+| Key Employee (Officer) | $220,000 | $230,000 | $235,000 | $245,000 | 416(i) |
+| Roth Catch-Up FICA Wage Threshold (applied to prior-year wages) | n/a | n/a | $150,000 | $155,000 | 414(v)(7) |
+| SIMPLE Deferral Limit | $16,000 | $16,500 | $17,000 | $17,500 | 408(p) |
+| SIMPLE Catch-Up (50+) | $3,500 | $3,500 | $4,000 | $4,000 | 414(v) |
+
+Sources: [Notice 2026-66 (2027)](https://www.irs.gov/pub/irs-drop/n-26-66.pdf); [Notice 2025-67 (2026)](https://www.irs.gov/pub/irs-drop/n-25-67.pdf); [IRS COLA history](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions).
 
 ---
 
@@ -611,7 +623,8 @@ A computation period (usually the plan year) during which an employee completes 
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Corrected audit-report, EACA, bonding, late-deposit and beneficiary definitions; limits updated through 2027 |
 
 ---
 
-*This glossary is part of the Ultimate 401(k) Understanding Information Database. Terms and limits are current as of 2024 and should be verified against current IRS guidance.*
+*This glossary is part of the Ultimate 401(k) Understanding Information Database. Terms and limits were last reviewed in December 2026 and should be verified against current IRS guidance.*

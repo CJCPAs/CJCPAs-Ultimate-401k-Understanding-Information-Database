@@ -1,8 +1,10 @@
 # Fiduciary Responsibilities in 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Fiduciary responsibility is one of the most important aspects of 401(k) plan management. Fiduciaries are held to the highest standard of care under the law and can be personally liable for breaches of their duties. This comprehensive guide covers all aspects of fiduciary responsibility.
+Fiduciary responsibility is one of the most important aspects of 401(k) plan management. Fiduciaries are held to a very high standard of care and can be personally liable for breaches of their duties. This comprehensive guide covers all aspects of fiduciary responsibility.
 
 ## Table of Contents
 
@@ -28,7 +30,7 @@ Under ERISA Section 3(21), a person is a fiduciary to the extent they:
 1. **Exercise discretionary authority or control** over plan management
 2. **Exercise authority or control** over plan assets
 3. **Have discretionary authority or responsibility** in plan administration
-4. **Provide investment advice for a fee** or other compensation
+4. **Provide investment advice for a fee** or other compensation (DOL applies its 1975 five-part test; the broader 2024 Retirement Security Rule was [vacated in March 2026](https://www.federalregister.gov/documents/2026/03/20/2026-05492/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur))
 
 ### Functional Test
 
@@ -57,7 +59,7 @@ Fiduciary status is determined by function, not title:
 
 **ERISA Section 404(a)(1)(A)**
 
-"A fiduciary shall discharge his duties with respect to a plan solely in the interest of the participants and beneficiaries and for the exclusive purpose of providing benefits to participants and their beneficiaries and defraying reasonable expenses of administering the plan."
+"[A] fiduciary shall discharge his duties with respect to a plan solely in the interest of the participants and beneficiaries and for the exclusive purpose of providing benefits to participants and their beneficiaries and defraying reasonable expenses of administering the plan."
 
 **Requirements:**
 - Act solely in participant interest
@@ -118,7 +120,7 @@ Fiduciary status is determined by function, not title:
 **Requirements:**
 - Follow plan document terms
 - Operate per trust agreement
-- Honor investment policy statement
+- Honor investment policy statement (ERISA does not require one, but if the plan has one, follow it)
 - Exception: Cannot follow if conflicts with ERISA
 
 ---
@@ -132,10 +134,14 @@ Fiduciary status is determined by function, not title:
 - Makes plan design decisions
 - Often named as Plan Administrator
 
+**Not Fiduciary Decisions ("settlor" functions):**
+- Whether to offer a plan, and its design
+- Adopting amendments or terminating the plan
+
 **Fiduciary Decisions:**
-- Plan design choices
-- Amendment decisions
-- Provider selection (settlor function debate)
+- Carrying out those decisions once made
+- Selecting and monitoring service providers
+- Appointing and monitoring the committee, trustee or other fiduciaries
 
 ### Plan Administrator
 
@@ -184,7 +190,7 @@ Fiduciary status is determined by function, not title:
 
 | Type | Responsibilities |
 |------|-----------------|
-| Directed Trustee | Follows instructions; limited liability |
+| Directed Trustee | Follows proper instructions; limited liability, but may not follow directions it knows violate the plan or ERISA |
 | Discretionary Trustee | Investment discretion; full fiduciary |
 
 ### Investment Advisor/Manager
@@ -198,7 +204,7 @@ Fiduciary status is determined by function, not title:
 | Type | Responsibilities |
 |------|-----------------|
 | 3(21) Advisor | Provides advice; shares fiduciary duty |
-| 3(38) Manager | Discretion over investments; assumes fiduciary duty |
+| 3(38) Manager | Discretion over investments; assumes fiduciary duty for those decisions. The plan fiduciary must still prudently select and monitor the manager |
 
 ---
 
@@ -237,7 +243,7 @@ Must demonstrate:
 
 #### Process Requirements
 
-1. **Establish Investment Policy Statement (IPS)**
+1. **Establish Investment Policy Statement (IPS)** (not legally required, but widely considered good practice)
    - Investment objectives
    - Asset allocation guidelines
    - Selection criteria
@@ -259,6 +265,8 @@ Must demonstrate:
    - Criteria used
    - Options considered
    - Reasons for selection/rejection
+
+**New for 2027:** a DOL [final rule](https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25049.pdf) effective February 16, 2027 adds an optional safe harbor for selecting menu investments. It is built on six factors: performance, fees, liquidity, valuation, benchmarking and complexity.
 
 ### Investment Monitoring
 
@@ -283,7 +291,7 @@ Consider placing on watch list if:
 
 ### QDIA Selection
 
-For plans with automatic enrollment:
+For plans that default participants into an investment (including automatic enrollment):
 - Select appropriate QDIA
 - Must be among approved QDIA types
 - Monitor ongoing appropriateness
@@ -307,6 +315,7 @@ Ensure participants receive:
 - Summary Plan Description
 - Summary of Material Modifications
 - Summary Annual Report
+- Quarterly benefit statements
 - Fee disclosures (404a-5)
 - QDIA notices
 - Blackout notices (if applicable)
@@ -323,7 +332,7 @@ Requirements:
 ### Contributions Management
 
 Responsibilities:
-- Timely deposit of contributions
+- Timely deposit of contributions: as soon as they can reasonably be separated from company assets. Plans with fewer than 100 participants have a 7-business-day safe harbor. The 15th business day of the next month is an outer limit, not a target
 - Accurate calculation
 - Proper allocation
 - Compliance with limits
@@ -359,10 +368,9 @@ A fiduciary shall not cause the plan to engage in a transaction with a party in 
 Include:
 - Fiduciaries
 - Counsel to the plan
-- Plan employees
 - Service providers
 - Plan sponsor and affiliates
-- 10% or more shareholders
+- Employees, officers, directors and 10% or more shareholders of the sponsor or a service provider
 - Unions covering plan participants
 
 ### Self-Dealing Prohibitions
@@ -378,7 +386,7 @@ A fiduciary shall not:
 
 | Exemption | Description |
 |-----------|-------------|
-| Loans to participants | If meet IRC Section 72(p) |
+| Loans to participants | If ERISA 408(b)(1) is met (IRC 72(p) is a separate tax test) |
 | Reasonable compensation | For necessary services |
 | Office space/services | At reasonable rates |
 | Investment advice | With proper disclosure |
@@ -399,7 +407,7 @@ Available through DOL application for specific transactions.
 
 | Consequence | Description |
 |-------------|-------------|
-| Excise tax | 15% of amount involved (Section 4975) |
+| Excise tax | 15% of amount involved per year (IRC Section 4975), paid by the disqualified person |
 | Correction | Must undo transaction |
 | Additional tax | 100% if not corrected |
 | Personal liability | Fiduciary may be liable |
@@ -461,7 +469,7 @@ If plan meets 404(c) requirements:
 - Participants must have control
 - Sufficient information provided
 - Adequate investment options
-- Fiduciary not liable for participant choices
+- Fiduciary not liable for participant choices, but still liable for imprudent selection or monitoring of the menu
 
 #### 3. Fiduciary Liability Insurance
 
@@ -469,21 +477,22 @@ Types:
 | Type | Coverage |
 |------|----------|
 | Fidelity Bond | Required; covers theft/dishonesty |
-| Fiduciary Liability | Covers breach of duty; optional |
+| Fiduciary Liability | Covers breach of duty; optional. If bought with plan assets, the insurer must be able to recover from the breaching fiduciary |
 | E&O Insurance | Covers errors; for professionals |
 
 #### 4. Indemnification
 
-- Plan or sponsor may indemnify fiduciaries
-- Cannot eliminate ERISA liability
-- Can shift economic burden
+- The **employer** may indemnify fiduciaries from its own assets
+- The **plan** may not: ERISA Section 410 voids provisions that relieve a fiduciary of liability at the plan's expense
+- Cannot eliminate ERISA liability; only shifts who pays
 
 ### Fidelity Bond Requirements
 
 **ERISA Section 412 requires:**
-- Every fiduciary and every person who handles funds/property
-- Bond of at least 10% of plan assets
-- Minimum $1,000, maximum $500,000 ($1,000,000 for employer securities)
+- A bond for every person who handles plan funds or property (with limited exemptions, such as certain banks and insurers)
+- At least 10% of the funds **that person handled** in the prior year
+- Minimum $1,000 per plan; required maximum $500,000 per plan ($1,000,000 if the plan holds employer securities or is a pooled employer plan)
+- The plan must be a named insured. See [FAB 2008-04](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2008-04)
 
 ---
 
@@ -512,7 +521,7 @@ Types:
 
 | Element | Best Practice |
 |---------|---------------|
-| Frequency | At least quarterly |
+| Frequency | Regular; many committees meet quarterly |
 | Agenda | Prepared in advance |
 | Minutes | Detailed and timely |
 | Attendance | Track and ensure quorum |
@@ -589,4 +598,4 @@ Fiduciaries should:
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

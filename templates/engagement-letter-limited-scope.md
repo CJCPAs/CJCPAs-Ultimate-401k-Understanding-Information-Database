@@ -1,8 +1,10 @@
 # Limited Scope 401(k) Audit Engagement Letter Template
 
+*(ERISA Section 103(a)(3)(C) audit, the current name for what was called a "limited scope" audit)*
+
 ## Professional Standards Reference
 
-This engagement letter template complies with:
+This template is an original draft based on the standards below. It is not AICPA text. Compare it with the current standards and have your firm's counsel or insurer review it before use:
 - AU-C Section 210, *Terms of Engagement*
 - SAS No. 136, *Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA*
 - AICPA Professional Standards
@@ -50,21 +52,37 @@ December 31, [YEAR] and [YEAR-1], and the related statements of changes in
 net assets available for benefits for the years then ended, and the related
 notes to the financial statements.
 
-LIMITED SCOPE AUDIT ELECTION
+ERISA SECTION 103(a)(3)(C) AUDIT ELECTION
 
-In accordance with 29 CFR 2520.103-8 of the Department of Labor's Rules and
+In accordance with ERISA Section 103(a)(3)(C) and 29 CFR 2520.103-8 of the Department of Labor's Rules and
 Regulations for Reporting and Disclosure under the Employee Retirement Income
 Security Act of 1974 (ERISA), you have elected to have the audit not extend
-to investment information certified by [CUSTODIAN/TRUSTEE NAME], which is
-regulated and supervised and subject to periodic examination by a federal
-or state agency.
+to investment information certified by [CUSTODIAN/TRUSTEE NAME], a bank or
+similar institution or insurance carrier that is regulated and supervised
+and subject to periodic examination by a federal or state agency.
+
+You acknowledge that you are responsible for determining that:
+- An ERISA Section 103(a)(3)(C) audit is permissible in the circumstances
+- The investment information is prepared and certified by a qualified
+  institution as described in 29 CFR 2520.103-8
+- The certification meets the requirements of 29 CFR 2520.103-5
+- The certified investment information is appropriately measured,
+  presented, and disclosed in accordance with GAAP
 
 This election means that we will not perform auditing procedures with respect
 to the investment information prepared and certified by the qualified
 institution, except for:
-- Comparing the certified investment information with the related financial
-  statements and supplemental schedules
-- Reading the certified investment information for completeness
+- Evaluating your assessment that the institution is qualified and
+  obtaining and reading the certification
+- Comparing the certified investment information with the related
+  information in the financial statements and supplemental schedules
+- Reading the disclosures about the certified investment information to
+  assess whether they follow the presentation and disclosure requirements
+  of GAAP
+
+Contributions, benefit payments, participant data, participant loans,
+investments that are not certified, and all other areas remain within the
+scope of our audit.
 
 AUDITOR'S RESPONSIBILITIES
 --------------------------
@@ -73,7 +91,8 @@ We will conduct our audit in accordance with auditing standards generally
 accepted in the United States of America (GAAS). Those standards require
 that we plan and perform the audit to obtain reasonable assurance about
 whether the financial statements are free from material misstatement, whether
-due to fraud or error.
+due to fraud or error, except that our audit does not extend to the certified
+investment information as described above.
 
 An audit involves performing procedures to obtain audit evidence about the
 amounts and disclosures in the financial statements. The procedures selected
@@ -91,19 +110,25 @@ planned and performed in accordance with GAAS.
 
 FORM OF REPORT
 
-Because of the significance of the matters described above relating to the
-limited scope election, we will not obtain sufficient appropriate audit
-evidence to provide a basis for an audit opinion on the financial statements
-as a whole. Accordingly, we will not express an opinion on these financial
-statements.
+We expect to issue a report on an ERISA Section 103(a)(3)(C) audit. The
+election is not a scope limitation, and the report does not disclaim an
+opinion because of it. We expect the report to include:
+- A section describing the scope and nature of the ERISA Section
+  103(a)(3)(C) audit
+- A two-part opinion on whether:
+  (1) the amounts and disclosures in the financial statements, other than
+      those that agree to or are derived from the certified investment
+      information, are presented fairly, in all material respects, in
+      accordance with GAAP; and
+  (2) the investment information in the financial statements that was
+      certified by a qualified institution agrees to, or is derived from,
+      in all material respects, the certified information
+- Our report on the supplemental schedules required by ERISA
 
-We will issue a report containing a disclaimer of opinion that will include:
-- A section describing the scope and nature of the ERISA-permitted limited
-  scope audit
-- A section disclaiming an opinion on the financial statements due to the
-  limitation resulting from the limited scope election
-- An opinion on the form and content of the supplemental schedules in
-  relation to the financial statements as a whole
+Circumstances may arise in which our report differs from its expected form
+and content. If we cannot obtain sufficient appropriate evidence about
+matters outside the certified information, we may modify our opinion,
+disclaim an opinion, or withdraw.
 
 MANAGEMENT'S RESPONSIBILITIES
 -----------------------------
@@ -142,9 +167,12 @@ undertaking the audit in accordance with GAAS:
 
 7. For compliance with applicable laws and regulations, including ERISA
 
-8. For ensuring that certified investment information is prepared and
-   certified by a qualified institution that meets the requirements of
-   29 CFR 2520.103-8
+8. For the ERISA Section 103(a)(3)(C) election and the determinations
+   listed above
+
+9. For providing us, before the date of our report, with a draft of
+   Form 5500 that is substantially complete, including the schedules
+   that relate to the financial statements
 
 As part of our audit process, we will request from management and, when
 appropriate, those charged with governance, written confirmation concerning
@@ -154,29 +182,31 @@ letter to be signed at the conclusion of the audit.
 SUPPLEMENTAL SCHEDULES
 
 We will also subject the following supplemental schedules to the auditing
-procedures applied in our limited scope audit of the financial statements:
+procedures applied in our audit of the financial statements, other than the
+certified investment information they contain:
 - Schedule H, Line 4i - Schedule of Assets (Held at End of Year)
 - Schedule H, Line 4a - Schedule of Delinquent Participant Contributions
   (if applicable)
 - Schedule G - Financial Transaction Schedules (if applicable)
 
-We will issue an opinion on whether the supplemental schedules are fairly
-stated, in all material respects, in relation to the financial statements
-as a whole.
+We will report on whether the form and content of the schedules, other than
+the certified information, conform with the Department of Labor's Rules and
+Regulations, and whether the certified information in them agrees to, or is
+derived from, the certification.
 
 FORM 5500 REVIEW
 
-As a service to you, we will review the Form 5500 series return/report for
-consistency with the audited financial statements; however, the preparation
-and filing of Form 5500 is your responsibility.
+Before we date our report, we will obtain and read the draft Form 5500 to
+identify any material inconsistencies with the audited financial statements.
+The preparation and filing of Form 5500 is your responsibility.
 
 COMMUNICATION WITH THOSE CHARGED WITH GOVERNANCE
 
 We are responsible for communicating significant matters related to the
 audit that are, in our professional judgment, relevant to the responsibilities
 of those charged with governance in overseeing the financial reporting
-process. We will communicate such matters as required by professional
-standards.
+process. We will communicate such matters, including reportable findings
+about the Plan's operations, as required by professional standards.
 
 ENGAGEMENT ADMINISTRATION, FEES, AND OTHER
 ------------------------------------------
@@ -267,8 +297,12 @@ Add after the scope section:
 PRIOR YEAR COMPARATIVE STATEMENTS
 
 The financial statements for the year ended December 31, [PRIOR YEAR],
-were audited by us, and our report thereon, dated [DATE], included a
-disclaimer of opinion due to the limited scope election.
+were audited by us under ERISA Section 103(a)(3)(C), and our report thereon,
+dated [DATE], included the two-part opinion described in this letter.
+
+[Only if the prior report covered a period ending before December 15, 2021
+and SAS No. 136 was not adopted early: describe the disclaimer of opinion in
+that report.]
 ```
 
 ### For First-Year Audit (No Predecessor)
@@ -291,7 +325,7 @@ regarding the opening balances. If we are unable to obtain sufficient
 appropriate audit evidence, our report will be modified accordingly.
 ```
 
-### For Plans with Material Weakness Identified
+### For Internal Control Communications (All Engagements)
 
 Add to the auditor's responsibilities section:
 
@@ -323,8 +357,12 @@ regulatory requirements. You are responsible for the preparation and fair
 presentation of the financial statements in accordance with accounting
 principles generally accepted in the United States of America, and you
 are responsible for evaluating the adequacy and results of the services
-performed and accepting responsibility for such services.
+performed and accepting responsibility for such services. You agree to
+designate an individual with suitable skill, knowledge, or experience to
+oversee them: [NAME AND TITLE].
 ```
+
+**Independence check:** evaluate these services under both the AICPA rules and the DOL's guidance on accountant independence for plan audits. A firm that maintains the plan's financial records is not independent under the DOL guidance.
 
 ---
 
@@ -335,6 +373,8 @@ performed and accepting responsibility for such services.
 | Plan name correct throughout | ☐ |
 | Plan sponsor name correct | ☐ |
 | Custodian/trustee name correct | ☐ |
+| Management's 103(a)(3)(C) acknowledgments included | ☐ |
+| Expected form of report is the two-part opinion, not a disclaimer | ☐ |
 | Plan year(s) correct | ☐ |
 | Partner name and title correct | ☐ |
 | Firm name correct | ☐ |
@@ -354,4 +394,8 @@ performed and accepting responsibility for such services.
 
 ---
 
-*Template Version: 2024*
+*Template Version: December 2026*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#important-disclaimer). Remove this line from your own copy.*

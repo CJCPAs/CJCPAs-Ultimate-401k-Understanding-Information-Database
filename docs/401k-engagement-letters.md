@@ -1,6 +1,8 @@
 # 401(k) Plan Audit Engagement Letter Templates
 
-This document provides comprehensive engagement letter templates for 401(k) plan audits, including limited scope audits, full scope audits, and initial audit engagements. These templates comply with AU-C Section 210 and SAS 136 requirements.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
+This document provides engagement letter templates for 401(k) plan audits, including ERISA Section 103(a)(3)(C) audits (formerly "limited scope"), full scope audits, and initial audit engagements. They are drafted with AU-C Section 210 and AU-C Section 703 (SAS 136) in mind, in our own words. They are not AICPA text. Compare them with the current standards and your firm's own forms before use.
 
 ---
 
@@ -26,22 +28,25 @@ The engagement letter establishes the terms of the audit engagement and serves a
 
 | Element | Requirement |
 |---------|-------------|
-| Objective and scope | Clear description of audit type (limited/full scope) |
+| Objective and scope | Clear description of audit type (ERISA Section 103(a)(3)(C) or full scope) |
 | Auditor responsibilities | Per GAAS and DOL requirements |
-| Management responsibilities | Including representation letter |
+| Management responsibilities | Including access to information and representation letter |
+| Inherent limitations | Some material misstatements may go undetected even in a properly performed audit |
 | Financial reporting framework | GAAP |
-| Expected form and content of reports | Including limitations |
+| Expected form and content of reports | Including that the form may change if circumstances require |
 | Fee arrangements | Clear fee structure |
 | Other terms | Timing, deliverables, etc. |
 
 ### SAS 136 Specific Requirements
 
-For employee benefit plan audits, the engagement letter must address:
-- Management's responsibilities for the Form 5500
-- Plan document compliance
-- Fidelity bond maintenance
-- Prohibited transaction identification
-- Participant data accuracy
+For ERISA plan audits, AU-C Section 703 adds responsibilities that management must acknowledge, normally in the engagement letter:
+- Maintaining a current plan instrument, including all amendments
+- Administering the plan and determining that transactions follow the plan's provisions
+- Maintaining participant records sufficient to determine benefits due
+- Giving the auditor a substantially complete draft Form 5500 before the report is dated
+- When electing an ERISA Section 103(a)(3)(C) audit: determining that the election is permissible, that the certifier is a qualified institution, that the certification meets 29 CFR 2520.103-5, and that the certified information is appropriately measured, presented and disclosed
+
+Fidelity bond, prohibited transaction and participant data language is good practice in an ERISA engagement letter, but is not listed among those AU-C 703 acknowledgments.
 
 ---
 
@@ -71,16 +76,20 @@ This letter confirms our understanding of the terms and objectives of our engage
 
 #### Scope of Engagement
 
-You have requested that we audit the financial statements of the **[Plan Name]** (the "Plan"), which comprise the statement of net assets available for benefits as of [December 31, 20XX], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements.
+You have requested that we audit the financial statements of the **[Plan Name]** (the "Plan"), which comprise the statements of net assets available for benefits as of [December 31, 20XX and 20XX-1], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements.
 
-#### Type of Audit: Limited Scope
+#### Type of Audit: ERISA Section 103(a)(3)(C) Audit (formerly "Limited Scope")
 
-As permitted by 29 CFR 2520.103-8 of the Department of Labor's Rules and Regulations for Reporting and Disclosure under the Employee Retirement Income Security Act of 1974 (ERISA), the plan administrator has instructed us not to perform any auditing procedures with respect to the information prepared and certified by [Custodian/Trustee Name], the trustee of the Plan, except for comparing the certified information with the related information included in the financial statements and supplemental schedules.
+You have elected to have us perform an audit under Section 103(a)(3)(C) of the Employee Retirement Income Security Act of 1974 (ERISA), as permitted by 29 CFR 2520.103-8. Under that election, our audit need not extend to investment information that [Custodian/Trustee Name], a bank or similar institution or insurance carrier that is regulated, supervised and subject to periodic examination by a state or federal agency, has prepared and certified as complete and accurate under 29 CFR 2520.103-5.
 
-Because of the significance of the information that we will not audit, we will not express an opinion on the financial statements and supplemental schedules taken as a whole. Instead, our report will state that:
+For the certified investment information, we will evaluate your assessment that the institution and certification qualify, obtain and read the certification, compare the certified information with the related information in the financial statements and supplemental schedules, and read the related disclosures. We will audit everything else.
 
-1. The financial statements and supplemental schedules have been subjected to audit procedures applied in an audit of ERISA plan financial statements, and
-2. The form and content of the certified information are presented in compliance with the Department of Labor's Rules and Regulations for Reporting and Disclosure under ERISA.
+If no matters arise that require modification, we expect our report to give an opinion in two parts:
+
+1. The amounts and disclosures in the financial statements, other than those that agree to or are derived from the certified investment information, are presented fairly, in all material respects, in accordance with GAAP, and
+2. The certified investment information in the financial statements agrees to, or is derived from, in all material respects, the information prepared and certified by the institution.
+
+Our report will not give an opinion on whether the certified investment information itself is fairly presented. This type of audit is not a scope limitation, and we do not expect to disclaim an opinion because of the election. Our report will also address the ERISA-required supplemental schedules on the same basis. The form and content of our report may differ if circumstances require.
 
 We will issue a report prepared in accordance with AICPA Statement on Auditing Standards (SAS) No. 136, *Forming an Opinion and Reporting on Financial Statements of Employee Benefit Plans Subject to ERISA*, as amended.
 
@@ -115,10 +124,10 @@ Our audit will be conducted on the basis that you (management and, when appropri
 - The design, implementation, and maintenance of internal control relevant to the preparation and fair presentation of financial statements that are free from material misstatement, whether due to fraud or error
 
 **Plan Administration Responsibilities:**
-- Maintaining and providing access to all plan documents, amendments, and summary plan descriptions
+- Maintaining a current plan instrument, including all plan amendments, and providing access to it and to summary plan descriptions
 - Administering the Plan and determining that the Plan's transactions are in compliance with the plan's provisions
 - Maintaining sufficient participant records to determine benefits due or which may become due to participants
-- Providing us with a substantially complete Form 5500 prior to completion of our audit procedures
+- Providing us with a substantially complete draft Form 5500, including schedules, before the date of our report
 
 **ERISA Compliance Responsibilities:**
 - Maintaining a fidelity bond as required by ERISA Section 412
@@ -142,10 +151,11 @@ At the conclusion of the audit, you will be required to provide us with a writte
 
 **Certification Responsibilities:**
 You are responsible for:
-- Determining that the certifying institution meets the requirements of 29 CFR 2520.103-8 to act as trustee or custodian
+- Determining that an ERISA Section 103(a)(3)(C) audit is permissible in the circumstances
+- Determining that the certifying institution is a qualified institution under 29 CFR 2520.103-8
 - Obtaining and providing us with the certification from the trustee/custodian
-- Evaluating whether the certification is complete and in proper form
-- Comparing certified amounts to related information in the financial statements
+- Determining that the certification meets 29 CFR 2520.103-5, including that it certifies the information as both complete and accurate
+- Determining that the certified investment information is appropriately measured, presented, and disclosed in accordance with GAAP
 
 #### Audit Timing and Procedures
 
@@ -176,7 +186,7 @@ We will provide you with a detailed list of items needed for the audit. Timely p
 
 #### Supplemental Schedules
 
-As part of our engagement, we will also audit certain supplemental schedules required by ERISA. These include:
+As part of our engagement, we will also report on supplemental schedules required by ERISA in relation to the financial statements. These include, as applicable:
 
 - Schedule H, Line 4i – Schedule of Assets (Held at End of Year)
 - Schedule H, Line 4a – Schedule of Delinquent Participant Contributions (if applicable)
@@ -199,11 +209,11 @@ Payment terms: [50% upon engagement, 50% upon delivery of draft report / invoice
 
 **Record Retention**: You are responsible for retaining all records supporting the financial statements for at least six years.
 
-**Peer Review**: In accordance with professional standards, our firm is subject to periodic peer review. As part of the review process, our policies and procedures, including engagement files, may be reviewed by another CPA firm. We will not provide access to any engagement files without your prior written consent.
+**Peer Review**: In accordance with professional standards, our firm is subject to periodic peer review. As part of the review process, our policies and procedures, including engagement files, may be reviewed by another CPA firm that is bound by professional confidentiality rules. The Department of Labor may also have the right to review our audit documentation for ERISA plans. Except for these reviews, and as required by law or professional standards, we will not give third parties access to engagement files without your consent.
 
 **Alternative Dispute Resolution**: [Optional clause regarding mediation/arbitration]
 
-**Limitation of Liability**: [Optional clause, subject to state regulations]
+**Limitation of Liability**: [Optional clause. Obtain legal and ethics review first: state rules differ, and some indemnification or liability-limiting terms can impair independence]
 
 #### Agreement
 
@@ -262,11 +272,11 @@ This letter confirms our understanding of the terms and objectives of our engage
 
 #### Scope of Engagement
 
-You have requested that we audit the financial statements of the **[Plan Name]** (the "Plan"), which comprise the statement of net assets available for benefits as of [December 31, 20XX], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements.
+You have requested that we audit the financial statements of the **[Plan Name]** (the "Plan"), which comprise the statements of net assets available for benefits as of [December 31, 20XX and 20XX-1], and the related statement of changes in net assets available for benefits for the year then ended, and the related notes to the financial statements.
 
 #### Type of Audit: Full Scope
 
-This is a full scope audit. Unlike a limited scope audit, we will perform auditing procedures on all information in the financial statements, including investment information held by the trustee or custodian. We will express an opinion on the financial statements and supplemental schedules taken as a whole.
+This is a full scope audit. Unlike an ERISA Section 103(a)(3)(C) audit, we will perform auditing procedures on all information in the financial statements, including investment information held by the trustee or custodian. We expect to express an opinion on the financial statements as a whole, and on whether the supplemental schedules are fairly stated in relation to them.
 
 #### Auditor's Responsibilities
 
@@ -309,10 +319,10 @@ Our audit will be conducted on the basis that you (management and, when appropri
 - Identifying the framework used for measuring fair value of investments
 
 **Plan Administration Responsibilities:**
-- Maintaining and providing access to all plan documents, amendments, and summary plan descriptions
+- Maintaining a current plan instrument, including all plan amendments, and providing access to it and to summary plan descriptions
 - Administering the Plan and determining that the Plan's transactions are in compliance with the plan's provisions
 - Maintaining sufficient participant records to determine benefits due or which may become due to participants
-- Providing us with a substantially complete Form 5500 prior to completion of our audit procedures
+- Providing us with a substantially complete draft Form 5500, including schedules, before the date of our report
 
 **Investment-Related Responsibilities (Full Scope Specific):**
 - Evaluating and selecting appropriate fair value measurement methods
@@ -331,11 +341,11 @@ At the conclusion of the audit, you will be required to provide us with a writte
 
 #### Report
 
-We will issue a report prepared in accordance with AICPA Statement on Auditing Standards (SAS) No. 136, as amended. Assuming no matters arise that would require modification of our opinion, our report will express an unmodified opinion on the financial statements and supplemental schedules.
+We will issue a report prepared in accordance with AICPA Statement on Auditing Standards (SAS) No. 136, as amended. Assuming no matters arise that would require modification of our opinion, we expect our report to express an unmodified opinion. We cannot guarantee that outcome; the form and content of our report may differ if circumstances require.
 
 #### Fees
 
-Our estimated fee for the full scope audit is $[XXXX], based on our current understanding of the Plan's operations and the anticipated scope of work. This fee is [XX%] higher than a comparable limited scope audit due to the additional investment testing procedures required.
+Our estimated fee for the full scope audit is $[XXXX], based on our current understanding of the Plan's operations and the anticipated scope of work. This fee is [XX%] higher than a comparable ERISA Section 103(a)(3)(C) audit due to the additional investment testing procedures required.
 
 If we encounter circumstances that require us to perform procedures beyond the anticipated scope, we will discuss this with you before proceeding and provide a revised fee estimate.
 
@@ -396,7 +406,7 @@ This is the initial audit of the Plan. [Select applicable scenario:]
 
 **[ ] New Plan**: The Plan was established effective [Date] and this is the first year the Plan is required to have an audit.
 
-**[ ] First Audit After Growth**: The Plan exceeded 100 eligible participants at the beginning of the [20XX] plan year, triggering the audit requirement.
+**[ ] First Audit After Growth**: The number of participants with account balances at the beginning of the [20XX] plan year exceeded the level at which the Plan could continue to file as a small plan (more than 120 for a plan that filed as small the year before), triggering the audit requirement.
 
 **[ ] Change of Auditors**: We are succeeding [Predecessor Firm Name] as auditors of the Plan.
 
@@ -420,7 +430,7 @@ Initial audits require additional procedures beyond those performed in a recurri
 **Communication with Predecessor Auditor (if applicable):**
 In accordance with AU-C Section 210 and AU-C Section 510, we will communicate with your predecessor auditor, [Predecessor Firm Name], regarding:
 - Information that might bear on the integrity of management
-- Disagreements with management about accounting or auditing matters
+- Significant disagreements with management about accounting or auditing matters
 - Communications to management and those charged with governance regarding fraud and noncompliance
 - Communications to management and those charged with governance regarding internal control
 - The predecessor's understanding of the reason for the change in auditors
@@ -431,7 +441,7 @@ We will request access to the predecessor auditor's working papers related to th
 
 #### Scope of Engagement
 
-[Include full Limited Scope or Full Scope language from templates above, as applicable]
+[Include full ERISA Section 103(a)(3)(C) or Full Scope language from templates above, as applicable]
 
 #### Additional First-Year Procedures
 
@@ -499,29 +509,32 @@ Use this checklist to ensure all required elements are included in your engageme
 
 | Element | Included? | Reference |
 |---------|-----------|-----------|
-| Objective of the audit | [ ] | AU-C 210.10a |
-| Management's responsibility for financial statements | [ ] | AU-C 210.10b(i) |
-| Management's responsibility for internal control | [ ] | AU-C 210.10b(ii) |
-| Auditor's responsibility to conduct audit per GAAS | [ ] | AU-C 210.10c |
-| Auditor's responsibility to express opinion | [ ] | AU-C 210.10c |
-| Identification of financial reporting framework | [ ] | AU-C 210.10d |
-| Expected form and content of reports | [ ] | AU-C 210.10e |
-| Statement about inherent limitations of audit | [ ] | AU-C 210.10f |
-| Management's agreement to provide access to information | [ ] | AU-C 210.10g |
-| Management's agreement to provide written representations | [ ] | AU-C 210.10g |
+| Objective and scope of the audit | [ ] | AU-C 210 |
+| Auditor's responsibility to conduct audit per GAAS | [ ] | AU-C 210 |
+| Auditor's responsibility to express opinion | [ ] | AU-C 210 |
+| Management's responsibility for financial statements | [ ] | AU-C 210 |
+| Management's responsibility for internal control | [ ] | AU-C 210 |
+| Management's agreement to provide access to information | [ ] | AU-C 210 |
+| Management's agreement to provide written representations | [ ] | AU-C 210, AU-C 580 |
+| Statement about inherent limitations of audit | [ ] | AU-C 210 |
+| Identification of financial reporting framework | [ ] | AU-C 210 |
+| Expected form and content of reports | [ ] | AU-C 210 |
+
+*Look up the exact paragraphs in the current AICPA Professional Standards.*
 
 #### SAS 136 Additional Requirements
 
 | Element | Included? | Reference |
 |---------|-----------|-----------|
-| Description of audit type (limited/full scope) | [ ] | SAS 136 |
-| For limited scope: scope limitation explanation | [ ] | SAS 136.A50 |
-| Management responsibility for Form 5500 | [ ] | SAS 136.A51 |
-| Management responsibility for plan administration | [ ] | SAS 136.A51 |
-| Management responsibility for determining plan compliance | [ ] | SAS 136.A51 |
-| Management responsibility for participant records | [ ] | SAS 136.A51 |
-| Fidelity bond responsibility | [ ] | SAS 136.A51 |
-| For limited scope: certification responsibilities | [ ] | SAS 136.A52 |
+| Description of audit type (103(a)(3)(C) or full scope) | [ ] | AU-C 703 |
+| Management responsibility for current plan instrument and amendments | [ ] | AU-C 703 |
+| Management responsibility for plan administration and compliance with plan provisions | [ ] | AU-C 703 |
+| Management responsibility for participant records | [ ] | AU-C 703 |
+| Substantially complete draft Form 5500 before report date | [ ] | AU-C 703 |
+| For 103(a)(3)(C): election is permissible | [ ] | AU-C 703 |
+| For 103(a)(3)(C): qualified institution and certification responsibilities | [ ] | AU-C 703; 29 CFR 2520.103-5, 2520.103-8 |
+| For 103(a)(3)(C): certified information properly measured, presented, disclosed | [ ] | AU-C 703 |
+| Fidelity bond responsibility (good practice) | [ ] | ERISA 412 |
 
 #### Best Practice Elements
 
@@ -551,7 +564,7 @@ Use this checklist to ensure all required elements are included in your engageme
 
 | Service | Fee |
 |---------|-----|
-| Limited Scope Audit - Base Fee | $________ |
+| ERISA Section 103(a)(3)(C) Audit - Base Fee | $________ |
 | Full Scope Audit - Base Fee | $________ |
 | Initial Audit Premium | $________ |
 
@@ -610,7 +623,7 @@ The base fee assumes:
 - Senior: $______/hr
 - Staff: $______/hr
 
-**Scope Changes:** If circumstances require us to convert from a limited scope to a full scope audit, we will discuss revised fees before proceeding.
+**Scope Changes:** If circumstances require us to convert from an ERISA Section 103(a)(3)(C) audit to a full scope audit, we will discuss revised fees before proceeding.
 
 ---
 
@@ -622,12 +635,14 @@ Before accepting a new 401(k) audit engagement, complete this checklist:
 
 #### Independence Assessment
 
+Both AICPA and DOL independence rules apply. DOL's rule is [29 CFR 2509.2022-01](https://www.law.cornell.edu/cfr/text/29/2509.2022-01); among other things, an accountant who maintains the plan's financial records is not independent.
+
 | Item | Yes | No | N/A |
 |------|-----|-----|-----|
 | Firm has no financial interest in plan or sponsor | [ ] | [ ] | [ ] |
 | No partner/staff has financial interest in plan | [ ] | [ ] | [ ] |
 | No close relatives employed by sponsor | [ ] | [ ] | [ ] |
-| No bookkeeping services provided | [ ] | [ ] | [ ] |
+| Firm does not maintain financial records for the plan | [ ] | [ ] | [ ] |
 | No legal services provided | [ ] | [ ] | [ ] |
 | No investment advisory services provided | [ ] | [ ] | [ ] |
 | Independence documentation completed | [ ] | [ ] | [ ] |
@@ -639,7 +654,7 @@ Before accepting a new 401(k) audit engagement, complete this checklist:
 | Firm has employee benefit plan audit experience | [ ] | [ ] | [ ] |
 | Assigned staff have appropriate training | [ ] | [ ] | [ ] |
 | Firm has access to ERISA expertise | [ ] | [ ] | [ ] |
-| Firm has current AICPA EBP Audit Guide | [ ] | [ ] | [ ] |
+| Firm has current AICPA EBP Audit Guide (2026 edition or later) | [ ] | [ ] | [ ] |
 | CPE requirements met | [ ] | [ ] | [ ] |
 
 #### Risk Assessment
@@ -685,6 +700,7 @@ Before accepting a new 401(k) audit engagement, complete this checklist:
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Report language changed to the two-part ERISA Section 103(a)(3)(C) opinion (no disclaimer); management responsibilities and checklist aligned to AU-C 703 |
 
 ---
 

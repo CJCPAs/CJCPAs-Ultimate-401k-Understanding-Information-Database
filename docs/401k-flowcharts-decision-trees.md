@@ -1,6 +1,10 @@
 # 401(k) Audit Flowcharts & Decision Trees
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 Visual guides and decision trees for navigating complex 401(k) audit decisions. These flowcharts cover audit scope determination, testing procedures, compliance issues, and reporting decisions.
+
+"Limited scope audit" is the older name for what AU-C Section 703 (SAS 136) calls an **ERISA Section 103(a)(3)(C) audit**. This page uses both names.
 
 ---
 
@@ -30,8 +34,8 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 
 ```
                            ┌─────────────────────────┐
-                           │  Count eligible         │
-                           │  participants at BOY    │
+                           │ Count participants with │
+                           │ account balances at BOY │
                            └───────────┬─────────────┘
                                        │
                     ┌──────────────────┼──────────────────┐
@@ -45,19 +49,23 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                   ▼                    ▼                  ▼
           ┌──────────────┐    ┌────────────────┐   ┌─────────────┐
           │ NO AUDIT     │    │ Apply 80-120   │   │ AUDIT       │
-          │ REQUIRED     │    │ Rule (below)   │   │ REQUIRED    │
-          │ (Small Plan) │    │                │   │             │
+          │ if waiver    │    │ Rule (below)   │   │ REQUIRED    │
+          │ terms met*   │    │                │   │             │
           └──────────────┘    └────────────────┘   └─────────────┘
 ```
 
-### The 100/120 Rule (Commonly Miscalled "80-120 Rule")
+BOY = beginning of plan year. For a plan's first year, count at the **end** of the year.
 
-**The number "80" is irrelevant.** Only two thresholds matter: **100** and **120**.
+*Under 100 is not automatically audit-free. A small plan must also meet the waiver conditions in [29 CFR 2520.104-46](https://www.law.cornell.edu/cfr/text/29/2520.104-46): generally at least 95% of assets in qualifying investments, or a fidelity bond covering the non-qualifying assets, plus extra summary annual report disclosures.
+
+### Audit Requirement Decision Tree
+
+This is the **80-120 rule**, [29 CFR 2520.103-1(d)](https://www.law.cornell.edu/cfr/text/29/2520.103-1): a plan with 80 to 120 participants at the start of the year may file in the same category (large or small) as the year before. In practice the numbers that usually change the answer are **100** and **120**.
 
 ```
                       ┌──────────────────────────┐
-                      │ Was an audit required    │
-                      │ in the PRIOR year?       │
+                      │ Did the plan file as a   │
+                      │ LARGE plan last year?    │
                       └────────────┬─────────────┘
                                    │
                ┌───────────────────┴───────────────────┐
@@ -91,7 +99,8 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 ```
 
 **Key thresholds:**
-- **100** = Point where large plans can drop to small (under 100 = can elect small)
+- **100** = Point where large plans can drop to small (under 100 = small by count)
+- **80-99** = A plan that filed as large last year is small by count but may elect to keep filing as large. If it does, it cannot use the small-plan audit waiver
 - **121** = Point where small plans must become large (over 120 = audit required)
 
 **Key Points (Updated 2023):**
@@ -100,7 +109,7 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 - For first-year plans, count at **end** of plan year
 - Include terminated participants with balances
 - Exclude eligible employees who have not enrolled ($0 balance)
-- The number "80" triggers nothing—ignore it
+- "No audit" always assumes the 29 CFR 2520.104-46 waiver conditions are met
 
 ---
 
@@ -110,9 +119,9 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 
 ```
                     ┌────────────────────────────────┐
-                    │ Does the Plan hold all assets  │
-                    │ with a qualifying institution? │
-                    │ (Bank, Trust Co, Insurance Co) │
+                    │ Are plan investments (all or   │
+                    │ some) held at a qualifying     │
+                    │ bank, trust or insurance co.?  │
                     └───────────────┬────────────────┘
                                     │
                     ┌───────────────┴───────────────┐
@@ -151,11 +160,16 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
   │             │
   ▼             ▼
 ┌──────────┐  ┌──────────────┐
-│ LIMITED  │  │ FULL SCOPE   │
-│ SCOPE    │  │ AUDIT        │
+│103(a)(3) │  │ FULL SCOPE   │
+│(C) AUDIT │  │ AUDIT        │
 │ ALLOWED  │  │ REQUIRED     │
 └──────────┘  └──────────────┘
 ```
+
+**Notes:**
+- Plan management, not the auditor, makes the election and must first determine that it is permissible. The auditor evaluates that determination
+- If only some investments are certified, the election can still cover those. Audit the non-certified investments in full
+- The election covers investment information only. Contributions, distributions, participant data and loans are always audited
 
 ---
 
@@ -176,7 +190,7 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
               ▼                                     ▼
       ┌───────────────┐                     ┌───────────────┐
       │ Is certifying │                     │ Is it a:      │
-      │ entity one of:│                     │ - Credit Union│
+      │ entity one of:│                     │ - Recordkeeper│
       │ - Bank        │  ───► NO ──────────►│ - Broker/Dlr  │
       │ - Trust Co    │                     │ - Mutual Fund │
       │ - Ins Carrier │                     └───────┬───────┘
@@ -206,7 +220,9 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 │ □ Investment income     │
 │ □ Realized gains/losses │
 │ □ Unrealized gains/loss │
-│ □ All transactions      │
+│ □ Transactions          │
+│ □ States that it is     │
+│   COMPLETE and ACCURATE │
 └───────────┬─────────────┘
             │
     ┌───────┴───────┐
@@ -246,7 +262,7 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
     ▼
 ┌──────────────────────────┐
 │  ✓ VALID CERTIFICATION   │
-│    Limited Scope Allowed │
+│  103(a)(3)(C) Allowed    │
 └──────────────────────────┘
 ```
 
@@ -341,14 +357,14 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
     │                       │
     ▼                       ▼
 ┌───────────────┐    ┌───────────────┐
-│ ≤ 7 business  │    │ > 7 business  │
-│ days          │    │ days          │
-│ (Safe Harbor) │    │               │
+│ Plan < 100    │    │ All other     │
+│ AND ≤ 7       │    │ deposits      │
+│ business days │    │               │
 └───────┬───────┘    └───────┬───────┘
         │                    │
         ▼                    ▼
 ┌───────────────┐    ┌───────────────┐
-│ TIMELY        │    │ EVALUATE      │
+│ SAFE HARBOR   │    │ EVALUATE      │
 │ (Document)    │    │ (See Late     │
 └───────────────┘    │ Contribution  │
                      │ Decision Tree)│
@@ -487,9 +503,9 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
     ┌─────────────────────┐        ┌─────────────────────┐
     │ EXEMPT FROM:        │        │ ALL TESTS REQUIRED: │
     │ □ ADP Test          │        │ □ ADP Test          │
-    │ □ ACP Test          │        │ □ ACP Test          │
-    │ □ Top-Heavy (if     │        │ □ Top-Heavy Test    │
-    │   3% non-elective)  │        │ □ Coverage (410b)   │
+    │ □ ACP Test (match)  │        │ □ ACP Test          │
+    │ □ Top-Heavy (only if│        │ □ Top-Heavy Test    │
+    │   no other $ go in) │        │ □ Coverage (410b)   │
     │                     │        │ □ 415 Limits        │
     │ STILL REQUIRED:     │        │ □ 401(a)(17) Limit  │
     │ □ Coverage (410b)   │        │                     │
@@ -522,6 +538,8 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
            │ employees (3% of comp)  │
            └─────────────────────────┘
 ```
+
+A safe harbor plan escapes top-heavy testing only if its sole contributions are elective deferrals and safe harbor contributions ([IRS](https://www.irs.gov/retirement-plans/is-my-401k-top-heavy)). Employee after-tax contributions are always ACP tested.
 
 ---
 
@@ -576,18 +594,18 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 │                         │                     │                         │
 │   Tax consequences:     │                     │   Employer deduction:   │
 │   - Taxable to HCE      │                     │   - Deductible when     │
-│   - 10% excise tax      │                     │     contributed         │
-│     if late             │                     │                         │
+│   - 10% excise tax on   │                     │     contributed         │
+│     EMPLOYER if later   │                     │                         │
 └─────────────────────────┘                     └─────────────────────────┘
                                              │
                                              ▼
                     ┌─────────────────────────────────────────────┐
                     │     WHAT IF DEADLINE IS MISSED?             │
                     │                                             │
-                    │  ► File under VCP (Voluntary Correction     │
-                    │    Program) with IRS                        │
-                    │  ► Pay applicable user fee                  │
-                    │  ► Complete correction per IRS guidance     │
+                    │  ► After 12 months: correct under EPCRS     │
+                    │    (Rev. Proc. 2026-34)                     │
+                    │  ► Self-correct (SCP) if eligible, or file  │
+                    │    under VCP and pay the user fee           │
                     └─────────────────────────────────────────────┘
 ```
 
@@ -625,48 +643,47 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                               │ misstatement?                      │
                               └─────────────────┬──────────────────┘
                                                 │
-                    ┌───────────────────────────┼───────────────────┐
-                    │                           │                   │
-                    ▼                           ▼                   ▼
-           ┌────────────────┐        ┌────────────────┐    ┌────────────────┐
-           │ Remote         │        │ Reasonably     │    │ More than      │
-           │ likelihood     │        │ possible       │    │ remote         │
-           └───────┬────────┘        └────────┬───────┘    └────────┬───────┘
-                   │                          │                     │
-                   ▼                          │                     │
-           ┌────────────────┐                 │                     │
-           │ Deficiency     │                 │                     │
-           │ (no further    │                 │                     │
-           │ classification)│                 │                     │
-           └────────────────┘                 │                     │
-                                              ▼                     │
-                              ┌────────────────────────────────────┐│
-                              │ Evaluate MAGNITUDE of potential   ││
-                              │ misstatement                      ││
-                              └─────────────────┬─────────────────┘│
-                                                │                  │
-                    ┌───────────────────────────┴─────────┐        │
-                    │                                     │        │
-                    ▼                                     ▼        ▼
+                    ┌───────────────────────────┴─────────┐
+                    │                                     │
+                    ▼                                     ▼
            ┌────────────────┐                    ┌────────────────────────┐
-           │ Could result   │                    │ Could result in        │
-           │ in MORE than   │                    │ misstatement that is   │
-           │ inconsequential│                    │ MATERIAL               │
-           │ misstatement   │                    │                        │
+           │ Remote         │                    │ Reasonable possibility │
+           │ likelihood     │                    │ (reasonably possible   │
+           │                │                    │ or probable)           │
            └───────┬────────┘                    └───────────┬────────────┘
                    │                                         │
                    ▼                                         ▼
-          ┌─────────────────────┐              ┌─────────────────────────┐
-          │ SIGNIFICANT         │              │ MATERIAL WEAKNESS       │
-          │ DEFICIENCY          │              │                         │
-          │                     │              │ Requires written        │
-          │ Communicate in      │              │ communication to those  │
-          │ writing to those    │              │ charged with governance │
-          │ charged with        │              │                         │
-          │ governance          │              │ Consider impact on      │
-          └─────────────────────┘              │ audit opinion           │
-                                               └─────────────────────────┘
+           ┌────────────────┐              ┌────────────────────────────────┐
+           │ Deficiency     │              │ Evaluate MAGNITUDE of the      │
+           │ (use judgment  │              │ potential misstatement, alone  │
+           │ on whether to  │              │ and combined with other        │
+           │ communicate)   │              │ deficiencies                   │
+           └────────────────┘              └───────────────┬────────────────┘
+                                                           │
+                    ┌──────────────────────────────────────┤
+                    │                                      │
+                    ▼                                      ▼
+           ┌─────────────────────┐            ┌─────────────────────────┐
+           │ Less than material, │            │ MATERIAL                │
+           │ but important       │            │ misstatement might not  │
+           │ enough to merit     │            │ be prevented, or caught │
+           │ attention           │            │ and corrected in time   │
+           └──────────┬──────────┘            └────────────┬────────────┘
+                      │                                    │
+                      ▼                                    ▼
+           ┌─────────────────────┐            ┌─────────────────────────┐
+           │ SIGNIFICANT         │            │ MATERIAL WEAKNESS       │
+           │ DEFICIENCY          │            │                         │
+           │                     │            │ Requires written        │
+           │ Communicate in      │            │ communication to those  │
+           │ writing to those    │            │ charged with governance │
+           │ charged with        │            │                         │
+           │ governance          │            │ Consider effect on risk │
+           └─────────────────────┘            │ assessment and testing  │
+                                              └─────────────────────────┘
 ```
+
+Based on AU-C Section 265, paraphrased. A material weakness in controls does not by itself modify the opinion on the financial statements; a material misstatement or lack of evidence does.
 
 ---
 
@@ -681,8 +698,8 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                                   │
                                   ▼
                     ┌─────────────────────────┐
-                    │ Is this a LIMITED SCOPE │
-                    │ audit?                  │
+                    │ Is this an ERISA        │
+                    │ 103(a)(3)(C) audit?     │
                     └───────────┬─────────────┘
                                 │
                 ┌───────────────┴───────────────┐
@@ -694,13 +711,13 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                 │                          │ Scope)  │
                 ▼                          └────┬────┘
     ┌─────────────────────┐                     │
-    │ Issue DISCLAIMER on │                     │
-    │ F/S as a whole      │                     │
-    │                     │                     │
-    │ BUT: Report on      │                     │
-    │ procedures applied  │                     │
-    │ and compliance with │                     │
-    │ DOL requirements    │                     │
+    │ Use the TWO-PART    │                     │
+    │ opinion in AU-C 703 │                     │
+    │ (not a disclaimer). │                     │
+    │ The election is NOT │                     │
+    │ a scope limitation. │                     │
+    │ Now evaluate the    │                     │
+    │ rest of the audit:  │                     │
     └──────────┬──────────┘                     │
                │                                │
                └────────────────┬───────────────┘
@@ -756,71 +773,65 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
              └──────────────┘ └──────────────┘
 ```
 
+**Two-part opinion for an ERISA Section 103(a)(3)(C) audit (paraphrased from AU-C 703):**
+1. Amounts and disclosures *other than* those agreed to or derived from the certified investment information are presented fairly, in all material respects, in accordance with GAAP
+2. The certified investment information in the statements agrees to, or is derived from, in all material respects, the information the qualified institution certified
+
+A disclaimer is only for a real, pervasive lack of evidence, such as missing payroll or participant records.
+
 ---
 
 ## Late Contribution Evaluation
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                 LATE CONTRIBUTION DECISION TREE                      │
-└─────────────────────────────────────────────────────────────────────┘
-                                  │
-                                  ▼
-                    ┌─────────────────────────┐
-                    │ Calculate days from     │
-                    │ PAYDAY to DEPOSIT       │
-                    │ in trust                │
-                    └───────────┬─────────────┘
-                                │
-        ┌───────────────────────┼───────────────────────┐
-        │                       │                       │
-        ▼                       ▼                       ▼
-   ┌─────────┐            ┌─────────┐            ┌─────────┐
-   │ 1-3     │            │ 4-7     │            │ > 7     │
-   │ business│            │ business│            │ business│
-   │ days    │            │ days    │            │ days    │
-   └────┬────┘            └────┬────┘            └────┬────┘
-        │                      │                      │
-        ▼                      ▼                      ▼
-   ┌─────────────┐       ┌─────────────┐       ┌─────────────────┐
-   │ TIMELY      │       │ EVALUATE    │       │ PRESUMED LATE   │
-   │             │       │             │       │                 │
-   │ Document &  │       │ Consider:   │       │ Unless client   │
-   │ no further  │       │ - Plan size │       │ can demonstrate │
-   │ action      │       │ - Payroll   │       │ earliest date   │
-   │ required    │       │   frequency │       │ was not         │
-   │             │       │ - Process   │       │ reasonably      │
-   │             │       │   complexity│       │ possible        │
-   └─────────────┘       └──────┬──────┘       └────────┬────────┘
-                                │                       │
-                    ┌───────────┴───────────┐           │
-                    │                       │           │
-                    ▼                       ▼           │
-               ┌─────────┐            ┌─────────┐       │
-               │JUSTIFIED│            │  LATE   │◄──────┘
-               │         │            │         │
-               └────┬────┘            └────┬────┘
-                    │                      │
-                    ▼                      ▼
-               ┌─────────────┐    ┌─────────────────────────────┐
-               │ Document    │    │ LATE CONTRIBUTION           │
-               │ reasoning   │    │ CONSEQUENCES:               │
-               │             │    │                             │
-               │ No further  │    │ 1. Calculate lost earnings  │
-               │ action      │    │    (DOL calculator)         │
-               │             │    │                             │
-               │             │    │ 2. Deposit lost earnings    │
-               │             │    │    to affected accounts     │
-               │             │    │                             │
-               │             │    │ 3. Report on Schedule of    │
-               │             │    │    Delinquent Contributions │
-               │             │    │                             │
-               │             │    │ 4. Consider VFCP filing     │
-               │             │    │                             │
-               │             │    │ 5. Prohibited transaction?  │
-               └─────────────┘    │    (if not corrected)       │
-                                  └─────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────┐
+│                 LATE CONTRIBUTION DECISION TREE                  │
+└────────────────────────────────┬─────────────────────────────────┘
+                                 │
+                                 ▼
+            ┌─────────────────────────────────────────┐
+            │ Did the plan have fewer than 100        │
+            │ participants at start of the plan year, │
+            │ AND was the money deposited within      │
+            │ 7 business days of withholding?         │
+            └────────────────────┬────────────────────┘
+                                 │
+              ┌──────────────────┴──────────────────┐
+              │                                     │
+              ▼                                     ▼
+         ┌─────────┐                           ┌─────────┐
+         │   YES   │                           │   NO    │
+         └────┬────┘                           └────┬────┘
+              │                                     │
+              ▼                                     ▼
+      ┌───────────────┐          ┌─────────────────────────────────────┐
+      │ TIMELY        │          │ Was it deposited as soon as the     │
+      │ (safe harbor) │          │ employer could REASONABLY separate  │
+      │               │          │ it from its general assets?         │
+      │ Document      │          │ Compare with the employer's own     │
+      └───────────────┘          │ fastest or usual deposit times.     │
+                                 └──────────────────┬──────────────────┘
+                                                    │
+                          ┌─────────────────────────┴─────┐
+                          │                               │
+                          ▼                               ▼
+                     ┌─────────┐          ┌───────────────────────────────┐
+                     │   YES   │          │   NO: LATE                    │
+                     └────┬────┘          │                               │
+                          │               │ 1. Deposit it; calculate and  │
+                          ▼               │    deposit lost earnings      │
+                  ┌───────────────┐       │ 2. Report on Form 5500 line   │
+                  │ TIMELY        │       │    4a and Schedule of         │
+                  │               │       │    Delinquent Contributions   │
+                  │ Document the  │       │ 3. It IS a prohibited         │
+                  │ reasoning     │       │    transaction: file Form     │
+                  └───────────────┘       │    5330 unless exempt         │
+                                          │ 4. Consider VFCP or its Self- │
+                                          │    Correction Component       │
+                                          └───────────────────────────────┘
 ```
+
+The 7-business-day safe harbor does **not** apply to plans with 100 or more participants. For them, a deposit on day 5 can still be late if the employer usually manages day 2. The 15th business day of the following month is an outer limit, never a safe harbor (29 CFR 2510.3-102).
 
 ---
 
@@ -905,14 +916,19 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                     └─────────┘                          ▼
                                           ┌────────────────────────────┐
                                           │ DEEMED DISTRIBUTION        │
-                                          │ (Prohibited Transaction)   │
+                                          │ (unless corrected in time) │
                                           │                            │
                                           │ • Taxable to participant   │
                                           │ • 10% penalty if < 59½     │
                                           │ • Report on Form 1099-R    │
-                                          │ • Report on Schedule G     │
+                                          │ • Try cure period or EPCRS │
+                                          │   correction first         │
                                           └────────────────────────────┘
 ```
+
+The amount limits apply to the new loan plus any existing loans. The $50,000 is reduced only by the amount by which the highest balance in the past 12 months exceeds the current balance. A plan may also allow up to $10,000 even if that is more than 50%. See [Loans](401k-loans.md#maximum-loan-amount).
+
+A failed tax test (IRC 72(p)) is not automatically a prohibited transaction. A loan becomes one if it fails ERISA 408(b)(1), for example a below-market rate or a loan offered only to owners. Missed payments may be cured up to the end of the calendar quarter after the quarter of the miss, if the plan allows ([IRS](https://www.irs.gov/retirement-plans/issue-snapshot-plan-loan-cure-period)).
 
 ---
 
@@ -937,7 +953,7 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
                     │ • Fiduciaries                                   │
                     │ • Service providers                             │
                     │ • Employer (plan sponsor)                       │
-                    │ • Employees organizations                       │
+                    │ • Employee organizations (unions)               │
                     │ • 50% owners                                    │
                     │ • Relatives of above                            │
                     │ • Entities owned/controlled by above            │
@@ -985,9 +1001,10 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
     │                                                              │            │EXEMPTION│
     │ □ 408(b)(1): Loans to participants (if meets requirements)   │            └────┬────┘
     │ □ 408(b)(2): Reasonable compensation for services            │                 │
-    │ □ 408(b)(8): Purchase of employer securities (limitations)   │                 │
+    │ □ 408(b)(8): Bank and insurance company pooled funds         │                 │
     │ □ 408(c)(2): Reasonable compensation for fiduciaries         │                 │
-    │ □ 408(e):   Receipt of benefits as a participant             │                 │
+    │ □ 408(c)(1): Receipt of benefits as a participant            │                 │
+    │ □ 408(e): Purchase of employer securities (limitations)      │                 │
     │ □ Class exemptions (e.g., PTEs for specific transactions)    │                 │
     └─────────────────────────────────┬────────────────────────────┘                 │
                                       │                                              │
@@ -1029,9 +1046,9 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 │               │         │               │                   │               │
 │ F/S Net Assets│         │ F/S Total     │                   │ F/S Benefits  │
 │     vs        │         │ Contributions │                   │ Paid          │
-│ 5500 Line 1   │         │     vs        │                   │     vs        │
+│ Sch H Line 1l │         │     vs        │                   │     vs        │
 │               │         │ 5500 Sch H    │                   │ 5500 Sch H    │
-│               │         │ Line 2a + 2b  │                   │ Line 2e       │
+│               │         │ Line 2a       │                   │ Line 2e       │
 └───────┬───────┘         └───────┬───────┘                   └───────┬───────┘
         │                         │                                   │
         ▼                         ▼                                   ▼
@@ -1190,10 +1207,10 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 
 | Decision Area | Key Question | See Section |
 |--------------|--------------|-------------|
-| Audit Required? | 100+ eligible participants? | [Audit Requirement](#audit-requirement-decision-tree) |
+| Audit Required? | 100+ participants with account balances? | [Audit Requirement](#audit-requirement-decision-tree) |
 | Limited vs Full Scope | Valid certification available? | [Limited vs Full](#limited-scope-vs-full-scope) |
 | Valid Certification | Meets all DOL requirements? | [Certification Evaluation](#certification-evaluation) |
-| Late Contribution | > 7 business days from payday? | [Late Contribution](#late-contribution-evaluation) |
+| Late Contribution | Deposited as soon as reasonably possible? | [Late Contribution](#late-contribution-evaluation) |
 | Loan Compliance | Meets 72(p) requirements? | [Loan Compliance](#participant-loan-compliance) |
 | Prohibited Transaction | Transaction with party-in-interest? | [PT Identification](#prohibited-transaction-identification) |
 | Finding Classification | Material weakness or significant deficiency? | [Finding Classification](#audit-finding-classification) |
@@ -1207,6 +1224,7 @@ Visual guides and decision trees for navigating complex 401(k) audit decisions. 
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Corrected opinion tree (no disclaimer for 103(a)(3)(C) audits), 80-120 rule, deficiency classification, late deposit, loan and exemption trees |
 
 ---
 

@@ -1,6 +1,8 @@
 # 401(k) Plan Fraud Risk Assessment
 
-A comprehensive fraud risk assessment template for 401(k) defined contribution plan audits. This document provides frameworks, checklists, and procedures for identifying, assessing, and responding to fraud risks in employee benefit plan audits in accordance with AU-C Section 240.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
+A fraud risk assessment template for 401(k) defined contribution plan audits. This document provides frameworks, checklists, and procedures for identifying, assessing, and responding to fraud risks in employee benefit plan audits in accordance with AU-C Section 240.
 
 ---
 
@@ -26,8 +28,10 @@ A comprehensive fraud risk assessment template for 401(k) defined contribution p
 | Standard | Requirement |
 |----------|-------------|
 | AU-C 240 | Consideration of fraud in a financial statement audit |
-| AU-C 315 | Understanding the entity and its environment |
-| SAS 136 | Specific guidance for employee benefit plan audits |
+| AU-C 315 (as amended by SAS 145) | Understanding the entity and assessing the risks of material misstatement |
+| AU-C 703 (SAS 136) | Forming an opinion and reporting on ERISA plan financial statements |
+
+*Watch item (December 2026):* in July 2025 the Auditing Standards Board exposed a proposed fraud standard that would replace AU-C 240. Check its status before relying on this template; the procedures below follow existing AU-C 240.
 
 ### Auditor's Responsibility
 
@@ -141,11 +145,12 @@ The fraud triangle identifies three conditions that are generally present when f
 - [ ] Distributions without proper documentation
 - [ ] Distributions to terminated employees
 - [ ] Round-dollar distribution amounts
+- [ ] Bank account, email, phone, or address changed shortly before an online distribution request
 
 **Detection Procedures:**
 - Test distribution authorization and documentation
 - Confirm distributions with participants
-- Analyze distribution addresses for anomalies
+- Analyze distribution addresses and bank accounts for anomalies, including one account receiving payments for several participants
 - Review for related party addresses
 
 ### Scheme 3: Unauthorized Loans
@@ -157,7 +162,7 @@ The fraud triangle identifies three conditions that are generally present when f
 - [ ] Loan proceeds to unusual addresses
 - [ ] Loans exceeding 50%/$50,000 limits
 - [ ] Multiple loans in quick succession
-- [ ] Loans to participants with fully vested balances = loan amount
+- [ ] Loans equal to a participant's entire vested balance
 
 **Detection Procedures:**
 - Verify loan documentation
@@ -598,9 +603,10 @@ The fraud triangle identifies three conditions that are generally present when f
 | Situation | Communicate To | Timing |
 |-----------|---------------|--------|
 | Fraud involving management | Those charged with governance | As soon as practicable |
-| Fraud by employees (not management) | Management | As soon as practicable |
+| Fraud by employees with significant roles in internal control | Management and those charged with governance | As soon as practicable |
+| Fraud by other employees | Management, at least one level above those involved | As soon as practicable |
 | Fraud causing material misstatement | Those charged with governance | As soon as practicable |
-| Material weakness related to fraud | Those charged with governance | In writing |
+| Significant deficiency or material weakness related to fraud | Management and those charged with governance | In writing (AU-C 265) |
 
 ### Specific Communication Content
 
@@ -617,13 +623,14 @@ The fraud triangle identifies three conditions that are generally present when f
 ### Communication to Regulatory Agencies
 
 **DOL Reporting:**
-Under certain circumstances, suspected fraud may need to be reported to the Department of Labor.
+Reporting to the Department of Labor is mainly the responsibility of the plan administrator and other fiduciaries, largely through the Form 5500. The auditor's duty of client confidentiality usually prevents the firm from reporting directly to a third party unless a law, regulation, subpoena, or the client's consent requires or permits it. **Consult the firm's legal counsel before contacting any agency.**
 
-| Situation | Reporting Requirement |
+| Situation | Who Acts and How |
 |-----------|----------------------|
-| Fiduciary breach | Consider ERISA Section 502 |
-| Prohibited transaction | Form 5500 Schedule G |
-| Criminal activity | May have duty to report |
+| Fiduciary breach | Plan fiduciaries, with ERISA counsel: correct the breach and consider the DOL's Voluntary Fiduciary Correction Program |
+| Nonexempt prohibited transaction | Plan administrator reports it on Form 5500 (Schedule H line 4d and Schedule G; late participant contributions on line 4a) |
+| Loss from fraud or dishonesty | Plan administrator reports it on Form 5500 Schedule H line 4f and considers a fidelity bond claim |
+| Possible criminal activity | Auditor determines, with legal counsel, whether any responsibility to report outside the entity exists |
 
 **Documentation of Communications:**
 
@@ -636,7 +643,7 @@ Under certain circumstances, suspected fraud may need to be reported to the Depa
 
 ## Documentation Requirements
 
-### Required Documentation (AU-C 240.45-47)
+### Required Documentation (AU-C 240)
 
 | Item | Documented? | W/P Reference |
 |------|------------|---------------|
@@ -763,6 +770,8 @@ Under certain circumstances, suspected fraud may need to be reported to the Depa
 
 ### External Auditor (Predecessor)
 
+*Obtain the client's permission first. AU-C 210, as amended by SAS 147, specifically calls for asking about identified or suspected fraud and noncompliance with laws and regulations.*
+
 1. Were there any fraud issues in prior years?
 2. Were there any disagreements with management?
 3. What was the reason for the change in auditors?
@@ -775,6 +784,7 @@ Under certain circumstances, suspected fraud may need to be reported to the Depa
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release |
+| 1.1 | December 2026 | Corrected DOL reporting section; added electronic account takeover signs; updated standards references |
 
 ---
 

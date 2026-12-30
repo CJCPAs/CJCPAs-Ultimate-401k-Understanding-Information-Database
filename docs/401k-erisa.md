@@ -1,5 +1,7 @@
 # ERISA Requirements for 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Employee Retirement Income Security Act of 1974 (ERISA) is the primary federal law governing private sector employee benefit plans, including 401(k) plans. Understanding ERISA is essential for plan sponsors, administrators, and fiduciaries.
@@ -24,7 +26,7 @@ The Employee Retirement Income Security Act of 1974 (ERISA) is the primary feder
 ### History
 
 - **Enacted**: September 2, 1974
-- **Effective**: Generally January 1, 1975
+- **Effective**: Phased in; most fiduciary and reporting rules from January 1, 1975
 - **Signed by**: President Gerald Ford
 - **Primary Sponsor**: Senator Harrison Williams
 
@@ -151,7 +153,7 @@ Includes:
 | ERISA rights | Statement of participant rights |
 
 **Distribution Requirements:**
-- Within 90 days of becoming participant
+- Within 90 days of becoming participant (120 days after a new plan becomes subject to ERISA)
 - Within 30 days of written request
 - Updated every 5 years (if changed)
 - Updated every 10 years (regardless)
@@ -166,7 +168,7 @@ Required when plan is amended:
 ### Summary Annual Report (SAR)
 
 Annual summary of financial information:
-- Within 9 months of plan year end (or 2 months after Form 5500 filing)
+- Within 9 months of plan year end (or 2 months after the extended Form 5500 due date)
 - Summarizes Form 5500 financial information
 - Distributed to participants and beneficiaries
 
@@ -183,6 +185,7 @@ Comprehensive annual report including:
 **Filing Deadline:**
 - 7 months after plan year end
 - Up to 2.5 months extension with Form 5558
+- Calendar-year plans: July 31, or October 15 extended. Plan year 2026 is due August 2, 2027 (July 31 is a Saturday)
 
 ### Individual Benefit Statements
 
@@ -191,6 +194,7 @@ Comprehensive annual report including:
 - Account balance
 - Investment information
 - Fee information
+- For plan years beginning after 2025, one statement a year on paper unless an exception applies (SECURE 2.0 section 338; [FAB 2026-02](https://www.dol.gov/agencies/ebsa/employers-and-advisers/guidance/field-assistance-bulletins/2026-02))
 
 **Other plans:**
 - At least annually
@@ -198,7 +202,7 @@ Comprehensive annual report including:
 ### Fee Disclosures
 
 **404a-5 Participant Disclosure:**
-- Initial disclosure on eligibility
+- Initial disclosure on or before the date the participant can first direct investments
 - Annual disclosure thereafter
 - Quarterly fee statements
 - Investment performance and fee information
@@ -217,24 +221,25 @@ Comprehensive annual report including:
 **ERISA Section 202:**
 Maximum eligibility requirements:
 - Age: 21 years
-- Service: 1 year (1,000 hours)
-- Entry dates: Semi-annual
+- Service: 1 year (1,000 hours); 2 years is allowed for employer contributions only, if they vest immediately
+- Entry dates: At least semi-annual
 
 Cannot exclude:
 - Based solely on maximum age
 - Part-time employees meeting hours
+- Long-term part-time employees from making deferrals: for plan years beginning after 2024, those age 21 with 500+ hours in each of 2 consecutive 12-month periods (SECURE 2.0 section 125)
 
 ### Vesting Standards
 
 **ERISA Section 203:**
 Minimum vesting for employer contributions:
 
-| Schedule Type | Maximum |
+| Schedule Type | Slowest Allowed |
 |---------------|---------|
 | Cliff Vesting | 3 years |
-| Graded Vesting | 2-6 years |
+| Graded Vesting | 20% per year from year 2 to 100% at year 6 |
 
-Employee contributions always 100% vested.
+Safe harbor contributions vest immediately (2-year cliff allowed for a QACA). Employee contributions always 100% vested.
 
 ### Benefit Accrual Rules
 
@@ -251,7 +256,7 @@ Rules for counting service:
 - Year of service = 1,000 hours in 12-month period
 - Hours counting methods
 - Break in service rules
-- Service before age 18 or plan effective date
+- Service before age 18, or before the plan existed, may be disregarded for vesting
 
 ---
 
@@ -264,7 +269,7 @@ A person is a fiduciary to extent they:
 1. Exercise discretionary authority/control over plan management
 2. Exercise authority/control over plan assets
 3. Have discretionary authority over administration
-4. Provide investment advice for fee
+4. Provide investment advice for fee (judged by DOL's 1975 five-part test; the broader 2024 rule was [vacated in March 2026](https://www.federalregister.gov/documents/2026/03/20/2026-05492/retirement-security-rule-definition-of-an-investment-advice-fiduciary-notice-of-court-vacatur))
 
 ### Fiduciary Duties
 
@@ -284,7 +289,7 @@ If plan meets requirements:
 - Participant must have control
 - Sufficient information provided
 - Adequate investment options
-- Fiduciary relieved of liability for participant choices
+- Fiduciary relieved of liability for participant choices, but not for the prudent selection and monitoring of the menu
 
 ### Co-Fiduciary Liability
 
@@ -338,7 +343,7 @@ Who can bring action:
 - Participants and beneficiaries
 - Secretary of Labor
 - Fiduciaries
-- State attorneys general (certain cases)
+- States (only to enforce certain medical child support rights)
 
 ### Available Relief
 
@@ -360,10 +365,13 @@ Who can bring action:
 
 | Violation | Penalty |
 |-----------|---------|
-| Failure to file Form 5500 | $250/day, up to $150,000 |
-| Failure to provide documents | Up to $110/day per participant |
+| Late or missing Form 5500 (DOL, ERISA 502(c)(2)) | Up to **$2,739/day, no maximum** |
+| Late or missing Form 5500 (IRS, separate and additional) | $250/day, up to $150,000 per return |
+| Failure to provide documents within 30 days of participant's request | Up to $110/day |
 | Failure to provide notices | Various penalties |
-| Prohibited transactions | 15% excise tax (100% if uncorrected) |
+| Prohibited transactions | 15% excise tax per year (100% if uncorrected), under IRC 4975 |
+
+DOL figure: [2025 adjustment](https://www.federalregister.gov/documents/2025/01/10/2024-31602/federal-civil-penalties-inflation-adjustment-act-annual-adjustments-for-2025), still current because [no 2026 adjustment was made](https://www.govinfo.gov/content/pkg/FR-2026-05-27/pdf/2026-10456.pdf). IRS figure: [Notice 2014-35](https://www.irs.gov/pub/irs-drop/n-14-35.pdf). Late filers can usually pay far less through the DFVCP; see [Correction Programs](401k-correction-programs.md).
 
 ### DOL Enforcement Tools
 
@@ -397,7 +405,7 @@ Requirements for termination:
 - Follow plan termination procedure
 - Distribute all assets to participants
 - File final Form 5500
-- Participants become 100% vested
+- Affected participants become 100% vested (IRC 411(d)(3))
 
 ---
 
@@ -414,13 +422,13 @@ ERISA preempts state laws that "relate to" employee benefit plans.
 |-----------|---------------|
 | State benefit mandates | State insurance regulation |
 | State claims procedures | State criminal laws |
-| State fiduciary standards | State domestic relations orders |
+| State fiduciary standards | Domestic relations orders that qualify as QDROs |
 | State garnishment (mostly) | State tax laws (limited) |
 
 ### Significance
 
 - Creates uniform federal regulation
-- Plans don't have to comply with 50 state laws
+- Plans generally don't have to comply with 50 different sets of state benefit laws
 - Participants have federal remedies
 - Some limitations on state causes of action
 
@@ -442,7 +450,7 @@ ERISA preempts state laws that "relate to" employee benefit plans.
 ### Important Definitions
 
 **ERISA Section 3:**
-- Participant: Anyone eligible or participating
+- Participant: Employee or former employee who is or may become eligible for a benefit
 - Beneficiary: Person entitled to receive benefit
 - Fiduciary: Person with discretionary authority
 - Party in interest: Related parties (sponsors, fiduciaries, service providers)
@@ -459,4 +467,4 @@ ERISA preempts state laws that "relate to" employee benefit plans.
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*

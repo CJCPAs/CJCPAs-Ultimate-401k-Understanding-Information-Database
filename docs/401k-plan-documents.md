@@ -1,5 +1,7 @@
 # 401(k) Plan Documents
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The plan document is the legal foundation of a 401(k) plan. It defines how the plan operates and must comply with applicable laws and regulations. Understanding plan document requirements is essential for proper plan administration.
@@ -53,6 +55,8 @@ ERISA Section 402 requires:
 
 ## Types of Plan Documents
 
+> **Terminology:** The IRS replaced "prototype" and "volume submitter" with a single category, **pre-approved plans** (standardized or nonstandardized), which receive **opinion letters** (Rev. Proc. 2017-41). The older names below are kept because existing documents and letters still use them.
+
 ### Prototype Plans
 
 **Description:**
@@ -92,7 +96,7 @@ ERISA Section 402 requires:
 **Description:**
 - Custom-drafted for specific employer
 - Maximum flexibility
-- Requires own IRS determination letter
+- May request its own IRS determination letter, but generally only when first adopted and at termination
 
 **Advantages:**
 - Complete flexibility
@@ -101,7 +105,7 @@ ERISA Section 402 requires:
 
 **Disadvantages:**
 - Higher cost
-- Must obtain own determination letter
+- No ongoing IRS letter program, so later amendments have limited IRS assurance
 - More maintenance responsibility
 
 ### Comparison
@@ -110,7 +114,7 @@ ERISA Section 402 requires:
 |---------|-----------|------------------|------------|
 | Flexibility | Low | Medium | High |
 | Cost | Low | Medium | High |
-| IRS approval | Automatic | Automatic/Individual | Individual |
+| IRS approval | Opinion letter to provider | Opinion (formerly advisory) letter to provider | Determination letter, limited availability |
 | Maintenance | Provider | Provider/Employer | Employer |
 | Customization | Limited | Moderate | Complete |
 
@@ -124,7 +128,7 @@ ERISA Section 402(b) requires:
 - Named fiduciaries
 - Procedure for establishing and carrying out funding policy
 - Amendment procedure
-- Basis for allocations and benefits
+- Basis on which payments are made to and from the plan
 
 ### IRC Qualification Requirements
 
@@ -196,11 +200,23 @@ IRC Section 401(a) requires provisions for:
 
 | Event | Amendment Deadline |
 |-------|-------------------|
-| Law change | Per IRS guidance |
-| Plan design change | Before effective date |
-| Discretionary change | Before effective date |
+| Law change (required) | Per IRS guidance; generally the end of the second calendar year after the change appears on the IRS Required Amendments List |
+| Discretionary change | Generally the end of the plan year in which the change takes effect in operation. Adopt it **before** the effective date if it reduces future benefits or adds deferrals; safe harbor plans have stricter mid-year rules |
 | Correction | Per EPCRS |
 | Document update | Per remedial amendment period |
+
+### SECURE Act and SECURE 2.0 Amendment Deadlines
+
+| Plan or change | Deadline |
+|---|---|
+| Discretionary SECURE/SECURE 2.0 changes already in operation, non-governmental, non-bargained plans (pre-approved **and** individually designed) | **December 31, 2026** |
+| Collectively bargained plans | December 31, 2028 |
+| Governmental plans | December 31, 2029 |
+| Required changes | Tied to the Required Amendments List, so often later than 2026 |
+| Long-term care distribution feature (SECURE 2.0 Section 334) | December 31, 2027 |
+| Pre-approved defined contribution plans, Cycle 4 full restatement | September 30, 2028 |
+
+These are separate requirements: the 2028 restatement date does not extend the December 31, 2026 date. Sources: [IRS Employee Plans News](https://www.irs.gov/retirement-plans/employee-plans-news); [Mayer Brown, October 2026](https://www.mayerbrown.com/en/insights/publications/2026/10/irs-clarifies-amendment-deadlines-for-secure-and-secure-20-plan-amendments); [Announcement 2026-15 (IRB 2026-35)](https://www.irs.gov/irb/2026-35_IRB). The IRS said more guidance would follow, so confirm the dates for your plan with your document provider or counsel now. If the deadline is missed, see [Correction Programs](401k-correction-programs.md).
 
 ### Amendment Process
 
@@ -218,7 +234,7 @@ Generally:
 - Remedial amendments can be retroactive
 - Must not reduce accrued benefits
 - Must be within remedial amendment period
-- Favorable treatment may require timeliness
+- A missed deadline may be correctable under EPCRS (now [Rev. Proc. 2026-34](https://www.irs.gov/pub/irs-drop/rp-26-34.pdf))
 
 ### Anti-Cutback Rule
 
@@ -310,20 +326,22 @@ IRS determination letter:
 
 | Situation | Letter Needed |
 |-----------|---------------|
-| Prototype/Volume Submitter | Opinion/Advisory letter covers |
-| Individually Designed | Need own determination |
-| Plan termination | Final determination |
-| Major changes | May request letter |
+| Pre-approved (Prototype/Volume Submitter) | Provider's opinion/advisory letter covers, if terms are not modified beyond what is allowed |
+| Individually Designed, new plan | May request own determination letter |
+| Plan termination | Optional final determination (Form 5310) |
+| Later amendments, individually designed | Generally **not** available (since 2017), except in limited cases the IRS announces |
 
-**Important:** Not all plan amendments require a new Determination Letter. Discretionary amendments to pre-approved plans (Prototype or Volume Submitter) using options within the approved document generally do not require an individual Determination Letter. See [Case Study 14: Amended Adoption Agreement Without Determination Letter](401k-case-studies.md#case-study-14-amended-adoption-agreement-without-determination-letter) for detailed guidance on evaluating when a Determination Letter is required.
+A determination letter is never legally required. It provides assurance. Source: [IRS determination letter program, Rev. Proc. 2016-37](https://www.irs.gov/node/11485).
+
+**Important:** Not all plan amendments require a new Determination Letter. Discretionary amendments to pre-approved plans using options within the approved document generally do not require an individual Determination Letter. See [Case Study 14: Amended Adoption Agreement Without Determination Letter](401k-case-studies.md#case-study-14-amended-adoption-agreement-without-determination-letter) for detailed guidance on evaluating when a Determination Letter is required.
 
 ### Application Process
 
-For individually designed plans:
-1. Complete Form 5300
+For individually designed plans that are eligible to apply:
+1. Complete Form 5300 (Form 5310 for a terminating plan)
 2. Gather required attachments
 3. Pay user fee
-4. Submit to IRS
+4. Submit to IRS electronically (Pay.gov)
 5. Respond to any questions
 6. Receive determination letter
 
@@ -331,7 +349,7 @@ For individually designed plans:
 
 | Type | Reliance |
 |------|----------|
-| Current letter | Qualified as of date |
+| Current letter | Covers the plan terms and law reviewed; does not cover operation, or later amendments and law changes |
 | Opinion letter (prototype) | Reliance through adoption |
 | Advisory letter (VS) | Reliance with limits |
 | No letter | Plan may still be qualified |
@@ -377,9 +395,9 @@ Time to correct document defects:
 - [ERISA Requirements](401k-erisa.md)
 - [Plan Administration](401k-administration.md)
 - [Participant Communications](401k-participant-communications.md)
-- [Case Studies](401k-case-studies.md) - Real-world scenarios including:
+- [Case Studies](401k-case-studies.md) - Illustrative scenarios including:
   - Case Study 14: Amended Adoption Agreement Without Determination Letter
 
 ---
 
-*Last Updated: December 2025*
+*Last Updated: December 2026*

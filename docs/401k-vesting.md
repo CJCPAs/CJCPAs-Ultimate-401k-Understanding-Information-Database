@@ -1,5 +1,7 @@
 # 401(k) Vesting Schedules
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Vesting determines when a participant gains full ownership of employer contributions. Understanding vesting schedules is essential for both plan sponsors designing benefits and participants making employment decisions.
@@ -31,7 +33,7 @@ Vesting is the process by which a participant acquires a nonforfeitable right to
 | Employee Roth deferrals | Always 100% vested |
 | Employee after-tax contributions | Always 100% vested |
 | Rollover contributions | Always 100% vested |
-| Safe harbor employer contributions | Always 100% vested |
+| Safe harbor employer contributions | Always 100% vested (except QACA, see below) |
 | QNEC contributions | Always 100% vested |
 | QMAC contributions | Always 100% vested |
 
@@ -52,7 +54,7 @@ Vesting is the process by which a participant acquires a nonforfeitable right to
 
 - Participant is fully vested immediately
 - No service requirement
-- Required for safe harbor contributions
+- Required for safe harbor contributions (other than QACA)
 - Simple to administer
 - Maximum employee benefit
 
@@ -102,7 +104,7 @@ Participant vests gradually over time:
 |------------------|---------------|----------------|
 | Employer matching | 3 years | 2-6 years |
 | Profit sharing | 3 years | 2-6 years |
-| QACA safe harbor | 2 years | Not permitted |
+| QACA safe harbor | 2 years | Any schedule reaching 100% by 2 years |
 | Top-heavy plan | 3 years | 2-6 years |
 
 ### More Favorable Schedules
@@ -119,9 +121,9 @@ Plans can always be more generous than the maximum:
 ### Year of Vesting Service
 
 Generally, a year of service is:
-- 12-month period
-- With 1,000 hours of service
-- Starting from hire date (employment commencement date)
+- 12-month vesting computation period named in the plan
+- With 1,000 hours of service (500 for long-term part-time employees)
+- Often the plan year, or the year starting on the hire date
 
 ### Hours of Service Methods
 
@@ -165,9 +167,11 @@ The 12-month period used to measure a year of service:
 
 ### SECURE 2.0 Long-Term Part-Time
 
-Effective 2024 (deferrals) and 2025 (vesting):
-- 500 hours in 2 consecutive years = eligible for deferrals
-- Reduced hour threshold for vesting credit
+- **Eligibility to defer:** 500+ hours in 3 consecutive 12-month periods (first entry 2024), or in 2 consecutive periods for plan years beginning after December 31, 2024. Age 21 also applies.
+- **Vesting:** for employees who are eligible only under this rule, each 12-month period with at least 500 hours counts as a year of vesting service.
+- Employer contributions for these employees are optional.
+
+Details: [SECURE 2.0 Act](401k-secure-2-0.md#long-term-part-time-employee-rules).
 
 ---
 
@@ -223,7 +227,7 @@ A one-year break occurs when:
 
 ### Rule of Parity
 
-After consecutive breaks equal to or greater than prior vesting service:
+Prior service can be disregarded only when the number of consecutive one-year breaks is at least the **greater of five** or the years of prior service:
 - Prior vesting service may be disregarded
 - Only if employee was 0% vested before break
 - Service after return credited normally
@@ -231,10 +235,14 @@ After consecutive breaks equal to or greater than prior vesting service:
 **Example:**
 ```
 Employee works 2 years (0% vested under 3-year cliff)
-Employee leaves for 3 years
+Employee leaves and has 5 consecutive one-year breaks
 Returns to work
-Prior 2 years may be disregarded
-Starts fresh for vesting purposes
+5 breaks equals the greater of 5 or 2, so the plan may
+  disregard the prior 2 years
+
+If the employee returns after only 3 one-year breaks, the prior
+  2 years must still count (the plan may make the employee complete
+  one year of service after returning first)
 ```
 
 ### Maternity/Paternity Leave
@@ -288,10 +296,10 @@ Non-vested employer contributions that participants lose upon termination.
 
 ### Restoration of Forfeitures
 
-If participant returns before forfeiture:
-- Must restore forfeited amounts
-- Upon repayment of distributed amounts
-- Within 5 years of return (generally)
+If the participant is rehired before five consecutive one-year breaks:
+- The plan must restore the forfeited amount
+- If a vested amount was paid out, the plan can require repayment first, generally within 5 years of rehire
+- If nothing was vested (a "deemed cash-out"), restoration generally happens on rehire
 
 ### Use of Forfeitures
 
@@ -305,10 +313,11 @@ Forfeitures must be used per plan document:
 
 ### Timing of Forfeiture Use
 
-IRS guidance requires use within:
-- Reasonable time after forfeiture
-- Generally by end of following plan year
-- Document in plan records
+Use forfeitures promptly and as the plan document says:
+- Proposed IRS regulations (REG-122286-18) would require use within 12 months after the end of the plan year of forfeiture. They were still **proposed** as of late 2026 ([summary](https://q3adv.com/401k-forfeiture/))
+- Letting forfeitures build up for years is an operational failure under most plan documents
+- Using forfeitures to reduce employer contributions has drawn many lawsuits; follow the plan terms and get counsel's advice if the document gives a choice
+- Document use in plan records
 
 ---
 
@@ -316,7 +325,7 @@ IRS guidance requires use within:
 
 ### Top-Heavy Plans
 
-If plan is top-heavy (key employees have >60% of assets):
+If plan is top-heavy (key employees have more than 60% of account balances):
 - Minimum top-heavy vesting required
 - 3-year cliff OR
 - 6-year graded (2-6)
@@ -325,7 +334,7 @@ If plan is top-heavy (key employees have >60% of assets):
 ### Plan Amendments
 
 If plan vesting schedule is amended:
-- Participants must have choice of:
+- Participants with at least 3 years of service must have a choice of:
   - Old schedule, OR
   - New schedule
 - Election period required
@@ -342,7 +351,7 @@ Plan may provide accelerated vesting upon:
 ### Plan Termination
 
 Upon plan termination:
-- All participants become 100% vested
+- All affected participants become 100% vested
 - Regardless of service
 - Immediate full vesting
 - Required by law
@@ -351,7 +360,7 @@ Upon plan termination:
 
 If significant portion of participants terminated:
 - Affected participants become fully vested
-- 20%+ reduction triggers scrutiny
+- Employer-initiated turnover of 20% or more creates a rebuttable presumption of partial termination ([Rev. Rul. 2007-43](https://www.irs.gov/pub/irs-drop/rr-07-43.pdf))
 - Facts and circumstances test
 - IRS may assert partial termination
 
@@ -371,7 +380,7 @@ If significant portion of participants terminated:
 - Competitive advantage
 - Simplified administration
 - Employee appreciation
-- Required for safe harbor
+- Required for safe harbor (other than QACA)
 
 ### Employee Perspective
 
@@ -448,22 +457,28 @@ Employee works 2 years (under 3-year cliff = 0% vested)
 Terminates with $10,000 employer contributions
 Forfeits entire $10,000
 
-Returns after 3 years (break equals prior service)
-Under rule of parity: prior 2 years disregarded
-Starts vesting from scratch
+Case A - returns after 5 consecutive one-year breaks:
+  Rule of parity applies (5 breaks >= greater of 5 or 2 years)
+  Plan may disregard the prior 2 years
+
+Case B - returns after 3 one-year breaks:
+  Prior 2 years still count toward vesting
+  The $10,000 forfeiture is generally restored
+  One more year of service = 3 years = 100% vested
 ```
 
 ### Example 4: Return and Restoration
 
 ```
-Employee works 2.5 years (under 3-year cliff = 0% vested)
+Employee completes 2 years of vesting service, plus part of a
+  third (under 3-year cliff = 0% vested)
 Receives $0 distribution (nothing vested)
 $12,000 forfeited from account
 
-Returns after 1 year
-Prior 2.5 years restored
-Now has 3.5 years = 100% vested
-Previous $12,000 must be restored
+Returns after 1 year (fewer than 5 consecutive breaks)
+Previous $12,000 must be restored to the account
+Prior 2 years of vesting service still count
+After 1 more year of service: 3 years = 100% vested
 ```
 
 ---
@@ -477,4 +492,4 @@ Previous $12,000 must be restored
 
 ---
 
-*Last Updated: 2024*
+*Last Updated: December 2026*
