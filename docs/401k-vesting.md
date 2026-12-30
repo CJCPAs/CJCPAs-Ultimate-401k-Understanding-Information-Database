@@ -1,5 +1,7 @@
 # 401(k) Vesting Schedules
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Vesting determines when a participant gains full ownership of employer contributions. Understanding vesting schedules is essential for both plan sponsors designing benefits and participants making employment decisions.

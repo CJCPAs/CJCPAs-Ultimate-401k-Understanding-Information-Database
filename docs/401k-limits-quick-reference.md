@@ -1,5 +1,7 @@
 # 401(k) Limits Quick Reference (2024-2027)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 One page for the dollar limits, thresholds, penalties and fees used across this database. As of December 29, 2026. If another page and this one ever disagree, check the linked source.
 
 ## Table of Contents

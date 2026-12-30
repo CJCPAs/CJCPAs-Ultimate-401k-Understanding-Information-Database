@@ -1,5 +1,7 @@
 # 401(k) Audit Reports & Opinions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The audit report is the culmination of the 401(k) audit process. This document explains the components of audit reports, types of opinions, required schedules, and how to interpret audit results.

@@ -1,5 +1,7 @@
 # 401(k) Plan Audit Quality Control Checklists
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 Quality control (now "quality management") checklists for 401(k) plan audits covering engagement acceptance, planning, fieldwork, review, and report issuance. These checklists help ensure compliance with professional standards and firm quality control requirements.
 
 ---

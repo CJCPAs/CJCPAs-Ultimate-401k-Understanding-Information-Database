@@ -1,5 +1,7 @@
 # 401(k) Prohibited Transactions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 ERISA and the Internal Revenue Code prohibit certain transactions between 401(k) plans and parties in interest. Understanding prohibited transactions is essential for avoiding severe penalties and maintaining plan qualification.

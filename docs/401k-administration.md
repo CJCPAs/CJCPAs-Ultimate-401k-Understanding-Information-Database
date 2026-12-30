@@ -1,5 +1,7 @@
 # 401(k) Plan Administration
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Effective 401(k) plan administration is the foundation of a successful retirement program. Plan sponsors and administrators bear significant responsibilities for ensuring the plan operates in compliance with all applicable laws while serving participants' best interests. This comprehensive guide covers all aspects of 401(k) plan administration.

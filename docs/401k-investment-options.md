@@ -1,5 +1,7 @@
 # 401(k) Investment Options
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Investment options are central to the 401(k) plan experience. Plan sponsors have a fiduciary duty to select and monitor appropriate investment options, while participants bear responsibility for making investment decisions that align with their goals and risk tolerance.

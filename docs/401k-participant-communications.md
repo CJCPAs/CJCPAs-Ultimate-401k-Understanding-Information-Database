@@ -1,5 +1,7 @@
 # 401(k) Participant Communications
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Effective communication with plan participants is both a legal requirement and a best practice. This guide covers the main disclosures, notices, and communications that 401(k) plans must provide to participants. It is not an exhaustive list.

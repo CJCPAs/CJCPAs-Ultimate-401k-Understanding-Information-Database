@@ -1,5 +1,7 @@
 # 401(k) Plan Fraud Risk Assessment
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 A fraud risk assessment template for 401(k) defined contribution plan audits. This document provides frameworks, checklists, and procedures for identifying, assessing, and responding to fraud risks in employee benefit plan audits in accordance with AU-C Section 240.
 
 ---

@@ -1,5 +1,7 @@
 # 401(k) Discrimination Testing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Discrimination testing ensures that 401(k) plans provide benefits fairly to all employees, not just highly compensated employees (HCEs). These tests are required under the Internal Revenue Code to maintain the plan's tax-qualified status. This comprehensive guide covers all aspects of discrimination testing, from basic concepts to complex correction strategies.

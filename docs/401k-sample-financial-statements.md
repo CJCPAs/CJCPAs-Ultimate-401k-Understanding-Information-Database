@@ -1,5 +1,7 @@
 # Sample Financial Statements for Limited Scope 401(k) Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Complete Templates and Examples
 
 This document provides sample financial statements for ERISA Section 103(a)(3)(C) audits of 401(k) plans (the audits formerly called "limited scope"), including the auditor's report, financial statements, notes to financial statements, and supplemental schedules.

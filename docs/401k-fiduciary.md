@@ -1,5 +1,7 @@
 # Fiduciary Responsibilities in 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Fiduciary responsibility is one of the most important aspects of 401(k) plan management. Fiduciaries are held to a very high standard of care and can be personally liable for breaches of their duties. This comprehensive guide covers all aspects of fiduciary responsibility.

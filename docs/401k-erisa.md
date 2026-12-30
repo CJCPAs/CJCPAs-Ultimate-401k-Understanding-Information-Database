@@ -1,5 +1,7 @@
 # ERISA Requirements for 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Employee Retirement Income Security Act of 1974 (ERISA) is the primary federal law governing private sector employee benefit plans, including 401(k) plans. Understanding ERISA is essential for plan sponsors, administrators, and fiduciaries.

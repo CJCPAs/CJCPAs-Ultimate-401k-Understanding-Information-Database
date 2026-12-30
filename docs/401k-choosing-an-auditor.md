@@ -1,5 +1,7 @@
 # Choosing a 401(k) Plan Auditor
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This guide is for plan sponsors who need an audit for the first time, or who want to check whether their current auditor is a good fit. Hiring the auditor is a fiduciary decision. A poor audit can lead the DOL to reject your Form 5500, and the plan administrator, not the auditor, faces the penalty.

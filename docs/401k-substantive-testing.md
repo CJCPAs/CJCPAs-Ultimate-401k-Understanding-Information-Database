@@ -1,5 +1,7 @@
 # 401(k) Substantive Testing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Substantive testing is a critical component of the 401(k) plan audit that involves detailed examination of transactions and account balances to detect material misstatements. Unlike internal control testing, which evaluates processes, substantive testing directly tests the dollar amounts in the financial statements. This guide covers substantive testing for 401(k) plan audits. In an ERISA Section 103(a)(3)(C) audit (formerly "limited scope"), only the certified investment information is excluded; contributions, distributions, participant data and loans are tested in full.

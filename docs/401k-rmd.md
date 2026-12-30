@@ -1,5 +1,7 @@
 # 401(k) Required Minimum Distributions (RMDs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Traditional 401(k) money cannot stay in the plan untaxed forever. From a certain age, you must take at least a minimum amount out each year. This page is for participants and beneficiaries who need to know when and how much, and for administrators and auditors who need to get it right. Rules and figures are as of December 2026.

@@ -1,5 +1,7 @@
 # 401(k) Compliance Testing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Most 401(k) plans must undergo annual nondiscrimination testing to ensure that the plan benefits all employees fairly, not just highly compensated employees. This comprehensive guide covers all required compliance tests.

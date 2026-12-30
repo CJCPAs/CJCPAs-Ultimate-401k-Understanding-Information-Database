@@ -1,5 +1,7 @@
 # 401(k) Audit Testing Procedures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This document provides detailed, step-by-step audit testing procedures for each area of a 401(k) plan audit. These procedures serve as a comprehensive guide for auditors and help plan sponsors understand what to expect during the audit process.

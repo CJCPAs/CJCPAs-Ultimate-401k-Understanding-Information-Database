@@ -1,5 +1,7 @@
 # Multiple Employer Plans (MEPs) and Pooled Employer Plans (PEPs) Audit Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 A guide to understanding and auditing Multiple Employer Plans (MEPs) and Pooled Employer Plans (PEPs), including the unique audit considerations, regulatory requirements, and practical procedures for these increasingly popular plan structures.
 
 ---

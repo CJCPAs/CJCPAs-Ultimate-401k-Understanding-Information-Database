@@ -1,5 +1,7 @@
 # 401(k) Limited Scope Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A limited scope audit is an audit of a 401(k) plan in which the auditor relies on a certification from a qualified institution (bank, trust company, or insurance carrier) for investment information. It is a very common type of 401(k) audit.

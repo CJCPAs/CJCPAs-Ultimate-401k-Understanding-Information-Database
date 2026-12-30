@@ -1,5 +1,7 @@
 # 401(k) Correction Programs
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 When 401(k) plan errors occur, the IRS and DOL provide correction programs to help plans maintain qualified status. This guide covers all major correction programs and how to use them.

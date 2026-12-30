@@ -1,5 +1,7 @@
 # Limited Scope 401(k) Audit Program
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Complete Step-by-Step Checklist for Traditional Limited Scope Audits
 
 This audit program provides a step-by-step checklist for performing what was traditionally called a limited scope 401(k) plan audit under ERISA Section 103(a)(3)(C). Each section includes specific procedures, documentation requirements, and sign-off checkpoints.

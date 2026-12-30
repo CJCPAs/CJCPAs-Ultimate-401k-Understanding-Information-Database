@@ -1,5 +1,7 @@
 # 401(k) Plan Basics
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## What is a 401(k) Plan?
 
 A 401(k) plan is a tax-advantaged, defined contribution retirement savings plan sponsored by an employer. Named after section 401(k) of the Internal Revenue Code, these plans allow employees to save and invest for retirement while receiving significant tax benefits.

@@ -1,5 +1,7 @@
 # 401(k) Rollovers & Transfers
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Rollovers and transfers allow participants to move retirement funds between accounts while maintaining tax-advantaged status. Understanding these transactions is essential for participants changing jobs or consolidating accounts.

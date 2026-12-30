@@ -1,5 +1,7 @@
 # IRS Requirements for 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Internal Revenue Service (IRS) is responsible for ensuring that 401(k) plans meet the qualification requirements of the Internal Revenue Code (IRC). Meeting these requirements allows the plan to receive favorable tax treatment. This guide covers the major IRS requirements for maintaining a qualified 401(k) plan.

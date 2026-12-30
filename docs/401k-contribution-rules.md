@@ -1,5 +1,7 @@
 # 401(k) Contribution Rules & Limits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Understanding contribution limits and rules is essential for maximizing retirement savings while staying compliant with IRS regulations. This comprehensive guide covers all contribution types, limits, and special rules.

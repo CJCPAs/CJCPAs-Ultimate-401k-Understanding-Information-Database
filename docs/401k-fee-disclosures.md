@@ -1,5 +1,7 @@
 # 401(k) Fee Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Fee transparency is a critical component of 401(k) plan governance. The Department of Labor (DOL) has implemented comprehensive fee disclosure requirements to ensure plan fiduciaries and participants have the information needed to make informed decisions. This guide covers both the 408(b)(2) service provider disclosures and the 404(a)-5 participant fee disclosures.

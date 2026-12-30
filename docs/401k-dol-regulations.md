@@ -1,5 +1,7 @@
 # DOL Regulations for 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Department of Labor (DOL) is one of the primary federal agencies responsible for regulating 401(k) plans under the Employee Retirement Income Security Act (ERISA). The DOL focuses on protecting participant rights, ensuring fiduciary accountability, and requiring transparent disclosure. This comprehensive guide covers all major DOL regulations affecting 401(k) plans.

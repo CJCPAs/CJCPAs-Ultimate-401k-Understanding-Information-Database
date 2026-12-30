@@ -1,5 +1,7 @@
 # 401(k) Full Scope Audit Program
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 A step-by-step audit program for full scope audits of 401(k) defined contribution plans. It covers all audit phases, including the investment testing that is not performed on certified investments in an ERISA Section 103(a)(3)(C) audit (formerly called a "limited scope" audit).
 
 ---

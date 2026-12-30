@@ -1,5 +1,7 @@
 # 401(k) Cybersecurity Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Cybersecurity is a critical concern for 401(k) plans, which hold trillions of dollars in retirement assets. This guide covers best practices, regulatory guidance, and fiduciary considerations for protecting plan data and assets.

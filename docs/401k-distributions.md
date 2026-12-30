@@ -1,5 +1,7 @@
 # 401(k) Distributions & Withdrawals
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Understanding when and how you can access your 401(k) funds is crucial for retirement planning and avoiding costly mistakes. This guide covers all distribution types, rules, penalties, and strategies.

@@ -1,5 +1,7 @@
 # 401(k) Plan Mergers and Acquisitions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Corporate mergers, acquisitions, and other business combinations create complex challenges for 401(k) plan management. Proper handling of plan mergers, spin-offs, and asset transfers is essential to maintain qualified plan status and protect participant benefits. This guide covers the main aspects of 401(k) plans in M&A transactions.

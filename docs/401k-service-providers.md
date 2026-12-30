@@ -1,5 +1,7 @@
 # 401(k) Service Provider Selection and Monitoring
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Selecting and monitoring service providers is a critical fiduciary responsibility. This guide covers the process of selecting, benchmarking, and monitoring 401(k) plan service providers.

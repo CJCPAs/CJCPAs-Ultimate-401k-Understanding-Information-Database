@@ -1,5 +1,7 @@
 # Sample Supplemental Schedules for 401(k) Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Complete Templates for Form 5500 Required Schedules
 
 This document provides templates for the ERISA supplemental schedules that most often accompany audited 401(k) plan financial statements, with instructions for preparation. Names and amounts are fictional and tie to the [Sample Financial Statements](401k-sample-financial-statements.md). Check the format against the [Form 5500 instructions](https://www.dol.gov/sites/dolgov/files/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500/2025-instructions.pdf) for the year you are filing.

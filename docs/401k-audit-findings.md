@@ -1,5 +1,7 @@
 # Common 401(k) Audit Findings
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Understanding common audit findings helps plan sponsors proactively address issues before they become problems. This comprehensive guide covers the most frequently identified deficiencies, their causes, corrections, and prevention strategies.

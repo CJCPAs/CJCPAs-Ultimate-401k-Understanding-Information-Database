@@ -1,5 +1,7 @@
 # Predecessor Auditor Procedures for 401(k) Plan Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Comprehensive Guide and Templates for Prior Year Auditor Communications
 
 This guide provides detailed procedures, sample communications, and documentation templates for the successor auditor's required communications with the predecessor auditor when taking on a new 401(k) plan audit engagement.

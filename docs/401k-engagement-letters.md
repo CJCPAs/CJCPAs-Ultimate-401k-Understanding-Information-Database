@@ -1,5 +1,7 @@
 # 401(k) Plan Audit Engagement Letter Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 This document provides engagement letter templates for 401(k) plan audits, including ERISA Section 103(a)(3)(C) audits (formerly "limited scope"), full scope audits, and initial audit engagements. They are drafted with AU-C Section 210 and AU-C Section 703 (SAS 136) in mind, in our own words. They are not AICPA text. Compare them with the current standards and your firm's own forms before use.
 
 ---

@@ -1,5 +1,7 @@
 # 401(k) Plan Audit Management Representation Letters
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 This document provides management representation letter templates for 401(k) plan audits, including limited scope audits, full scope audits, and specific situation templates. They are designed around AU-C Section 580 and SAS 136 (AU-C 703). They are not AICPA text; compare them with the current standards and your firm's letters before use.
 
 > **Terminology:** SAS 136 replaced "limited scope audit" with **"ERISA Section 103(a)(3)(C) audit"** for periods ending on or after December 15, 2021. The auditor no longer disclaims an opinion because of the certification. "Limited scope" is kept in some headings here for readers who search for it.

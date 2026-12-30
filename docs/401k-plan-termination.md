@@ -1,5 +1,7 @@
 # 401(k) Plan Termination
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Terminating a 401(k) plan is a complex process that requires careful planning, regulatory compliance, and proper execution. Whether due to business closure, acquisition, or strategic decision, plan sponsors must follow specific procedures to properly terminate a plan while protecting participant benefits. This guide covers the main aspects of 401(k) plan termination.

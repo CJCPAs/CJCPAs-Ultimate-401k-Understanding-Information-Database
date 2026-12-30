@@ -1,5 +1,7 @@
 # 401(k) Plan Documents
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The plan document is the legal foundation of a 401(k) plan. It defines how the plan operates and must comply with applicable laws and regulations. Understanding plan document requirements is essential for proper plan administration.

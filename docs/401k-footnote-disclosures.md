@@ -1,5 +1,7 @@
 # Financial Statement Note Disclosure Templates
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This document provides footnote disclosure templates for 401(k) plan financial statements. Templates are organized by category with fill-in-the-blank placeholders indicated by [BRACKETS]. The wording is illustrative: it is not text from the FASB Codification or an AICPA publication, and it must be tailored to the plan document, the facts, and the GAAP in effect for the year presented. Bracketed dollar limits must match the plan year being reported.

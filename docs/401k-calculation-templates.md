@@ -1,5 +1,7 @@
 # 401(k) Audit Calculation Templates & Worksheets
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 This document provides comprehensive calculation templates for 401(k) audits, including ADP/ACP testing, statistical sampling, materiality determination, and other essential audit calculations.
 
 ---

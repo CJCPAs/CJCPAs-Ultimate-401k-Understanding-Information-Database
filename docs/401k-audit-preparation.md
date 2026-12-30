@@ -1,5 +1,7 @@
 # 401(k) Audit Preparation Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Proper preparation is essential for a smooth and efficient 401(k) audit. This guide provides a comprehensive checklist and timeline for preparing for your annual plan audit.

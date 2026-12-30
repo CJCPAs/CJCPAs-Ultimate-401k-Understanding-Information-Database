@@ -1,5 +1,7 @@
 # SECURE 2.0 Act: Guide for 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## The SECURE 2.0 Act of 2022 and Your Plan
 
 The SECURE 2.0 Act (Setting Every Community Up for Retirement Enhancement Act of 2022) was signed into law on December 29, 2022, as part of the Consolidated Appropriations Act, 2023. This guide covers the main provisions affecting 401(k) plans, with effective dates, audit implications, and implementation guidance, as of December 2026.

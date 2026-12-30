@@ -1,5 +1,7 @@
 # 401(k) Plan Audit Glossary
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 A glossary of terms, acronyms, and definitions used in 401(k) plans and employee benefit plan audits. This reference covers plan administration, ERISA requirements, IRS regulations, and audit terminology.
 
 ---

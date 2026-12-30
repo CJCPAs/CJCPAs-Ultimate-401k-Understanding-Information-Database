@@ -1,5 +1,7 @@
 # 401(k) Audit Overview
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Introduction
 
 A 401(k) plan audit is an independent examination of a retirement plan's financial statements, internal controls, and compliance with ERISA and IRS regulations. This comprehensive guide covers everything plan sponsors, administrators, and auditors need to know about 401(k) audits.

@@ -1,5 +1,7 @@
 # 401(k) Audit Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This document provides detailed information about when a 401(k) plan audit is required, the specific requirements that must be met, and the regulatory framework governing plan audits.

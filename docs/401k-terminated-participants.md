@@ -1,5 +1,7 @@
 # Terminated Participants in 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Managing terminated participants is a critical aspect of 401(k) plan administration. When employees leave, plans must properly handle their accounts, process distributions, calculate vesting, manage forfeitures, and comply with regulatory requirements. This guide covers the main steps in managing terminated participants' accounts.

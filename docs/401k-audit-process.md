@@ -1,5 +1,7 @@
 # 401(k) Audit Process & Procedures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This document provides a comprehensive, step-by-step guide to the 401(k) audit process from engagement through final reporting. Understanding the process helps plan sponsors prepare effectively and ensures a smooth audit experience.

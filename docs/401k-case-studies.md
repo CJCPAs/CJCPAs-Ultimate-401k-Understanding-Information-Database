@@ -1,5 +1,7 @@
 # 401(k) Plan Audit Case Studies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 Illustrative, hypothetical scenarios showing common audit situations, findings, and resolutions. These case studies provide practical guidance for handling complex audit issues.
 
 ---

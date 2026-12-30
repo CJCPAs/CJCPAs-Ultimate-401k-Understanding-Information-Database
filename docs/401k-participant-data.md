@@ -1,5 +1,7 @@
 # 401(k) Participant Data Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Accurate participant data is the foundation of effective 401(k) plan administration. Data integrity affects every aspect of plan operations, from contribution calculations to compliance testing to audit procedures. This guide covers the main aspects of participant data management, including collection, maintenance, validation, and protection.

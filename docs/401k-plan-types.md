@@ -1,5 +1,7 @@
 # Types of 401(k) Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Not all 401(k) plans are created equal. Different plan designs serve different purposes and offer unique advantages. Understanding the types available helps employers choose the right plan and helps employees understand their benefits.

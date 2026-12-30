@@ -1,5 +1,7 @@
 # First-Year 401(k) Plan Audit Considerations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Comprehensive Guide for Initial Plan Audits
 
 This guide covers the unique considerations, procedures, and requirements for conducting a first-year audit of a 401(k) plan. First-year audits present distinct challenges including the absence of prior year audited balances, initial qualification verification, and establishing baseline procedures.

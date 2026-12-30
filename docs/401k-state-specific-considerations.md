@@ -1,5 +1,7 @@
 # State-Specific Considerations for 401(k) Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 While ERISA preempts most state laws governing employee benefit plans, several state-specific considerations remain critical for 401(k) auditors. State rules change every year and this page is a starting point, not a complete survey. Confirm any figure with the state agency before relying on it. This guide covers state income tax treatment, mandatory retirement programs, unclaimed property laws, community property rules, and other state-level compliance requirements.

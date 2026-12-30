@@ -493,3 +493,7 @@ Classifications below are starting points only. Severity depends on the size of 
 ---
 
 *Template Version: December 2026*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#important-disclaimer). Remove this line from your own copy.*

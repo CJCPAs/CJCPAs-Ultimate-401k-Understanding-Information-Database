@@ -1,5 +1,7 @@
 # 401(k) Plan External Resources & Official Links
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 A curated collection of official resources, regulatory guidance, and professional standards for 401(k) plan audits. Content was updated in December 2026. Not every link was re-opened in that update, and agencies move pages often; if a link fails, search the agency's site for the title.
 
 ---

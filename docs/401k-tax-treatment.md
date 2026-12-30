@@ -1,5 +1,7 @@
 # 401(k) Tax Treatment
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This page explains how federal tax applies to a 401(k) when money goes in, while it grows, and when it comes out. It is written for participants, with notes for employers. Figures are for 2026 and 2027 where the year matters. Tax rates in the examples are **illustrations**: use your own rate. States differ; see [State-Specific Considerations](401k-state-specific-considerations.md).

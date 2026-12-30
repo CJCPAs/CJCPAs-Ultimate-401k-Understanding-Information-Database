@@ -1,5 +1,7 @@
 # 401(k) Loans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Many 401(k) plans allow participants to borrow from their accounts. Understanding loan rules is essential for plan administration, compliance, and participant decision-making.

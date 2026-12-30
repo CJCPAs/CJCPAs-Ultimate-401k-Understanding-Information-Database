@@ -1,5 +1,7 @@
 # 401(k) Audit Flowcharts & Decision Trees
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 Visual guides and decision trees for navigating complex 401(k) audit decisions. These flowcharts cover audit scope determination, testing procedures, compliance issues, and reporting decisions.
 
 "Limited scope audit" is the older name for what AU-C Section 703 (SAS 136) calls an **ERISA Section 103(a)(3)(C) audit**. This page uses both names.

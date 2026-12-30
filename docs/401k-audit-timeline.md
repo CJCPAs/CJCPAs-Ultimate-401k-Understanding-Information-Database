@@ -1,5 +1,7 @@
 # 401(k) Audit Timeline and Calendar
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Complete Planning Guide for Limited Scope Audits
 
 This comprehensive timeline provides month-by-month guidance for plan sponsors and auditors to ensure timely completion of the 401(k) audit and Form 5500 filing.

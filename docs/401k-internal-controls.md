@@ -1,5 +1,7 @@
 # 401(k) Internal Controls Testing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Internal controls are the policies and procedures that ensure plan operations are conducted properly. During a 401(k) audit, the auditor evaluates internal controls to assess risk and plan the audit approach. A plan financial statement audit does not include an opinion on the effectiveness of internal control.

@@ -1,5 +1,7 @@
 # Certification Evaluation Checklist for Limited Scope Audits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Complete Guide to Evaluating Trustee/Custodian Certifications
 
 This comprehensive checklist provides detailed procedures for evaluating certifications under ERISA Section 103(a)(3)(C), 29 CFR 2520.103-8 and 29 CFR 2520.103-5. Evaluating the certification is a critical step in this type of audit.
